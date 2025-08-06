@@ -1,0 +1,2759 @@
+Takım,FormaNumarası,OyuncuAdi,Mevki,Ülke,Yaş,ATTH,CRE,DEF,TAC,TEC
+Barcelona,9,Robert Lewandowski,F,POL,36.0,81.0,53.0,27.0,61.0,59.0
+Barcelona,10,Ansu Fati,F,ESP,22.0,,,,,
+Barcelona,7,Ferran Torres,F,ESP,25.0,75.0,60.0,28.0,51.0,61.0
+Barcelona,18,Pau Víctor,F,ESP,23.0,,,,,
+Barcelona,19,Lamine Yamal,M,ESP,17.0,86.0,87.0,36.0,63.0,95.0
+Barcelona,11,Raphinha,M,BRA,28.0,85.0,89.0,41.0,65.0,80.0
+Barcelona,8,Pedri,M,ESP,22.0,64.0,81.0,46.0,61.0,72.0
+Barcelona,6,Gavi,M,ESP,20.0,58.0,63.0,50.0,60.0,59.0
+Barcelona,21,Frenkie de Jong,M,NED,28.0,51.0,62.0,48.0,57.0,60.0
+Barcelona,20,Dani Olmo,M,ESP,27.0,76.0,78.0,36.0,52.0,74.0
+Barcelona,16,Fermín López,M,ESP,22.0,69.0,69.0,26.0,41.0,63.0
+Barcelona,17,Marc Casadó,M,ESP,21.0,54.0,64.0,62.0,60.0,59.0
+Barcelona,14,Pablo Torre,M,ESP,22.0,,,,,
+Barcelona,28,Marc Bernal,M,ESP,18.0,,,,,
+Barcelona,23,Jules Koundé,D,FRA,26.0,46.0,60.0,66.0,56.0,50.0
+Barcelona,2,Pau Cubarsí,D,ESP,18.0,38.0,49.0,66.0,59.0,53.0
+Barcelona,4,Ronald Araújo,D,URU,26.0,41.0,46.0,75.0,64.0,48.0
+Barcelona,3,Alejandro Balde,D,ESP,21.0,47.0,59.0,51.0,40.0,54.0
+Barcelona,5,Iñigo Martínez,D,ESP,34.0,42.0,55.0,70.0,70.0,55.0
+Barcelona,15,Andreas Christensen,D,DEN,29.0,,,,,
+Barcelona,32,Hector Fort,D,ESP,18.0,41.0,55.0,52.0,37.0,46.0
+Barcelona,24,Eric García,D,ESP,24.0,45.0,51.0,75.0,70.0,51.0
+Barcelona,35,Gerard Martín,D,ESP,23.0,44.0,58.0,59.0,47.0,42.0
+Barcelona,1,Marc-André ter Stegen,G,GER,33.0,,,,,
+Barcelona,25,Wojciech Szczesny,G,POL,35.0,80.0,71.0,82.0,66.0,82.0
+Barcelona,13,Iñaki Peña,G,ESP,26.0,64.0,68.0,87.0,72.0,71.0
+Real Madrid,9,Kylian Mbappé,F,FRA,26.0,92.0,69.0,26.0,68.0,88.0
+Real Madrid,7,Vinícius Júnior,F,BRA,24.0,85.0,79.0,25.0,62.0,72.0
+Real Madrid,11,Rodrygo,F,BRA,24.0,73.0,68.0,35.0,57.0,65.0
+Real Madrid,16,Endrick,F,BRA,18.0,68.0,50.0,31.0,58.0,54.0
+Real Madrid,30,Gonzalo García,F,ESP,21.0,69.0,46.0,31.0,55.0,73.0
+Real Madrid,44,Victor Muñoz,F,ESP,21.0,65.0,50.0,27.0,35.0,77.0
+Real Madrid,5,Jude Bellingham,M,ENG,21.0,72.0,82.0,44.0,66.0,79.0
+Real Madrid,10,Luka Modric,M,CRO,39.0,67.0,85.0,49.0,66.0,74.0
+Real Madrid,15,Arda Güler,M,TUR,20.0,75.0,82.0,41.0,62.0,77.0
+Real Madrid,8,Federico Valverde,M,URU,26.0,62.0,70.0,67.0,79.0,66.0
+Real Madrid,6,Eduardo Camavinga,M,FRA,22.0,55.0,61.0,68.0,68.0,60.0
+Real Madrid,21,Brahim Díaz,M,MAR,25.0,68.0,70.0,34.0,47.0,64.0
+Real Madrid,14,Aurélien Tchouaméni,M,FRA,25.0,47.0,52.0,77.0,77.0,54.0
+Real Madrid,19,Dani Ceballos,M,ESP,28.0,54.0,65.0,50.0,55.0,59.0
+Real Madrid,29,Youssef Enríquez,M,MAR,19.0,49.0,52.0,38.0,31.0,58.0
+Real Madrid,36,Chema Andrés,M,ESP,20.0,45.0,44.0,53.0,49.0,50.0
+Real Madrid,50,Mario Martín,M,ESP,21.0,52.0,53.0,38.0,35.0,51.0
+Real Madrid,22,Antonio Rüdiger,D,GER,32.0,40.0,50.0,71.0,73.0,50.0
+Real Madrid,12,Trent Alexander-Arnold,D,ENG,26.0,58.0,76.0,56.0,55.0,65.0
+Real Madrid,2,Daniel Carvajal,D,ESP,33.0,47.0,59.0,76.0,63.0,47.0
+Real Madrid,3,Éder Militão,D,BRA,27.0,39.0,48.0,86.0,81.0,50.0
+Real Madrid,4,David Alaba,D,AUT,33.0,41.0,50.0,74.0,67.0,49.0
+Real Madrid,35,Raúl Asencio,D,ESP,22.0,36.0,43.0,77.0,64.0,47.0
+Real Madrid,23,Ferland Mendy,D,FRA,30.0,36.0,46.0,61.0,55.0,42.0
+Real Madrid,24,Dean Huijsen,D,ESP,20.0,44.0,52.0,78.0,78.0,50.0
+Real Madrid,17,Lucas Vázquez,D,ESP,33.0,50.0,63.0,61.0,49.0,51.0
+Real Madrid,20,Fran García,D,ESP,25.0,42.0,56.0,67.0,51.0,44.0
+Real Madrid,18,Jesús Vallejo,D,ESP,28.0,,,,,
+Real Madrid,31,Jacobo Ramón,D,ESP,20.0,41.0,40.0,62.0,50.0,54.0
+Real Madrid,45,Víctor Valdepeñas,D,ESP,18.0,,,,,
+Real Madrid,43,Diego Aguado,D,ESP,18.0,,,,,
+Real Madrid,41,Jesús Fortea,D,ESP,18.0,,,,,
+Real Madrid,1,Thibaut Courtois,G,BEL,33.0,85.0,72.0,80.0,78.0,54.0
+Real Madrid,13,Andriy Lunin,G,UKR,26.0,78.0,80.0,80.0,73.0,57.0
+Real Madrid,26,Fran González,G,ESP,20.0,48.0,46.0,54.0,11.0,11.0
+Real Madrid,34,Sergio Mestre,G,ESP,20.0,,,,,
+Atlético Madrid,19,Julián Álvarez,F,ARG,25.0,79.0,66.0,29.0,59.0,67.0
+Atlético Madrid,7,Antoine Griezmann,F,FRA,34.0,77.0,73.0,38.0,61.0,71.0
+Atlético Madrid,9,Alexander Sørloth,F,NOR,29.0,74.0,53.0,23.0,51.0,51.0
+Atlético Madrid,10,Ángel Correa,F,ARG,30.0,69.0,56.0,28.0,45.0,54.0
+Atlético Madrid,18,Carlos Martín,F,ESP,23.0,64.0,53.0,34.0,39.0,49.0
+Atlético Madrid,5,Rodrigo de Paul,M,ARG,31.0,63.0,79.0,43.0,53.0,64.0
+Atlético Madrid,4,Conor Gallagher,M,ENG,25.0,59.0,58.0,52.0,56.0,59.0
+Atlético Madrid,22,Giuliano Simeone,M,ARG,22.0,64.0,66.0,41.0,33.0,55.0
+Atlético Madrid,12,Samuel Lino,M,BRA,25.0,60.0,65.0,41.0,40.0,59.0
+Atlético Madrid,6,Koke,M,ESP,33.0,53.0,62.0,53.0,52.0,57.0
+Atlético Madrid,8,Pablo Barrios,M,ESP,22.0,56.0,62.0,51.0,45.0,62.0
+Atlético Madrid,17,Rodrigo Riquelme,M,ESP,25.0,59.0,65.0,41.0,35.0,57.0
+Atlético Madrid,11,Thomas Lemar,M,FRA,29.0,,,,,
+Atlético Madrid,29,Javi Serrano,M,ESP,22.0,44.0,43.0,46.0,39.0,49.0
+Atlético Madrid,16,Nahuel Molina,D,ARG,27.0,43.0,51.0,62.0,38.0,45.0
+Atlético Madrid,15,Clément Lenglet,D,FRA,30.0,39.0,48.0,71.0,62.0,51.0
+Atlético Madrid,14,Marcos Llorente,D,ESP,30.0,55.0,61.0,64.0,51.0,57.0
+Atlético Madrid,24,Robin Le Normand,D,ESP,28.0,35.0,38.0,75.0,64.0,42.0
+Atlético Madrid,2,José María Giménez,D,URU,30.0,37.0,46.0,79.0,74.0,49.0
+Atlético Madrid,23,Reinildo Mandava,D,MOZ,31.0,35.0,36.0,66.0,44.0,38.0
+Atlético Madrid,20,Axel Witsel,D,BEL,36.0,35.0,42.0,78.0,68.0,45.0
+Atlético Madrid,3,César Azpilicueta,D,ESP,35.0,39.0,41.0,76.0,59.0,44.0
+Atlético Madrid,21,Javi Galán,D,ESP,30.0,47.0,58.0,64.0,45.0,58.0
+Atlético Madrid,27,Ilias Kostis,D,GRE,22.0,36.0,46.0,62.0,52.0,47.0
+Atlético Madrid,4,Javier Boñar,D,ESP,20.0,40.0,44.0,49.0,40.0,52.0
+Atlético Madrid,41,Carlos Gimenez,D,ESP,22.0,,,,,
+Atlético Madrid,13,Jan Oblak,G,SLO,32.0,82.0,70.0,77.0,77.0,59.0
+Atlético Madrid,1,Juan Musso,G,ARG,31.0,,,,,
+Atlético Madrid,1,Hora?iu Moldovan,G,ROU,27.0,62.0,60.0,50.0,56.0,46.0
+Athletic Club,21,Maroan Sannadi,F,MAR,24.0,67.0,48.0,22.0,48.0,61.0
+Athletic Club,12,Gorka Guruzeta,F,ESP,28.0,71.0,52.0,32.0,58.0,56.0
+Athletic Club,11,Álvaro Djaló,F,ESP,25.0,62.0,57.0,26.0,32.0,42.0
+Athletic Club,10,Nico Williams,M,ESP,22.0,73.0,78.0,25.0,36.0,70.0
+Athletic Club,9,Iñaki Williams,M,GHA,31.0,65.0,69.0,40.0,47.0,55.0
+Athletic Club,8,Oihan Sancet,M,ESP,25.0,68.0,63.0,32.0,45.0,59.0
+Athletic Club,7,Álex Berenguer,M,ESP,29.0,70.0,77.0,30.0,45.0,60.0
+Athletic Club,23,Mikel Jauregizar,M,ESP,21.0,54.0,60.0,58.0,58.0,56.0
+Athletic Club,20,Unai Gómez,M,ESP,22.0,53.0,54.0,34.0,30.0,42.0
+Athletic Club,16,Iñigo Ruiz de Galarreta,M,ESP,31.0,57.0,68.0,51.0,58.0,68.0
+Athletic Club,24,Beñat Prados,M,ESP,24.0,50.0,49.0,62.0,53.0,49.0
+Athletic Club,27,Robert Navarro,M,ESP,23.0,58.0,65.0,42.0,43.0,67.0
+Athletic Club,6,Mikel Vesga,M,ESP,32.0,51.0,57.0,53.0,52.0,45.0
+Athletic Club,28,Peio Canales,M,ESP,20.0,58.0,57.0,38.0,40.0,66.0
+Athletic Club,35,Alejandro Rego Mora,M,ESP,22.0,49.0,47.0,47.0,38.0,57.0
+Athletic Club,3,Daniel Vivian,D,ESP,25.0,38.0,48.0,84.0,79.0,48.0
+Athletic Club,17,Yuri Berchiche,D,ESP,35.0,45.0,56.0,72.0,64.0,49.0
+Athletic Club,4,Aitor Paredes,D,ESP,25.0,38.0,40.0,72.0,68.0,47.0
+Athletic Club,5,Yeray Álvarez,D,ESP,30.0,40.0,43.0,85.0,77.0,48.0
+Athletic Club,18,Óscar de Marcos,D,ESP,36.0,49.0,66.0,68.0,56.0,53.0
+Athletic Club,14,Unai Núñez,D,ESP,28.0,37.0,46.0,83.0,74.0,47.0
+Athletic Club,2,Andoni Gorosabel,D,ESP,28.0,43.0,54.0,68.0,49.0,48.0
+Athletic Club,32,Adama Boiro,D,ESP,23.0,,,,,
+Athletic Club,15,Íñigo Lekue,D,ESP,32.0,40.0,53.0,64.0,47.0,43.0
+Athletic Club,1,Unai Simón,G,ESP,28.0,86.0,71.0,80.0,75.0,75.0
+Athletic Club,13,Julen Agirrezabala,G,ESP,24.0,76.0,82.0,73.0,67.0,67.0
+Villarreal,19,Nicolas Pépé,F,CIV,30.0,77.0,71.0,30.0,44.0,69.0
+Villarreal,15,Thierno Barry,F,FRA,22.0,71.0,53.0,29.0,46.0,52.0
+Villarreal,22,Ayoze Pérez,F,ESP,31.0,81.0,65.0,30.0,59.0,71.0
+Villarreal,7,Gerard Moreno,F,ESP,33.0,79.0,69.0,17.0,51.0,71.0
+Villarreal,11,Ilias Akhomach,M,MAR,21.0,65.0,63.0,34.0,43.0,64.0
+Villarreal,18,Pape Gueye,M,SEN,26.0,58.0,56.0,60.0,66.0,54.0
+Villarreal,16,Alejandro Baena,M,ESP,23.0,78.0,95.0,30.0,51.0,75.0
+Villarreal,21,Yéremy Pino,M,ESP,22.0,63.0,71.0,39.0,39.0,62.0
+Villarreal,9,Tajon Buchanan,M,CAN,26.0,52.0,55.0,38.0,27.0,44.0
+Villarreal,10,Dani Parejo,M,ESP,36.0,59.0,67.0,48.0,55.0,67.0
+Villarreal,6,Denis Suárez,M,ESP,31.0,,,,,
+Villarreal,14,Santi Comesaña,M,ESP,28.0,56.0,61.0,52.0,59.0,53.0
+Villarreal,8,Juan Foyth,D,ARG,27.0,40.0,50.0,78.0,68.0,51.0
+Villarreal,4,Eric Bailly,D,CIV,31.0,,,,,
+Villarreal,5,Willy Kambwala,D,FRA,20.0,34.0,38.0,67.0,58.0,44.0
+Villarreal,23,Sergi Cardona,D,ESP,25.0,46.0,64.0,68.0,48.0,47.0
+Villarreal,3,Raúl Albiol,D,ESP,39.0,34.0,42.0,64.0,54.0,45.0
+Villarreal,2,Logan Costa,D,CPV,24.0,39.0,45.0,75.0,64.0,48.0
+Villarreal,17,Kiko Femenía,D,ESP,34.0,41.0,54.0,71.0,57.0,53.0
+Villarreal,24,Alfonso Pedraza,D,ESP,29.0,,,,,
+Villarreal,26,Pau Navarro,D,ESP,20.0,33.0,37.0,59.0,44.0,44.0
+Villarreal,27,Arnau Solà,D,ESP,22.0,44.0,47.0,48.0,36.0,51.0
+Villarreal,1,Luiz Júnior,G,BRA,24.0,70.0,80.0,75.0,81.0,64.0
+Villarreal,13,Diego Conde,G,ESP,26.0,56.0,61.0,68.0,63.0,47.0
+Villarreal,31,Iker Álvarez,G,AND,23.0,57.0,54.0,53.0,23.0,20.0
+Real Betis,11,Cédric Bakambu,F,COD,34.0,64.0,45.0,30.0,43.0,42.0
+Real Betis,19,Cucho Hernández,F,COL,26.0,81.0,64.0,31.0,61.0,70.0
+Real Betis,9,Chimy Ávila,F,ARG,31.0,65.0,60.0,34.0,44.0,61.0
+Real Betis,7,Antony,M,BRA,25.0,69.0,70.0,35.0,43.0,61.0
+Real Betis,10,Abdessamad Ezzalzouli,M,MAR,23.0,60.0,56.0,34.0,44.0,59.0
+Real Betis,22,Isco,M,ESP,33.0,76.0,89.0,28.0,53.0,80.0
+Real Betis,20,Giovani Lo Celso,M,ARG,29.0,67.0,76.0,43.0,57.0,69.0
+Real Betis,4,Johnny Cardoso,M,USA,23.0,51.0,52.0,58.0,57.0,56.0
+Real Betis,14,William Carvalho,M,POR,33.0,52.0,59.0,54.0,52.0,59.0
+Real Betis,18,Pablo Fornals,M,ESP,29.0,57.0,67.0,40.0,41.0,52.0
+Real Betis,36,Jesús Rodriguez,M,ESP,19.0,57.0,49.0,32.0,35.0,63.0
+Real Betis,21,Marc Roca,M,ESP,28.0,57.0,60.0,59.0,62.0,56.0
+Real Betis,16,Sergi Altimira,M,ESP,23.0,50.0,53.0,48.0,48.0,56.0
+Real Betis,23,Youssouf Sabaly,D,SEN,32.0,39.0,47.0,62.0,39.0,45.0
+Real Betis,2,Héctor Bellerín,D,ESP,30.0,40.0,51.0,61.0,45.0,48.0
+Real Betis,6,Natan,D,BRA,24.0,38.0,41.0,76.0,65.0,45.0
+Real Betis,12,Ricardo Rodríguez,D,SUI,32.0,42.0,51.0,68.0,59.0,51.0
+Real Betis,5,Marc Bartra,D,ESP,34.0,39.0,40.0,78.0,72.0,45.0
+Real Betis,3,Diego Llorente,D,ESP,31.0,37.0,42.0,79.0,70.0,47.0
+Real Betis,15,Romain Perraud,D,FRA,27.0,39.0,46.0,47.0,25.0,40.0
+Real Betis,24,Aitor Ruibal,D,ESP,29.0,48.0,53.0,56.0,45.0,54.0
+Real Betis,40,Angel Ortiz,D,ESP,20.0,45.0,54.0,48.0,40.0,68.0
+Real Betis,13,Adrián,G,ESP,38.0,65.0,57.0,72.0,51.0,41.0
+Real Betis,25,Francisco Vieites,G,ESP,26.0,52.0,55.0,62.0,55.0,44.0
+Real Betis,13,Germán García,G,ESP,21.0,,,,,
+Celta Vigo,10,Iago Aspas,F,ESP,37.0,85.0,81.0,22.0,61.0,76.0
+Celta Vigo,7,Borja Iglesias,F,ESP,32.0,74.0,54.0,19.0,50.0,54.0
+Celta Vigo,18,Pablo Durán,F,ESP,24.0,78.0,67.0,20.0,47.0,51.0
+Celta Vigo,12,Alfon González,F,ESP,26.0,80.0,65.0,20.0,48.0,60.0
+Celta Vigo,6,Ilaix Moriba,M,GUI,22.0,55.0,58.0,49.0,57.0,46.0
+Celta Vigo,3,Óscar Mingueza,M,ESP,26.0,60.0,74.0,36.0,32.0,61.0
+Celta Vigo,19,Williot Swedberg,M,SWE,21.0,61.0,54.0,39.0,40.0,41.0
+Celta Vigo,11,Franco Cervi,M,ARG,31.0,,,,,
+Celta Vigo,8,Fran Beltrán,M,ESP,26.0,53.0,58.0,38.0,40.0,53.0
+Celta Vigo,23,Hugo Álvarez,M,ESP,21.0,62.0,61.0,31.0,21.0,64.0
+Celta Vigo,28,Fer López,M,ESP,21.0,61.0,61.0,26.0,36.0,67.0
+Celta Vigo,4,Hugo Sotelo,M,ESP,21.0,57.0,69.0,38.0,56.0,60.0
+Celta Vigo,14,Iker Losada,M,ESP,23.0,58.0,57.0,32.0,39.0,50.0
+Celta Vigo,5,Sergio Carreira,M,ESP,24.0,49.0,57.0,53.0,38.0,55.0
+Celta Vigo,25,Damián Rodríguez,M,ESP,22.0,,,,,
+Celta Vigo,34,Miguel Román,M,ESP,22.0,52.0,57.0,34.0,34.0,58.0
+Celta Vigo,20,Marcos Alonso,D,ESP,34.0,48.0,56.0,58.0,58.0,57.0
+Celta Vigo,2,Carl Starfelt,D,SWE,30.0,35.0,40.0,85.0,73.0,45.0
+Celta Vigo,21,Mihailo Ristic,D,SRB,29.0,,,,,
+Celta Vigo,16,Jailson,D,BRA,29.0,,,,,
+Celta Vigo,32,Javi Rodríguez,D,ESP,22.0,43.0,50.0,63.0,58.0,51.0
+Celta Vigo,22,Javier Manquillo,D,ESP,31.0,,,,,
+Celta Vigo,24,Carlos Domínguez,D,ESP,24.0,37.0,38.0,77.0,60.0,44.0
+Celta Vigo,28,Ionu? Radu,G,ROU,28.0,79.0,65.0,72.0,68.0,40.0
+Celta Vigo,13,Vicente Guaita,G,ESP,38.0,73.0,77.0,80.0,73.0,56.0
+Celta Vigo,1,Iván Villar,G,ESP,27.0,,,,,
+Rayo Vallecano,14,Sergio Camello,F,ESP,24.0,68.0,59.0,26.0,48.0,53.0
+Rayo Vallecano,9,Raúl de Tomás,F,ESP,30.0,,,,,
+Rayo Vallecano,11,Randy Nteka,F,ANG,27.0,58.0,46.0,30.0,35.0,43.0
+Rayo Vallecano,12,Sergi Guardiola,F,ESP,34.0,,,,,
+Rayo Vallecano,6,Pathé Ismaël Ciss,M,SEN,31.0,53.0,55.0,54.0,55.0,56.0
+Rayo Vallecano,7,Isi Palazón,M,ESP,30.0,69.0,74.0,24.0,42.0,61.0
+Rayo Vallecano,18,Álvaro García,M,ESP,32.0,62.0,68.0,40.0,39.0,47.0
+Rayo Vallecano,19,Jorge de Frutos,M,ESP,28.0,61.0,60.0,30.0,36.0,47.0
+Rayo Vallecano,4,Pedro Díaz,M,ESP,27.0,59.0,62.0,41.0,45.0,65.0
+Rayo Vallecano,8,Óscar Trejo,M,ARG,37.0,64.0,60.0,20.0,31.0,55.0
+Rayo Vallecano,17,Unai López,M,ESP,29.0,59.0,61.0,44.0,53.0,60.0
+Rayo Vallecano,23,Óscar Valentín,M,ESP,30.0,47.0,48.0,57.0,55.0,47.0
+Rayo Vallecano,21,Adrián Embarba,M,ESP,33.0,64.0,66.0,27.0,26.0,52.0
+Rayo Vallecano,15,Gerard Gumbau,M,ESP,30.0,56.0,65.0,38.0,42.0,53.0
+Rayo Vallecano,25,Joni Montiel,M,ESP,26.0,,,,,
+Rayo Vallecano,2,Andrei Ra?iu,D,ROU,27.0,49.0,60.0,57.0,47.0,63.0
+Rayo Vallecano,16,Abdul Mumin,D,GHA,27.0,37.0,36.0,85.0,75.0,41.0
+Rayo Vallecano,24,Florian Lejeune,D,FRA,34.0,46.0,48.0,74.0,78.0,47.0
+Rayo Vallecano,20,Iván Balliu,D,ALB,33.0,37.0,44.0,68.0,56.0,39.0
+Rayo Vallecano,22,Alfonso Espino,D,URU,33.0,46.0,52.0,64.0,53.0,50.0
+Rayo Vallecano,5,Aridane Hernández,D,ESP,36.0,35.0,43.0,75.0,69.0,48.0
+Rayo Vallecano,3,Josep Chavarría,D,ESP,27.0,42.0,54.0,68.0,58.0,46.0
+Rayo Vallecano,27,Pelayo Fernández,D,ESP,22.0,,,,,
+Rayo Vallecano,13,Augusto Batalla,G,ARG,29.0,76.0,71.0,78.0,68.0,56.0
+Rayo Vallecano,1,Dani Cárdenas,G,ESP,28.0,,,,,
+Rayo Vallecano,40,Miguel Benedi,G,ESP,22.0,,,,,
+Osasuna,17,Ante Budimir,F,CRO,33.0,82.0,45.0,23.0,57.0,49.0
+Osasuna,19,Bryan Zaragoza,F,ESP,23.0,73.0,72.0,25.0,35.0,73.0
+Osasuna,9,Raúl García de Haro,F,ESP,24.0,71.0,45.0,25.0,43.0,57.0
+Osasuna,20,José Manuel Arnáiz,F,ESP,30.0,,,,,
+Osasuna,11,Kike Barja,F,ESP,28.0,,,,,
+Osasuna,10,Aimar Oroz,M,ESP,23.0,59.0,63.0,30.0,39.0,60.0
+Osasuna,14,Rubén García,M,ESP,31.0,71.0,74.0,36.0,48.0,70.0
+Osasuna,6,Lucas Torró,M,ESP,30.0,48.0,48.0,55.0,55.0,44.0
+Osasuna,7,Jon Moncayola,M,ESP,27.0,57.0,67.0,48.0,48.0,57.0
+Osasuna,16,Moi Gómez,M,ESP,31.0,61.0,66.0,40.0,56.0,66.0
+Osasuna,18,Iker Muñoz,M,ESP,22.0,52.0,52.0,45.0,37.0,52.0
+Osasuna,8,Pablo Ibáñez,M,ESP,27.0,52.0,53.0,32.0,32.0,49.0
+Osasuna,22,Flavien Boyomo,D,CMR,23.0,38.0,40.0,83.0,70.0,48.0
+Osasuna,12,Valentin Rosier,D,FRA,28.0,40.0,45.0,72.0,58.0,47.0
+Osasuna,24,Alejandro Catena,D,ESP,30.0,41.0,48.0,74.0,78.0,51.0
+Osasuna,12,Jesús Areso,D,ESP,25.0,46.0,62.0,56.0,47.0,48.0
+Osasuna,23,Abel Bretones,D,ESP,24.0,45.0,50.0,54.0,36.0,48.0
+Osasuna,15,Rubén Peña,D,ESP,33.0,51.0,59.0,36.0,34.0,48.0
+Osasuna,5,Jorge Herrando,D,ESP,24.0,38.0,32.0,78.0,61.0,45.0
+Osasuna,3,Juan Cruz,D,ESP,32.0,35.0,37.0,64.0,45.0,36.0
+Osasuna,4,Unai García,D,ESP,32.0,,,,,
+Osasuna,1,Sergio Herrera,G,ESP,32.0,80.0,57.0,88.0,59.0,72.0
+Osasuna,13,Aitor Fernández,G,ESP,34.0,,,,,
+Mallorca,7,Vedat Muriqi,F,KOS,31.0,74.0,58.0,23.0,46.0,50.0
+Mallorca,11,Takuma Asano,F,JPN,30.0,57.0,49.0,29.0,36.0,38.0
+Mallorca,17,Cyle Larin,F,CAN,30.0,64.0,44.0,19.0,37.0,36.0
+Mallorca,9,Abdón Prats,F,ESP,32.0,66.0,47.0,31.0,48.0,50.0
+Mallorca,12,Samú Costa,M,POR,24.0,51.0,57.0,58.0,55.0,46.0
+Mallorca,10,Sergi Darder,M,ESP,31.0,65.0,78.0,43.0,52.0,66.0
+Mallorca,14,Dani Rodríguez,M,ESP,37.0,67.0,73.0,30.0,39.0,56.0
+Mallorca,27,Robert Navarro,M,ESP,23.0,58.0,65.0,42.0,43.0,67.0
+Mallorca,20,Chiquinho,M,POR,25.0,,,,,
+Mallorca,5,Omar Mascarell,M,GEQ,32.0,46.0,47.0,60.0,62.0,52.0
+Mallorca,8,Manu Morlanes,M,ESP,26.0,51.0,60.0,60.0,58.0,51.0
+Mallorca,18,Antonio Sánchez,M,ESP,28.0,49.0,47.0,45.0,34.0,51.0
+Mallorca,30,Marc Domenech,M,ESP,19.0,50.0,51.0,38.0,35.0,62.0
+Mallorca,22,Johan Mojica,D,COL,32.0,50.0,62.0,52.0,43.0,50.0
+Mallorca,23,Pablo Maffeo,D,ARG,27.0,50.0,62.0,65.0,54.0,60.0
+Mallorca,21,Antonio Raíllo,D,ESP,33.0,41.0,47.0,86.0,80.0,47.0
+Mallorca,24,Martin Valjent,D,SVK,29.0,39.0,41.0,73.0,68.0,47.0
+Mallorca,2,Mateu Morey,D,ESP,25.0,33.0,39.0,58.0,38.0,43.0
+Mallorca,16,Valery Fernández,D,ESP,25.0,,,,,
+Mallorca,6,José Copete,D,ESP,25.0,36.0,42.0,80.0,68.0,48.0
+Mallorca,3,Toni Lato,D,ESP,27.0,44.0,53.0,66.0,43.0,46.0
+Mallorca,32,David López,D,ESP,22.0,35.0,36.0,75.0,62.0,43.0
+Mallorca,13,Leo Román,G,ESP,24.0,,,,,
+Mallorca,1,Dominik Greif,G,SVK,28.0,75.0,72.0,86.0,80.0,49.0
+Mallorca,25,Iván Cuéllar,G,ESP,41.0,,,,,
+Real Sociedad,10,Mikel Oyarzabal,F,ESP,28.0,72.0,54.0,34.0,54.0,57.0
+Real Sociedad,9,Orri Steinn Óskarsson,F,ISL,20.0,67.0,46.0,27.0,46.0,51.0
+Real Sociedad,11,Sheraldo Becker,F,SUR,30.0,66.0,59.0,30.0,40.0,53.0
+Real Sociedad,7,Ander Barrenetxea,F,ESP,23.0,66.0,62.0,28.0,34.0,57.0
+Real Sociedad,14,Takefusa Kubo,M,JPN,24.0,72.0,75.0,34.0,45.0,70.0
+Real Sociedad,4,Martín Zubimendi,M,ESP,26.0,52.0,55.0,73.0,74.0,54.0
+Real Sociedad,24,Luka Sucic,M,CRO,22.0,59.0,65.0,40.0,49.0,64.0
+Real Sociedad,17,Sergio Gómez,M,ESP,24.0,63.0,73.0,53.0,50.0,66.0
+Real Sociedad,8,Arsen Zakharyan,M,RUS,22.0,,,,,
+Real Sociedad,23,Brais Méndez,M,ESP,28.0,62.0,70.0,36.0,48.0,52.0
+Real Sociedad,22,Beñat Turrientes,M,ESP,23.0,50.0,53.0,45.0,48.0,58.0
+Real Sociedad,28,Pablo Marín,M,ESP,21.0,55.0,57.0,39.0,41.0,52.0
+Real Sociedad,16,Jon Ander Olasagasti,M,ESP,24.0,54.0,55.0,67.0,65.0,56.0
+Real Sociedad,21,Nayef Aguerd,D,MAR,29.0,37.0,43.0,79.0,71.0,47.0
+Real Sociedad,27,Jon Aramburu,D,VEN,22.0,39.0,43.0,79.0,54.0,34.0
+Real Sociedad,18,Hamari Traoré,D,MLI,33.0,,,,,
+Real Sociedad,2,Álvaro Odriozola,D,ESP,29.0,,,,,
+Real Sociedad,5,Igor Zubeldia,D,ESP,28.0,36.0,41.0,81.0,69.0,46.0
+Real Sociedad,31,Jon Martin,D,ESP,19.0,36.0,39.0,67.0,48.0,42.0
+Real Sociedad,20,Jon Pacheco,D,ESP,24.0,37.0,39.0,71.0,59.0,50.0
+Real Sociedad,6,Aritz Elustondo,D,ESP,31.0,37.0,45.0,70.0,62.0,44.0
+Real Sociedad,3,Aihen Muñoz,D,ESP,27.0,38.0,42.0,66.0,45.0,40.0
+Real Sociedad,12,Javi López,D,ESP,23.0,40.0,44.0,56.0,42.0,45.0
+Real Sociedad,1,Álex Remiro,G,ESP,30.0,83.0,74.0,84.0,76.0,62.0
+Real Sociedad,13,Unai Marrero,G,ESP,23.0,,,,,
+Valencia,12,Umar Sadiq,F,NGR,28.0,66.0,50.0,17.0,30.0,41.0
+Valencia,9,Hugo Duro,F,ESP,25.0,70.0,43.0,21.0,48.0,44.0
+Valencia,11,Rafa Mir,F,ESP,28.0,63.0,49.0,30.0,37.0,42.0
+Valencia,10,Dani Raba,F,ESP,29.0,78.0,76.0,34.0,48.0,75.0
+Valencia,5,Enzo Barrenechea,M,ARG,24.0,53.0,58.0,59.0,61.0,53.0
+Valencia,18,Pepelu,M,ESP,26.0,65.0,75.0,60.0,74.0,67.0
+Valencia,8,Javier Guerra,M,ESP,22.0,57.0,60.0,32.0,39.0,49.0
+Valencia,16,Diego López,M,ESP,23.0,63.0,65.0,29.0,31.0,50.0
+Valencia,10,André Almeida,M,POR,25.0,61.0,67.0,34.0,43.0,59.0
+Valencia,17,Iván Jaime,M,ESP,24.0,61.0,54.0,38.0,35.0,44.0
+Valencia,22,Luis Rioja,M,ESP,31.0,63.0,67.0,31.0,30.0,61.0
+Valencia,6,Hugo Guillamón,M,ESP,25.0,46.0,52.0,59.0,65.0,44.0
+Valencia,7,Sergi Canós,M,ESP,28.0,60.0,62.0,38.0,36.0,51.0
+Valencia,23,Fran Pérez,M,ESP,22.0,53.0,59.0,33.0,20.0,49.0
+Valencia,32,Martín Tejón,M,ESP,21.0,,,,,
+Valencia,8,Lucas Núñez,M,ESP,19.0,,,,,
+Valencia,4,Mouctar Diakhaby,D,GUI,28.0,,,,,
+Valencia,14,José Luis Gayà,D,ESP,30.0,47.0,60.0,73.0,62.0,50.0
+Valencia,3,Cristhian Mosquera,D,ESP,20.0,34.0,39.0,75.0,64.0,42.0
+Valencia,24,Yarek Gasiorowski,D,ESP,20.0,34.0,39.0,83.0,70.0,44.0
+Valencia,19,Max Aarons,D,ENG,25.0,,,,,
+Valencia,12,Thierry Correia,D,POR,26.0,,,,,
+Valencia,15,César Tárrega,D,ESP,23.0,38.0,36.0,73.0,61.0,46.0
+Valencia,20,Dimitri Foulquier,D,GLP,32.0,38.0,44.0,63.0,48.0,40.0
+Valencia,21,Jesús Vázquez,D,ESP,22.0,38.0,43.0,63.0,46.0,48.0
+Valencia,25,Giorgi Mamardashvili,G,GEO,24.0,73.0,70.0,75.0,65.0,56.0
+Valencia,13,Stole Dimitrievski,G,MKD,31.0,78.0,77.0,71.0,65.0,60.0
+Valencia,1,Jaume Doménech,G,ESP,34.0,,,,,
+Getafe,18,Álvaro Rodriguez,F,URU,20.0,,,,,
+Getafe,9,Borja Mayoral,F,ESP,28.0,74.0,53.0,21.0,45.0,56.0
+Getafe,10,Bertuð Yýldýrým,F,TUR,22.0,66.0,47.0,31.0,49.0,43.0
+Getafe,19,Peter González,F,DOM,22.0,56.0,49.0,28.0,38.0,42.0
+Getafe,24,Juanmi,F,ESP,32.0,53.0,47.0,30.0,35.0,45.0
+Getafe,6,Christantus Uche,M,NGR,22.0,66.0,62.0,31.0,40.0,41.0
+Getafe,17,Carles Pérez,M,ESP,27.0,60.0,55.0,29.0,36.0,54.0
+Getafe,8,Mauro Arambarri,M,URU,29.0,58.0,50.0,46.0,51.0,51.0
+Getafe,5,Luis Milla,M,ESP,30.0,63.0,80.0,47.0,54.0,66.0
+Getafe,11,Ramón Terrats,M,ESP,24.0,66.0,69.0,36.0,40.0,71.0
+Getafe,29,Coba da Costa,M,ESP,22.0,,,,,
+Getafe,7,Álex Sola,M,ESP,26.0,51.0,56.0,38.0,22.0,43.0
+Getafe,20,Yellu Santiago,M,ESP,21.0,,,,,
+Getafe,15,Omar Alderete,D,PAR,28.0,44.0,44.0,70.0,65.0,51.0
+Getafe,2,Djené,D,TOG,33.0,38.0,43.0,62.0,54.0,41.0
+Getafe,12,Juan Bernat,D,ESP,32.0,47.0,55.0,48.0,32.0,56.0
+Getafe,16,Diego Rico,D,ESP,32.0,49.0,63.0,68.0,60.0,47.0
+Getafe,22,Domingos Duarte,D,POR,30.0,36.0,40.0,76.0,73.0,44.0
+Getafe,21,Juan Iglesias,D,ESP,26.0,43.0,51.0,71.0,63.0,43.0
+Getafe,12,Allan Nyom,D,CMR,37.0,44.0,44.0,60.0,50.0,43.0
+Getafe,4,Juan Berrocal,D,ESP,26.0,32.0,36.0,68.0,58.0,42.0
+Getafe,13,David Soria,G,ESP,32.0,74.0,67.0,76.0,58.0,65.0
+Getafe,1,Jirí Letácek,G,CZE,26.0,,,,,
+Espanyol,16,Walid Cheddira,F,MAR,27.0,64.0,46.0,23.0,43.0,41.0
+Espanyol,9,Alejo Véliz,F,ARG,21.0,61.0,38.0,26.0,50.0,39.0
+Espanyol,90,Roberto Fernández,F,ESP,22.0,66.0,44.0,24.0,38.0,54.0
+Espanyol,17,Kike García,F,ESP,35.0,71.0,45.0,24.0,53.0,46.0
+Espanyol,32,Omar Sadik,F,MAR,21.0,,,,,
+Espanyol,7,Javi Puado,M,ESP,27.0,66.0,56.0,31.0,50.0,50.0
+Espanyol,20,Alex Král,M,CZE,27.0,50.0,54.0,48.0,48.0,53.0
+Espanyol,8,Edu Expósito,M,ESP,28.0,62.0,76.0,44.0,49.0,62.0
+Espanyol,17,Jofre Carreras,M,ESP,24.0,55.0,56.0,29.0,30.0,46.0
+Espanyol,15,Urko González,M,ESP,24.0,47.0,58.0,67.0,59.0,40.0
+Espanyol,10,Pol Lozano,M,ESP,25.0,48.0,54.0,48.0,47.0,47.0
+Espanyol,11,Pere Milla,M,ESP,32.0,54.0,53.0,41.0,36.0,46.0
+Espanyol,18,Álvaro Aguado,M,ESP,29.0,53.0,58.0,40.0,43.0,54.0
+Espanyol,15,José Gragera,M,ESP,25.0,,,,,
+Espanyol,31,Antoniu Roca,M,ESP,22.0,,,,,
+Espanyol,35,Rafael Bauza,M,ESP,20.0,,,,,
+Espanyol,23,Omar El Hilali,D,MAR,21.0,38.0,46.0,77.0,63.0,52.0
+Espanyol,4,Marash Kumbulla,D,ALB,25.0,37.0,37.0,77.0,68.0,48.0
+Espanyol,6,Leandro Cabrera,D,URU,34.0,42.0,43.0,76.0,70.0,46.0
+Espanyol,22,Carlos Romero,D,ESP,23.0,48.0,59.0,62.0,48.0,57.0
+Espanyol,24,Pablo Ramón,D,ESP,23.0,,,,,
+Espanyol,12,Álvaro Tejero,D,ESP,28.0,53.0,67.0,44.0,43.0,55.0
+Espanyol,3,Sergi Gómez,D,ESP,33.0,33.0,35.0,70.0,59.0,44.0
+Espanyol,14,Brian Oliván,D,ESP,31.0,44.0,55.0,62.0,46.0,48.0
+Espanyol,5,Fernando Calero,D,ESP,29.0,35.0,39.0,85.0,69.0,45.0
+Espanyol,1,Joan García,G,ESP,24.0,77.0,89.0,78.0,83.0,59.0
+Espanyol,13,Fernando Pacheco,G,ESP,33.0,,,,,
+Espanyol,33,Angel Fortuno,G,ESP,24.0,,,,,
+Alavés,11,Toni Martínez,F,ESP,27.0,,,,,
+Alavés,9,Asier Villalibre,F,ESP,27.0,,,,,
+Alavés,19,Pau Cabanes De La Torre,F,ESP,20.0,,,,,
+Alavés,21,Carles Aleñá,M,ESP,27.0,57.0,68.0,28.0,27.0,54.0
+Alavés,8,Antonio Blanco,M,ESP,24.0,51.0,56.0,47.0,51.0,53.0
+Alavés,24,Joan Jordán,M,ESP,30.0,64.0,70.0,45.0,59.0,64.0
+Alavés,7,Carlos Vicente,M,ESP,26.0,66.0,76.0,29.0,28.0,52.0
+Alavés,10,Tomás Conechny,M,ARG,27.0,59.0,55.0,34.0,36.0,51.0
+Alavés,23,Carlos Benavídez,M,URU,27.0,56.0,51.0,68.0,59.0,61.0
+Alavés,18,Jon Guridi,M,ESP,30.0,54.0,56.0,36.0,34.0,43.0
+Alavés,16,Hugo Novoa Ramos,M,ESP,22.0,,,,,
+Alavés,6,Ander Guevara,M,ESP,27.0,49.0,55.0,47.0,45.0,48.0
+Alavés,8,Pablo Ibáñez,M,ESP,27.0,52.0,53.0,32.0,32.0,49.0
+Alavés,5,Abdelkabir Abqar,D,MAR,26.0,38.0,38.0,73.0,74.0,40.0
+Alavés,12,Santiago Mouriño,D,URU,23.0,38.0,40.0,79.0,63.0,39.0
+Alavés,22,Moussa Diarra,D,MLI,24.0,38.0,44.0,61.0,49.0,43.0
+Alavés,14,Nahuel Tenaglia,D,ARG,29.0,46.0,50.0,80.0,73.0,45.0
+Alavés,2,Facundo Garcés,D,MAS,25.0,,,,,
+Alavés,3,Manuel Sánchez,D,ESP,24.0,42.0,49.0,64.0,54.0,38.0
+Alavés,4,Aleksandar Sedlar,D,SRB,33.0,,,,,
+Alavés,36,Adrián Pica,D,ESP,23.0,,,,,
+Alavés,13,Jesús Owono,G,GEQ,24.0,,,,,
+Alavés,1,Antonio Sivera,G,ESP,28.0,72.0,70.0,80.0,71.0,64.0
+Alavés,31,Adrián Rodríguez,G,ARG,24.0,,,,,
+Girona,9,Arnaut Danjuma,F,NED,28.0,67.0,62.0,26.0,38.0,58.0
+Girona,7,Cristhian Stuani,F,URU,38.0,68.0,39.0,37.0,60.0,50.0
+Girona,9,Abel Ruíz,F,ESP,25.0,60.0,47.0,27.0,49.0,43.0
+Girona,19,Bojan Miovski,F,MKD,26.0,68.0,42.0,28.0,52.0,48.0
+Girona,24,Portu,F,ESP,33.0,62.0,58.0,39.0,47.0,50.0
+Girona,29,Min-su Kim,F,KOR,19.0,,,,,
+Girona,6,Donny van de Beek,M,NED,28.0,57.0,58.0,42.0,43.0,53.0
+Girona,12,Arthur,M,BRA,28.0,51.0,58.0,50.0,56.0,58.0
+Girona,10,Yáser Asprilla,M,COL,21.0,62.0,66.0,29.0,42.0,66.0
+Girona,14,Oriol Romeu,M,ESP,33.0,49.0,54.0,54.0,57.0,49.0
+Girona,8,Viktor Tsygankov,M,UKR,27.0,69.0,73.0,31.0,45.0,63.0
+Girona,21,Yangel Herrera,M,VEN,27.0,57.0,60.0,45.0,55.0,56.0
+Girona,20,Bryan Gil,M,ESP,24.0,66.0,65.0,21.0,36.0,65.0
+Girona,22,Jhon Solís,M,COL,20.0,50.0,49.0,39.0,34.0,53.0
+Girona,23,Iván Martín,M,ESP,26.0,53.0,58.0,34.0,38.0,58.0
+Girona,27,Gabriel Misehouy,M,NED,19.0,,,,,
+Girona,3,Miguel Gutiérrez,D,ESP,23.0,58.0,73.0,44.0,45.0,64.0
+Girona,17,Daley Blind,D,NED,35.0,44.0,56.0,67.0,68.0,56.0
+Girona,18,Ladislav Krejcí,D,CZE,26.0,43.0,45.0,64.0,57.0,50.0
+Girona,4,Arnau Martínez,D,ESP,22.0,44.0,54.0,50.0,43.0,51.0
+Girona,5,David López,D,ESP,35.0,39.0,41.0,71.0,60.0,51.0
+Girona,16,Alejandro Francés,D,ESP,22.0,40.0,47.0,71.0,59.0,52.0
+Girona,15,Juanpe,D,ESP,34.0,41.0,50.0,79.0,70.0,52.0
+Girona,13,Paulo Gazzaniga,G,ARG,33.0,80.0,57.0,87.0,66.0,49.0
+Girona,25,Vladyslav Krapyvtsov,G,UKR,20.0,,,,,
+Girona,1,Juan Carlos,G,ESP,37.0,,,,,
+Sevilla,11,Dodi Lukebakio,F,BEL,27.0,71.0,67.0,24.0,39.0,67.0
+Sevilla,7,Isaac Romero,F,ESP,25.0,70.0,57.0,11.0,40.0,41.0
+Sevilla,8,Akor Adams,F,NGR,25.0,66.0,46.0,22.0,44.0,50.0
+Sevilla,17,Saúl Ñíguez,M,ESP,30.0,55.0,63.0,58.0,50.0,50.0
+Sevilla,12,Albert Sambi Lokonga,M,BEL,25.0,55.0,65.0,51.0,55.0,52.0
+Sevilla,5,Ruben Vargas,M,SUI,26.0,66.0,65.0,27.0,32.0,53.0
+Sevilla,6,Nemanja Gudelj,M,SRB,33.0,45.0,45.0,63.0,56.0,50.0
+Sevilla,10,Suso,M,ESP,31.0,66.0,79.0,28.0,39.0,71.0
+Sevilla,18,Lucien Agoumé,M,FRA,23.0,52.0,60.0,65.0,66.0,63.0
+Sevilla,21,Chidera Ejuke,M,NGR,27.0,65.0,66.0,31.0,39.0,79.0
+Sevilla,26,Juanlu Sánchez,M,ESP,21.0,54.0,60.0,41.0,33.0,51.0
+Sevilla,20,Djibril Sow,M,SUI,28.0,52.0,56.0,50.0,55.0,51.0
+Sevilla,14,Peque Fernández,M,ESP,22.0,58.0,55.0,29.0,38.0,55.0
+Sevilla,27,Stanis Idumbo Muzambo,M,BEL,19.0,,,,,
+Sevilla,28,Manu Bueno,M,ESP,20.0,52.0,51.0,40.0,37.0,61.0
+Sevilla,30,Alberto Collado,M,ESP,20.0,50.0,48.0,34.0,28.0,56.0
+Sevilla,22,Loïc Badé,D,FRA,25.0,40.0,46.0,80.0,72.0,54.0
+Sevilla,24,Tanguy Nianzou,D,FRA,23.0,,,,,
+Sevilla,23,Marcão,D,BRA,29.0,,,,,
+Sevilla,2,José Ángel Carmona,D,ESP,23.0,42.0,49.0,67.0,55.0,38.0
+Sevilla,4,Kike Salas,D,ESP,23.0,42.0,37.0,75.0,61.0,43.0
+Sevilla,3,Adrià Pedrosa,D,ESP,27.0,47.0,56.0,63.0,50.0,41.0
+Sevilla,35,Ramón Martínez,D,ESP,22.0,36.0,43.0,64.0,57.0,48.0
+Sevilla,36,Oso,D,ESP,21.0,,,,,
+Sevilla,13,Ørjan Nyland,G,NOR,34.0,67.0,69.0,76.0,52.0,50.0
+Sevilla,1,Álvaro Fernández,G,ESP,27.0,,,,,
+Leganés,23,Munir El Haddadi,F,MAR,29.0,62.0,53.0,28.0,33.0,47.0
+Leganés,10,Dani Raba,F,ESP,29.0,78.0,76.0,34.0,48.0,75.0
+Leganés,30,Yan Diomande,F,CIV,18.0,,,,,
+Leganés,9,Miguel de la Fuente,F,ESP,25.0,60.0,45.0,25.0,44.0,37.0
+Leganés,18,Duk,F,CPV,25.0,57.0,48.0,34.0,37.0,41.0
+Leganés,19,Diego Garcia,F,ESP,25.0,62.0,42.0,23.0,42.0,43.0
+Leganés,8,Seydouba Cisse,M,GUI,24.0,54.0,53.0,46.0,47.0,59.0
+Leganés,5,Renato Tapia,M,PER,29.0,48.0,48.0,62.0,60.0,56.0
+Leganés,17,Yvan Neyou,M,CMR,28.0,50.0,51.0,53.0,53.0,52.0
+Leganés,7,Óscar Rodríguez,M,ESP,26.0,63.0,70.0,43.0,51.0,57.0
+Leganés,11,Juan Cruz,M,ESP,25.0,63.0,63.0,39.0,36.0,61.0
+Leganés,14,Darko Braanac,M,SRB,33.0,48.0,48.0,56.0,53.0,47.0
+Leganés,21,Roberto López,M,ESP,25.0,65.0,62.0,37.0,44.0,63.0
+Leganés,24,Julián Chicco,M,ARG,27.0,48.0,51.0,50.0,46.0,52.0
+Leganés,3,Borna Bariic,D,CRO,32.0,,,,,
+Leganés,22,Matija Nastasic,D,SRB,32.0,38.0,37.0,80.0,74.0,46.0
+Leganés,20,Javier Hernández,D,ESP,27.0,46.0,53.0,50.0,51.0,50.0
+Leganés,6,Sergio González,D,ESP,33.0,38.0,39.0,79.0,73.0,48.0
+Leganés,2,Adrià Altimira,D,ESP,24.0,42.0,49.0,55.0,47.0,52.0
+Leganés,3,Jorge Sáenz,D,ESP,28.0,36.0,37.0,86.0,73.0,44.0
+Leganés,15,Enric Franquesa,D,ESP,28.0,,,,,
+Leganés,4,Rubén Pulido,D,ESP,24.0,34.0,35.0,72.0,56.0,46.0
+Leganés,13,Marko Dmitrovic,G,SRB,33.0,82.0,83.0,71.0,77.0,68.0
+Leganés,1,Juan Soriano,G,ESP,27.0,,,,,
+Las Palmas,37,Fábio Silva,F,POR,22.0,69.0,51.0,19.0,33.0,49.0
+Las Palmas,16,Oliver McBurnie,F,SCO,29.0,71.0,58.0,22.0,54.0,55.0
+Las Palmas,17,Jaime Mata,F,ESP,36.0,58.0,45.0,27.0,35.0,43.0
+Las Palmas,9,Marc Cardona,F,ESP,29.0,,,,,
+Las Palmas,21,Stefan Bajcetic,M,ESP,20.0,49.0,50.0,53.0,46.0,55.0
+Las Palmas,10,Alberto Moleiro,M,ESP,21.0,64.0,68.0,21.0,27.0,61.0
+Las Palmas,24,Adnan Januzaj,M,BEL,30.0,,,,,
+Las Palmas,19,Sandro Ramírez,M,ESP,29.0,72.0,68.0,27.0,36.0,58.0
+Las Palmas,20,Kirian Rodríguez,M,ESP,29.0,58.0,66.0,36.0,44.0,60.0
+Las Palmas,12,Enzo Loiodice,M,FRA,24.0,51.0,54.0,43.0,28.0,50.0
+Las Palmas,5,Javier Muñoz,M,ESP,30.0,56.0,61.0,35.0,34.0,53.0
+Las Palmas,8,José Campaña,M,ESP,32.0,,,,,
+Las Palmas,14,Manuel Fuster,M,ESP,27.0,61.0,67.0,27.0,36.0,53.0
+Las Palmas,11,Benito Ramírez,M,ESP,29.0,,,,,
+Las Palmas,3,Mika Mármol,D,ESP,23.0,38.0,43.0,73.0,59.0,46.0
+Las Palmas,2,Marvin Park,D,ESP,25.0,39.0,47.0,49.0,43.0,35.0
+Las Palmas,15,Scott McKenna,D,SCO,28.0,34.0,37.0,66.0,51.0,41.0
+Las Palmas,4,Alex Suárez,D,ESP,32.0,35.0,37.0,66.0,59.0,41.0
+Las Palmas,28,Juanma Herzog,D,ESP,21.0,37.0,35.0,77.0,60.0,46.0
+Las Palmas,23,Álex Muñoz,D,ESP,30.0,40.0,40.0,66.0,49.0,45.0
+Las Palmas,2,Andy Pelmard,D,FRA,25.0,,,,,
+Las Palmas,18,Viti Rozada,D,ESP,27.0,41.0,49.0,70.0,54.0,44.0
+Las Palmas,1,Jasper Cillessen,G,NED,36.0,74.0,49.0,76.0,51.0,35.0
+Las Palmas,13,Dinko Horka,G,CRO,26.0,71.0,59.0,76.0,44.0,37.0
+Valladolid,14,Juanmi Latasa,F,ESP,24.0,68.0,50.0,16.0,40.0,47.0
+Valladolid,18,Darwin Machís,F,VEN,32.0,61.0,52.0,27.0,34.0,55.0
+Valladolid,9,Marcos André,F,BRA,28.0,65.0,52.0,15.0,36.0,50.0
+Valladolid,7,Mamadou Sylla,F,SEN,31.0,65.0,47.0,22.0,42.0,48.0
+Valladolid,19,Amath Ndiaye,F,SEN,28.0,,,,,
+Valladolid,21,Selim Amallah,M,MAR,28.0,61.0,59.0,33.0,43.0,60.0
+Valladolid,50,Mario Martín,M,ESP,21.0,52.0,53.0,38.0,35.0,51.0
+Valladolid,11,Raúl Moro,M,ESP,22.0,68.0,73.0,30.0,38.0,72.0
+Valladolid,23,Anuar,M,MAR,30.0,47.0,45.0,45.0,42.0,42.0
+Valladolid,4,Tamás Nikitscher,M,HUN,25.0,46.0,43.0,51.0,46.0,47.0
+Valladolid,8,Florian Grillitsch,M,AUT,29.0,51.0,60.0,51.0,58.0,57.0
+Valladolid,20,Stanko Juric,M,CRO,28.0,47.0,46.0,56.0,53.0,44.0
+Valladolid,10,Iván Sánchez,M,ESP,32.0,61.0,65.0,37.0,48.0,67.0
+Valladolid,28,Chuky,M,ESP,21.0,,,,,
+Valladolid,15,Joseph Aidoo,D,GHA,29.0,,,,,
+Valladolid,6,Cenk Özkaçar,D,TUR,24.0,,,,,
+Valladolid,15,Eray Cömert,D,SUI,27.0,37.0,40.0,64.0,60.0,43.0
+Valladolid,5,Javi Sánchez,D,ESP,28.0,39.0,40.0,65.0,68.0,47.0
+Valladolid,17,Henrique,D,BRA,31.0,,,,,
+Valladolid,2,Luis Pérez,D,ESP,30.0,44.0,57.0,62.0,54.0,51.0
+Valladolid,27,Antonio Candela,D,ITA,25.0,45.0,51.0,49.0,34.0,51.0
+Valladolid,3,David Torres,D,ESP,22.0,35.0,38.0,64.0,51.0,44.0
+Valladolid,13,Karl Hein,G,EST,23.0,70.0,54.0,81.0,55.0,41.0
+Valladolid,1,André Ferreira,G,POR,29.0,,,,,
+Bournemouth,11,Dango Ouattara,F,BUR,23.0,66.0,61.0,43.0,50.0,57.0
+Bournemouth,9,Evanilson,F,BRA,25.0,76.0,54.0,29.0,58.0,56.0
+Bournemouth,17,Luis Sinisterra,F,COL,26.0,59.0,60.0,33.0,40.0,62.0
+Bournemouth,26,Enes Ünal,F,TUR,28.0,,,,,
+Bournemouth,21,Daniel Jebbison,F,CAN,21.0,,,,,
+Bournemouth,49,Dominic Sadi,F,ENG,21.0,56.0,48.0,44.0,46.0,54.0
+Bournemouth,24,Antoine Semenyo,M,GHA,25.0,70.0,67.0,30.0,42.0,62.0
+Bournemouth,19,Justin Kluivert,M,NED,26.0,67.0,67.0,30.0,42.0,59.0
+Bournemouth,12,Tyler Adams,M,USA,26.0,47.0,54.0,67.0,59.0,43.0
+Bournemouth,8,Alex Scott,M,ENG,21.0,55.0,65.0,40.0,40.0,48.0
+Bournemouth,16,Marcus Tavernier,M,ENG,26.0,66.0,79.0,32.0,37.0,61.0
+Bournemouth,10,Ryan Christie,M,SCO,30.0,59.0,70.0,42.0,48.0,58.0
+Bournemouth,7,David Brooks,M,WAL,27.0,62.0,66.0,34.0,40.0,54.0
+Bournemouth,4,Lewis Cook,M,ENG,28.0,56.0,67.0,63.0,61.0,63.0
+Bournemouth,11,Jaidon Anthony,M,ENG,25.0,59.0,63.0,49.0,50.0,56.0
+Bournemouth,8,Joe Rothwell,M,ENG,30.0,55.0,63.0,47.0,49.0,64.0
+Bournemouth,47,Ben Winterburn,M,ENG,20.0,,,,,
+Bournemouth,3,Milo Kerkez,D,HUN,21.0,47.0,55.0,63.0,52.0,47.0
+Bournemouth,22,Julián Araujo,D,MEX,23.0,38.0,43.0,68.0,50.0,44.0
+Bournemouth,27,Illia Zabarnyi,D,UKR,22.0,37.0,42.0,78.0,71.0,46.0
+Bournemouth,5,Marcos Senesi,D,ARG,28.0,40.0,51.0,72.0,76.0,51.0
+Bournemouth,20,Julio Soler,D,ARG,20.0,39.0,43.0,70.0,54.0,44.0
+Bournemouth,26,Chris Mepham,D,WAL,27.0,35.0,38.0,71.0,56.0,46.0
+Bournemouth,15,Adam Smith,D,ENG,34.0,37.0,44.0,60.0,44.0,43.0
+Bournemouth,45,Matai Akinmboni,D,USA,18.0,,,,,
+Bournemouth,23,James Hill,D,ENG,23.0,44.0,46.0,77.0,60.0,47.0
+Bournemouth,32,Mark Travers,G,IRL,26.0,73.0,66.0,61.0,57.0,47.0
+Bournemouth,40,Will Dennis,G,ENG,24.0,,,,,
+Arsenal,7,Bukayo Saka,F,ENG,23.0,83.0,80.0,34.0,57.0,75.0
+Arsenal,9,Gabriel Jesus,F,BRA,28.0,73.0,59.0,34.0,58.0,58.0
+Arsenal,29,Kai Havertz,F,GER,26.0,69.0,58.0,40.0,61.0,52.0
+Arsenal,11,Gabriel Martinelli,F,BRA,24.0,74.0,66.0,30.0,50.0,60.0
+Arsenal,19,Leandro Trossard,F,BEL,30.0,74.0,65.0,29.0,55.0,64.0
+Arsenal,53,Ethan Nwaneri,F,ENG,18.0,71.0,59.0,33.0,36.0,68.0
+Arsenal,8,Martin Ødegaard,M,NOR,26.0,70.0,88.0,33.0,54.0,69.0
+Arsenal,41,Declan Rice,M,ENG,26.0,65.0,74.0,64.0,70.0,66.0
+Arsenal,5,Thomas Partey,M,GHA,32.0,51.0,55.0,62.0,61.0,59.0
+Arsenal,23,Mikel Merino,M,ESP,29.0,64.0,64.0,53.0,59.0,59.0
+Arsenal,2,William Saliba,D,FRA,24.0,35.0,42.0,76.0,66.0,48.0
+Arsenal,6,Gabriel Magalhães,D,BRA,27.0,41.0,40.0,86.0,75.0,47.0
+Arsenal,17,Oleksandr Zinchenko,D,UKR,28.0,50.0,61.0,59.0,50.0,51.0
+Arsenal,33,Riccardo Calafiori,D,ITA,23.0,44.0,52.0,68.0,60.0,50.0
+Arsenal,15,Jakub Kiwior,D,POL,25.0,40.0,48.0,66.0,52.0,47.0
+Arsenal,12,Jurriën Timber,D,NED,24.0,42.0,50.0,69.0,57.0,50.0
+Arsenal,18,Takehiro Tomiyasu,D,JPN,26.0,,,,,
+Arsenal,4,Ben White,D,ENG,27.0,43.0,53.0,67.0,59.0,40.0
+Arsenal,49,Myles Lewis-Skelly,D,ENG,18.0,43.0,51.0,55.0,47.0,53.0
+Arsenal,3,Kieran Tierney,D,SCO,28.0,41.0,49.0,65.0,51.0,49.0
+Arsenal,51,Josh Nichols,D,ENG,18.0,,,,,
+Arsenal,22,David Raya,G,ESP,29.0,82.0,78.0,82.0,80.0,71.0
+Arsenal,32,Neto,G,BRA,35.0,,,,,
+Aston Villa,11,Marco Asensio,F,ESP,29.0,70.0,70.0,37.0,54.0,69.0
+Aston Villa,11,Ollie Watkins,F,ENG,29.0,76.0,59.0,20.0,56.0,49.0
+Aston Villa,17,Donyell Malen,F,NED,26.0,70.0,55.0,27.0,40.0,62.0
+Aston Villa,22,Lewis Dobbin,F,ENG,22.0,,,,,
+Aston Villa,10,Marcus Rashford,M,ENG,27.0,70.0,69.0,35.0,49.0,69.0
+Aston Villa,8,Youri Tielemans,M,BEL,28.0,64.0,75.0,46.0,55.0,65.0
+Aston Villa,27,Morgan Rogers,M,ENG,22.0,69.0,76.0,25.0,39.0,66.0
+Aston Villa,24,Amadou Onana,M,BEL,23.0,54.0,55.0,63.0,57.0,61.0
+Aston Villa,31,Leon Bailey,M,JAM,27.0,63.0,71.0,24.0,29.0,58.0
+Aston Villa,7,John McGinn,M,SCO,30.0,61.0,67.0,32.0,46.0,63.0
+Aston Villa,44,Boubacar Kamara,M,FRA,25.0,50.0,56.0,56.0,57.0,55.0
+Aston Villa,41,Jacob Ramsey,M,ENG,24.0,59.0,61.0,42.0,39.0,58.0
+Aston Villa,6,Ross Barkley,M,ENG,31.0,67.0,69.0,37.0,50.0,75.0
+Aston Villa,29,Kaine Kesler-Hayden,M,ENG,22.0,43.0,46.0,56.0,45.0,49.0
+Aston Villa,2,Matty Cash,D,POL,27.0,44.0,48.0,63.0,49.0,51.0
+Aston Villa,3,Axel Disasi,D,FRA,27.0,40.0,46.0,62.0,50.0,48.0
+Aston Villa,22,Ian Maatsen,D,NED,23.0,48.0,56.0,59.0,51.0,47.0
+Aston Villa,14,Pau Torres,D,ESP,28.0,39.0,44.0,61.0,54.0,54.0
+Aston Villa,12,Lucas Digne,D,FRA,31.0,49.0,66.0,57.0,38.0,53.0
+Aston Villa,4,Ezri Konsa,D,ENG,27.0,36.0,40.0,71.0,58.0,44.0
+Aston Villa,5,Tyrone Mings,D,ENG,32.0,37.0,41.0,77.0,52.0,47.0
+Aston Villa,19,Álex Moreno,D,ESP,32.0,45.0,52.0,50.0,44.0,45.0
+Aston Villa,16,Andrés García,D,ESP,22.0,46.0,54.0,56.0,44.0,50.0
+Aston Villa,26,Lamare Bogarde,D,NED,21.0,37.0,40.0,54.0,42.0,39.0
+Aston Villa,30,Kortney Hause,D,ENG,29.0,,,,,
+Aston Villa,23,Emiliano Martínez,G,ARG,32.0,80.0,72.0,85.0,71.0,63.0
+Aston Villa,25,Robin Olsen,G,SWE,35.0,,,,,
+Aston Villa,18,Joe Gauci,G,AUS,24.0,58.0,66.0,59.0,64.0,60.0
+Brentford,11,Yoane Wissa,F,COD,28.0,77.0,55.0,29.0,57.0,52.0
+Brentford,14,Fabio Carvalho,F,POR,22.0,67.0,55.0,33.0,44.0,52.0
+Brentford,9,Igor Thiago,F,BRA,24.0,,,,,
+Brentford,19,Bryan Mbeumo,M,CMR,25.0,82.0,78.0,34.0,58.0,68.0
+Brentford,24,Mikkel Damsgaard,M,DEN,24.0,66.0,81.0,39.0,46.0,68.0
+Brentford,7,Kevin Schade,M,GER,23.0,66.0,56.0,34.0,49.0,49.0
+Brentford,18,Yehor Yarmolyuk,M,UKR,21.0,52.0,58.0,49.0,60.0,61.0
+Brentford,39,Gustavo Nunes,M,BRA,19.0,61.0,56.0,32.0,38.0,69.0
+Brentford,6,Christian Nørgaard,M,DEN,31.0,56.0,56.0,61.0,67.0,54.0
+Brentford,26,Yunus Konak,M,TUR,19.0,,,,,
+Brentford,27,Vitaly Janelt,M,GER,27.0,53.0,57.0,49.0,48.0,53.0
+Brentford,8,Mathias Jensen,M,DEN,29.0,63.0,74.0,35.0,47.0,65.0
+Brentford,10,Joshua Dasilva,M,ENG,26.0,,,,,
+Brentford,32,Edmond-Paris Maghoma,M,ENG,24.0,,,,,
+Brentford,3,Jayden Meghoma,M,ENG,18.0,39.0,42.0,56.0,40.0,37.0
+Brentford,25,Myles Peart-Harris,M,ENG,22.0,52.0,52.0,34.0,28.0,43.0
+Brentford,28,Ryan Trevitt,M,ENG,22.0,50.0,50.0,44.0,41.0,45.0
+Brentford,4,Sepp van den Berg,D,NED,23.0,38.0,39.0,81.0,68.0,43.0
+Brentford,33,Michael Kayode,D,ITA,20.0,44.0,51.0,68.0,54.0,50.0
+Brentford,22,Nathan Collins,D,IRL,24.0,39.0,43.0,78.0,69.0,44.0
+Brentford,36,Kim Ji-Soo,D,KOR,20.0,,,,,
+Brentford,20,Kristoffer Ajer,D,NOR,27.0,38.0,43.0,60.0,50.0,47.0
+Brentford,5,Ethan Pinnock,D,JAM,32.0,37.0,43.0,72.0,62.0,47.0
+Brentford,2,Aaron Hickey,D,SCO,23.0,,,,,
+Brentford,23,Keane Lewis-Potter,D,ENG,24.0,53.0,58.0,52.0,58.0,55.0
+Brentford,16,Ben Mee,D,ENG,35.0,,,,,
+Brentford,3,Rico Henry,D,ENG,27.0,,,,,
+Brentford,1,Mark Flekken,G,NED,32.0,81.0,72.0,96.0,74.0,53.0
+Brentford,12,Hákon Rafn Valdimarsson,G,ISL,23.0,62.0,64.0,69.0,61.0,49.0
+Brentford,16,Matthew Cox,G,ENG,22.0,,,,,
+Brentford,88,Ellery Balcombe,G,ENG,25.0,52.0,60.0,53.0,56.0,39.0
+Brentford,31,Benjamin Winterbottom,G,ENG,23.0,47.0,45.0,54.0,11.0,15.0
+Brighton,9,João Pedro,F,BRA,23.0,80.0,67.0,24.0,54.0,61.0
+Brighton,18,Danny Welbeck,F,ENG,34.0,70.0,51.0,32.0,55.0,49.0
+Brighton,40,Tom Watson,F,ENG,19.0,,,,,
+Brighton,11,Simon Adingra,M,CIV,23.0,67.0,64.0,35.0,37.0,65.0
+Brighton,22,Kaoru Mitoma,M,JPN,28.0,63.0,69.0,35.0,42.0,63.0
+Brighton,20,Carlos Baleba,M,CMR,21.0,55.0,57.0,55.0,62.0,59.0
+Brighton,17,Yankuba Minteh,M,GAM,20.0,65.0,67.0,38.0,42.0,61.0
+Brighton,7,Jeremy Sarmiento,M,ECU,23.0,57.0,47.0,46.0,43.0,58.0
+Brighton,25,Diego Gómez,M,PAR,22.0,61.0,60.0,44.0,44.0,58.0
+Brighton,6,James Milner,M,ENG,39.0,,,,,
+Brighton,33,Matt O'Riley,M,DEN,24.0,67.0,73.0,48.0,56.0,66.0
+Brighton,14,Georginio Rutter,M,FRA,23.0,66.0,66.0,29.0,42.0,56.0
+Brighton,27,Mats Wieffer,M,NED,25.0,56.0,61.0,66.0,65.0,58.0
+Brighton,8,Brajan Gruda,M,GER,21.0,67.0,70.0,29.0,33.0,67.0
+Brighton,26,Yasin Ayari,M,SWE,21.0,59.0,67.0,50.0,53.0,56.0
+Brighton,7,Solly March,M,ENG,30.0,,,,,
+Brighton,33,Amario Cozier-Duberry,M,ENG,20.0,,,,,
+Brighton,24,Andrew Moran,M,IRL,21.0,54.0,59.0,42.0,39.0,53.0
+Brighton,72,Harry Howell,M,ENG,16.0,,,,,
+Brighton,24,Ferdi Kadýoðlu,D,TUR,25.0,47.0,57.0,63.0,56.0,59.0
+Brighton,30,Pervis Estupiñán,D,ECU,27.0,50.0,60.0,59.0,49.0,55.0
+Brighton,2,Tariq Lamptey,D,GHA,24.0,47.0,49.0,54.0,44.0,46.0
+Brighton,29,Jan Paul van Hecke,D,NED,25.0,41.0,51.0,73.0,70.0,50.0
+Brighton,5,Lewis Dunk,D,ENG,33.0,39.0,47.0,63.0,65.0,48.0
+Brighton,41,Jack Hinshelwood,D,ENG,20.0,50.0,52.0,49.0,49.0,50.0
+Brighton,3,Igor Júlio,D,BRA,27.0,38.0,48.0,65.0,60.0,58.0
+Brighton,34,Joël Veltman,D,NED,33.0,39.0,49.0,69.0,57.0,41.0
+Brighton,4,Adam Webster,D,ENG,30.0,37.0,47.0,70.0,60.0,46.0
+Brighton,16,Eiran Joe Cashin,D,IRL,23.0,36.0,41.0,76.0,62.0,47.0
+Brighton,24,Odeluga Offiah,D,ENG,22.0,34.0,38.0,68.0,47.0,45.0
+Brighton,71,Freddie Simmonds,D,ENG,17.0,,,,,
+Brighton,1,Bart Verbruggen,G,NED,22.0,76.0,67.0,86.0,65.0,50.0
+Brighton,23,Jason Steele,G,ENG,34.0,,,,,
+Brighton,37,Tom McGill,G,CAN,25.0,52.0,52.0,54.0,44.0,47.0
+Brighton,39,Carl Rushworth,G,ENG,23.0,,,,,
+Burnley,17,Lyle Foster,F,RSA,24.0,63.0,52.0,28.0,39.0,53.0
+Burnley,19,Zian Flemming,F,NED,26.0,65.0,46.0,40.0,57.0,48.0
+Burnley,14,Michael Obafemi,F,IRL,24.0,56.0,42.0,29.0,37.0,44.0
+Burnley,34,Jaydon Banel,F,NED,20.0,59.0,48.0,36.0,42.0,53.0
+Burnley,48,Enock Agyei,F,BEL,20.0,,,,,
+Burnley,11,Oluwaseun Adewumi,F,AUT,20.0,60.0,49.0,27.0,36.0,51.0
+Burnley,15,Dara Costelloe,F,IRL,22.0,60.0,43.0,31.0,41.0,49.0
+Burnley,28,Hannibal Mejbri,M,TUN,22.0,51.0,54.0,41.0,37.0,46.0
+Burnley,10,Marcus Edwards,M,ENG,26.0,65.0,60.0,24.0,34.0,60.0
+Burnley,10,Manuel Benson,M,ANG,28.0,,,,,
+Burnley,30,Luca Koleosho,M,ITA,20.0,57.0,55.0,34.0,32.0,55.0
+Burnley,31,Mike Trésor,M,BEL,26.0,,,,,
+Burnley,8,Josh Brownhill,M,ENG,29.0,59.0,56.0,56.0,56.0,56.0
+Burnley,21,Aaron Ramsey,M,ENG,22.0,,,,,
+Burnley,24,Josh Cullen,M,IRL,29.0,51.0,56.0,60.0,58.0,56.0
+Burnley,11,Jaidon Anthony,M,ENG,25.0,59.0,63.0,49.0,50.0,56.0
+Burnley,6,Jonjo Shelvey,M,ENG,33.0,,,,,
+Burnley,15,Nathan Redmond,M,ENG,31.0,,,,,
+Burnley,35,Ashley Barnes,M,ENG,35.0,55.0,47.0,34.0,35.0,44.0
+Burnley,29,Josh Laurent,M,ENG,30.0,48.0,51.0,60.0,56.0,48.0
+Burnley,2,Oliver Sonne,D,PER,24.0,43.0,50.0,53.0,35.0,47.0
+Burnley,12,Bashir Humphreys,D,ENG,22.0,36.0,40.0,70.0,51.0,37.0
+Burnley,6,Conrad Jaden Egan-Riley,D,ENG,22.0,35.0,41.0,79.0,66.0,47.0
+Burnley,5,Maxime Estève,D,FRA,23.0,34.0,35.0,80.0,65.0,43.0
+Burnley,23,Lucas Pires,D,BRA,24.0,42.0,52.0,68.0,52.0,48.0
+Burnley,14,Connor Roberts,D,WAL,29.0,39.0,45.0,69.0,54.0,47.0
+Burnley,4,Joe Worrall,D,ENG,28.0,,,,,
+Burnley,5,Jordan Beyer,D,GER,25.0,,,,,
+Burnley,3,Shurandy Sambo,D,NED,23.0,,,,,
+Burnley,1,James Trafford,G,ENG,22.0,70.0,73.0,66.0,73.0,64.0
+Burnley,20,Etienne Green,G,ENG,24.0,,,,,
+Burnley,32,Václav Hladky,G,CZE,34.0,,,,,
+Chelsea,15,Nicolas Jackson,F,SEN,24.0,70.0,58.0,24.0,45.0,57.0
+Chelsea,18,Christopher Nkunku,F,FRA,27.0,66.0,56.0,35.0,60.0,54.0
+Chelsea,30,Raheem Sterling,F,ENG,30.0,65.0,65.0,25.0,44.0,60.0
+Chelsea,38,Marc Guiu,F,ESP,19.0,66.0,43.0,38.0,55.0,55.0
+Chelsea,9,Liam Delap,F,ENG,22.0,70.0,50.0,14.0,40.0,56.0
+Chelsea,22,Armando Broja,F,ALB,23.0,,,,,
+Chelsea,99,David Datro Fofana,F,CIV,22.0,,,,,
+Chelsea,10,Cole Palmer,M,ENG,23.0,76.0,85.0,35.0,57.0,75.0
+Chelsea,8,Enzo Fernández,M,ARG,24.0,64.0,74.0,45.0,54.0,65.0
+Chelsea,19,Jadon Sancho,M,ENG,25.0,62.0,67.0,32.0,35.0,68.0
+Chelsea,10,Mykhaylo Mudryk,M,UKR,24.0,62.0,66.0,31.0,34.0,65.0
+Chelsea,25,Moisés Caicedo,M,ECU,23.0,54.0,63.0,69.0,73.0,63.0
+Chelsea,11,Noni Madueke,M,ENG,23.0,64.0,64.0,32.0,43.0,67.0
+Chelsea,7,Pedro Neto,M,POR,25.0,70.0,74.0,33.0,49.0,67.0
+Chelsea,17,Andrey Santos,M,BRA,21.0,64.0,61.0,64.0,65.0,63.0
+Chelsea,45,Roméo Lavia,M,BEL,21.0,,,,,
+Chelsea,22,Kiernan Dewsbury-Hall,M,ENG,26.0,60.0,64.0,45.0,50.0,60.0
+Chelsea,32,Tyrique George,M,ENG,19.0,,,,,
+Chelsea,26,Lesley Ugochukwu,M,FRA,21.0,49.0,53.0,42.0,37.0,60.0
+Chelsea,14,Dário Essugo,M,POR,20.0,51.0,51.0,55.0,53.0,51.0
+Chelsea,39,Mathis Amougou,M,FRA,19.0,,,,,
+Chelsea,24,Reece James,D,ENG,25.0,51.0,61.0,57.0,50.0,61.0
+Chelsea,3,Marc Cucurella,D,ESP,26.0,43.0,50.0,69.0,57.0,44.0
+Chelsea,6,Levi Colwill,D,ENG,22.0,38.0,45.0,78.0,60.0,46.0
+Chelsea,27,Malo Gusto,D,FRA,22.0,43.0,59.0,55.0,45.0,45.0
+Chelsea,25,Ben Chilwell,D,ENG,28.0,,,,,
+Chelsea,29,Wesley Fofana,D,FRA,24.0,,,,,
+Chelsea,12,Renato Veiga,D,POR,21.0,45.0,48.0,68.0,63.0,50.0
+Chelsea,5,Benoît Badiashile,D,FRA,24.0,34.0,39.0,66.0,46.0,44.0
+Chelsea,23,Trevoh Chalobah,D,ENG,25.0,41.0,43.0,70.0,59.0,45.0
+Chelsea,4,Tosin Adarabioyo,D,ENG,27.0,39.0,41.0,71.0,63.0,51.0
+Chelsea,34,Josh Acheampong,D,ENG,19.0,,,,,
+Chelsea,30,Aaron Anselmino,D,ARG,20.0,40.0,43.0,77.0,64.0,49.0
+Chelsea,2,Alfie Gilchrist,D,ENG,21.0,36.0,40.0,70.0,56.0,40.0
+Chelsea,19,Mamadou Sarr,D,FRA,19.0,34.0,42.0,69.0,57.0,44.0
+Chelsea,64,Genesis Antwi,D,SWE,18.0,,,,,
+Chelsea,13,Kepa Arrizabalaga,G,ESP,30.0,82.0,76.0,84.0,68.0,62.0
+Chelsea,1,Robert Sánchez,G,ESP,27.0,74.0,69.0,78.0,55.0,73.0
+Chelsea,12,Filip Jørgensen,G,DEN,23.0,74.0,58.0,74.0,48.0,46.0
+Chelsea,47,Lucas Bergström,G,FIN,22.0,,,,,
+Chelsea,36,Gabriel Slonina,G,USA,21.0,,,,,
+Chelsea,39,Mike Penders,G,BEL,19.0,64.0,61.0,68.0,55.0,42.0
+Crystal Palace,7,Ismaïla Sarr,F,SEN,27.0,73.0,66.0,36.0,52.0,51.0
+Crystal Palace,10,Eberechi Eze,F,ENG,26.0,84.0,77.0,31.0,60.0,84.0
+Crystal Palace,9,Edward Nketiah,F,ENG,26.0,67.0,46.0,29.0,57.0,57.0
+Crystal Palace,14,Jean-Philippe Mateta,F,FRA,27.0,73.0,52.0,24.0,48.0,55.0
+Crystal Palace,11,Matheus França,F,BRA,21.0,,,,,
+Crystal Palace,12,Daniel Muñoz,M,COL,29.0,56.0,64.0,72.0,64.0,51.0
+Crystal Palace,18,Daichi Kamada,M,JPN,28.0,62.0,62.0,48.0,55.0,60.0
+Crystal Palace,8,Jefferson Lerma,M,COL,30.0,52.0,53.0,61.0,58.0,51.0
+Crystal Palace,20,Adam Wharton,M,ENG,21.0,57.0,65.0,45.0,45.0,54.0
+Crystal Palace,28,Cheick Doucouré,M,MLI,25.0,,,,,
+Crystal Palace,3,Tyrick Mitchell,M,ENG,25.0,51.0,59.0,65.0,46.0,48.0
+Crystal Palace,11,Jesurun Rak-Sakyi,M,ENG,22.0,52.0,52.0,41.0,33.0,59.0
+Crystal Palace,19,Will Hughes,M,ENG,30.0,54.0,62.0,52.0,48.0,49.0
+Crystal Palace,21,Romain Esse,M,ENG,20.0,57.0,58.0,45.0,46.0,53.0
+Crystal Palace,15,Malcolm Ebiowei,M,ENG,21.0,,,,,
+Crystal Palace,4,David Ozoh,M,ENG,20.0,,,,,
+Crystal Palace,55,Justin Devenny,M,NIR,21.0,,,,,
+Crystal Palace,8,Kaden Rodney,M,ENG,20.0,,,,,
+Crystal Palace,34,Chadi Riad,D,MAR,22.0,,,,,
+Crystal Palace,6,Marc Guéhi,D,ENG,24.0,40.0,49.0,79.0,68.0,48.0
+Crystal Palace,5,Maxence Lacroix,D,FRA,25.0,40.0,45.0,85.0,74.0,48.0
+Crystal Palace,26,Chris Richards,D,USA,25.0,38.0,38.0,79.0,64.0,39.0
+Crystal Palace,5,Rob Holding,D,ENG,29.0,,,,,
+Crystal Palace,15,Jeffrey Schlupp,D,GHA,32.0,49.0,51.0,52.0,47.0,44.0
+Crystal Palace,17,Nathaniel Clyne,D,ENG,34.0,41.0,47.0,59.0,39.0,49.0
+Crystal Palace,2,Joel Ward,D,ENG,35.0,,,,,
+Crystal Palace,58,Caleb Kporha,D,ENG,18.0,,,,,
+Crystal Palace,1,Dean Henderson,G,ENG,28.0,83.0,77.0,71.0,71.0,62.0
+Crystal Palace,30,Matt Turner,G,USA,31.0,64.0,66.0,64.0,58.0,54.0
+Crystal Palace,1,Joe Whitworth,G,ENG,21.0,54.0,60.0,58.0,49.0,54.0
+Crystal Palace,31,Remi Matthews,G,ENG,31.0,,,,,
+Everton,9,Dominic Calvert-Lewin,F,ENG,28.0,62.0,46.0,27.0,41.0,38.0
+Everton,14,Beto,F,GBS,27.0,71.0,51.0,22.0,50.0,46.0
+Everton,17,Youssef Chermiti,F,POR,21.0,,,,,
+Everton,10,Iliman Ndiaye,M,SEN,25.0,66.0,56.0,43.0,51.0,71.0
+Everton,27,Idrissa Gueye,M,SEN,35.0,52.0,55.0,73.0,73.0,50.0
+Everton,24,Carlos Alcaraz,M,ARG,22.0,63.0,64.0,40.0,53.0,56.0
+Everton,29,Jesper Lindstrøm,M,DEN,25.0,52.0,61.0,40.0,43.0,35.0
+Everton,7,Dwight McNeil,M,ENG,25.0,75.0,88.0,31.0,47.0,78.0
+Everton,37,James Garner,M,ENG,24.0,54.0,61.0,66.0,64.0,56.0
+Everton,8,Orel Mangala,M,BEL,27.0,51.0,49.0,55.0,58.0,52.0
+Everton,16,Abdoulaye Doucouré,M,MLI,32.0,57.0,60.0,35.0,42.0,50.0
+Everton,11,Jack Harrison,M,ENG,28.0,61.0,65.0,29.0,34.0,53.0
+Everton,42,Tim Iroegbunam,M,ENG,21.0,,,,,
+Everton,19,Vitaliy Mykolenko,D,UKR,26.0,44.0,53.0,72.0,60.0,47.0
+Everton,32,Jarrad Branthwaite,D,ENG,22.0,37.0,41.0,87.0,75.0,44.0
+Everton,18,Ashley Young,D,ENG,39.0,49.0,60.0,69.0,59.0,54.0
+Everton,6,James Tarkowski,D,ENG,32.0,41.0,53.0,90.0,89.0,51.0
+Everton,15,Jake O'Brien,D,IRL,24.0,40.0,45.0,71.0,60.0,49.0
+Everton,23,Séamus Coleman,D,IRL,36.0,,,,,
+Everton,5,Michael Keane,D,ENG,32.0,43.0,45.0,67.0,64.0,51.0
+Everton,2,Nathan Patterson,D,SCO,23.0,,,,,
+Everton,3,Mason Holgate,D,JAM,28.0,35.0,37.0,65.0,54.0,41.0
+Everton,1,Jordan Pickford,G,ENG,31.0,83.0,70.0,88.0,80.0,73.0
+Everton,31,Asmir Begovic,G,BIH,38.0,,,,,
+Everton,12,João Virgínia,G,POR,25.0,,,,,
+Everton,30,Harry Tyrer,G,ENG,23.0,52.0,53.0,52.0,42.0,46.0
+Fulham,7,Raúl Jiménez,F,MEX,34.0,76.0,51.0,23.0,49.0,54.0
+Fulham,11,Adama Traoré,F,ESP,29.0,67.0,75.0,23.0,32.0,68.0
+Fulham,22,Willian,F,BRA,36.0,64.0,67.0,34.0,47.0,62.0
+Fulham,19,Reiss Nelson,F,ENG,25.0,,,,,
+Fulham,9,Rodrigo Muniz,F,BRA,24.0,75.0,48.0,25.0,58.0,46.0
+Fulham,12,Carlos Vinícius,F,BRA,30.0,,,,,
+Fulham,47,Martial Godo,F,CIV,22.0,,,,,
+Fulham,18,Andreas Pereira,M,BRA,29.0,67.0,81.0,25.0,24.0,64.0
+Fulham,32,Emile Smith Rowe,M,ENG,24.0,58.0,55.0,38.0,39.0,56.0
+Fulham,17,Alex Iwobi,M,NGR,29.0,68.0,74.0,33.0,45.0,67.0
+Fulham,8,Harry Wilson,M,WAL,28.0,70.0,67.0,38.0,51.0,62.0
+Fulham,20,Saa Lukic,M,SRB,28.0,52.0,57.0,53.0,53.0,52.0
+Fulham,16,Sander Berge,M,NOR,27.0,50.0,59.0,56.0,62.0,58.0
+Fulham,30,Ryan Sessegnon,M,ENG,25.0,,,,,
+Fulham,10,Tom Cairney,M,SCO,34.0,60.0,65.0,41.0,47.0,65.0
+Fulham,6,Harrison Reed,M,ENG,30.0,48.0,53.0,37.0,32.0,39.0
+Fulham,26,Luke Harris,M,WAL,20.0,49.0,43.0,47.0,42.0,44.0
+Fulham,33,Antonee Robinson,D,USA,27.0,49.0,64.0,64.0,50.0,53.0
+Fulham,3,Calvin Bassey,D,NGR,25.0,36.0,40.0,67.0,51.0,45.0
+Fulham,21,Timothy Castagne,D,BEL,29.0,39.0,49.0,66.0,50.0,41.0
+Fulham,5,Joachim Andersen,D,DEN,29.0,42.0,51.0,76.0,75.0,53.0
+Fulham,2,Kenny Tete,D,NED,29.0,43.0,52.0,78.0,64.0,45.0
+Fulham,31,Issa Diop,D,FRA,28.0,35.0,40.0,70.0,56.0,42.0
+Fulham,15,Jorge Cuenca,D,ESP,25.0,,,,,
+Fulham,24,Joshua King,D,ENG,18.0,,,,,
+Fulham,1,Bernd Leno,G,GER,33.0,65.0,65.0,90.0,69.0,50.0
+Fulham,23,Steven Benda,G,GER,26.0,,,,,
+Leeds United,9,Patrick Bamford,F,ENG,31.0,,,,,
+Leeds United,10,Joël Piroe,F,NED,25.0,64.0,50.0,35.0,49.0,51.0
+Leeds United,19,Mateo Joseph,F,ESP,21.0,,,,,
+Leeds United,20,Sam Greenwood,F,ENG,23.0,63.0,56.0,34.0,45.0,55.0
+Leeds United,7,Daniel James,M,WAL,27.0,62.0,61.0,34.0,31.0,55.0
+Leeds United,29,Wilfried Gnonto,M,ITA,21.0,60.0,58.0,35.0,37.0,58.0
+Leeds United,22,Ao Tanaka,M,JPN,26.0,52.0,52.0,57.0,55.0,53.0
+Leeds United,11,Brenden Aaronson,M,USA,24.0,54.0,58.0,33.0,33.0,51.0
+Leeds United,44,Ilia Gruev,M,BUL,25.0,50.0,53.0,67.0,58.0,51.0
+Leeds United,17,Largie Ramazani,M,BEL,24.0,62.0,63.0,30.0,46.0,44.0
+Leeds United,30,Joe Gelhardt,M,ENG,23.0,59.0,52.0,24.0,26.0,58.0
+Leeds United,18,Darko Gyabi,M,ENG,21.0,47.0,46.0,44.0,38.0,51.0
+Leeds United,8,Joe Rothwell,M,ENG,30.0,55.0,63.0,47.0,49.0,64.0
+Leeds United,27,Charlie Crew,M,WAL,19.0,,,,,
+Leeds United,4,Ethan Ampadu,D,WAL,24.0,43.0,50.0,70.0,64.0,49.0
+Leeds United,3,Junior Firpo,D,DOM,28.0,47.0,58.0,66.0,52.0,50.0
+Leeds United,5,Pascal Struijk,D,NED,25.0,38.0,38.0,70.0,54.0,42.0
+Leeds United,39,Maximilian Wöber,D,AUT,27.0,39.0,42.0,79.0,62.0,44.0
+Leeds United,6,Joe Rodon,D,WAL,27.0,34.0,40.0,77.0,62.0,45.0
+Leeds United,2,Jayden Bogle,D,ENG,24.0,43.0,47.0,58.0,46.0,45.0
+Leeds United,33,Isaac Schmidt,D,SUI,25.0,42.0,50.0,63.0,43.0,53.0
+Leeds United,23,Josuha Guilavogui,D,FRA,34.0,,,,,
+Leeds United,25,Sam Byram,D,ENG,31.0,39.0,43.0,69.0,49.0,44.0
+Leeds United,1,Illan Meslier,G,FRA,25.0,64.0,69.0,62.0,64.0,55.0
+Leeds United,26,Karl Darlow,G,WAL,34.0,,,,,
+Leeds United,21,Alex Cairns,G,ENG,32.0,,,,,
+Liverpool,7,Luis Díaz,F,COL,28.0,75.0,66.0,25.0,51.0,73.0
+Liverpool,10,Florian Wirtz,F,GER,22.0,86.0,85.0,26.0,62.0,86.0
+Liverpool,9,Darwin Núñez,F,URU,26.0,71.0,54.0,33.0,58.0,53.0
+Liverpool,20,Diogo Jota,F,POR,28.0,71.0,55.0,32.0,57.0,50.0
+Liverpool,14,Federico Chiesa,F,ITA,27.0,76.0,66.0,31.0,57.0,58.0
+Liverpool,11,Mohamed Salah,M,EGY,33.0,86.0,86.0,29.0,55.0,67.0
+Liverpool,10,Alexis Mac Allister,M,ARG,26.0,62.0,68.0,58.0,64.0,61.0
+Liverpool,8,Dominik Szoboszlai,M,HUN,24.0,70.0,76.0,43.0,56.0,68.0
+Liverpool,18,Cody Gakpo,M,NED,26.0,78.0,72.0,32.0,51.0,72.0
+Liverpool,38,Ryan Gravenberch,M,NED,23.0,55.0,60.0,59.0,64.0,59.0
+Liverpool,19,Harvey Elliott,M,ENG,22.0,68.0,68.0,35.0,50.0,67.0
+Liverpool,3,Wataru Endo,M,JPN,32.0,49.0,51.0,54.0,50.0,50.0
+Liverpool,17,Curtis Jones,M,ENG,24.0,58.0,58.0,40.0,45.0,54.0
+Liverpool,50,Ben Doak,M,SCO,19.0,58.0,61.0,34.0,31.0,57.0
+Liverpool,6,Tyler Morton,M,ENG,22.0,53.0,56.0,53.0,50.0,58.0
+Liverpool,4,Virgil van Dijk,D,NED,33.0,42.0,49.0,83.0,83.0,53.0
+Liverpool,26,Andrew Robertson,D,SCO,31.0,49.0,65.0,56.0,45.0,54.0
+Liverpool,5,Ibrahima Konaté,D,FRA,26.0,38.0,40.0,76.0,62.0,46.0
+Liverpool,21,Konstantinos Tsimikas,D,GRE,29.0,48.0,64.0,69.0,59.0,58.0
+Liverpool,84,Conor Bradley,D,NIR,21.0,48.0,56.0,54.0,38.0,48.0
+Liverpool,2,Joe Gomez,D,ENG,28.0,40.0,50.0,66.0,58.0,46.0
+Liverpool,78,Jarell Quansah,D,ENG,22.0,35.0,41.0,66.0,55.0,44.0
+Liverpool,12,Nathaniel Phillips,D,ENG,28.0,37.0,39.0,74.0,54.0,43.0
+Liverpool,14,Rhys Williams,D,ENG,24.0,34.0,34.0,59.0,45.0,40.0
+Liverpool,21,Calvin Ramsay,D,SCO,21.0,,,,,
+Liverpool,1,Alisson,G,BRA,32.0,80.0,71.0,84.0,76.0,68.0
+Liverpool,62,Caoimhin Kelleher,G,IRL,26.0,76.0,62.0,79.0,63.0,51.0
+Liverpool,56,Vítezslav Jaro,G,CZE,23.0,,,,,
+Liverpool,1,Harvey Davies,G,ENG,21.0,,,,,
+Liverpool,91,Ármin Pécsi,G,HUN,20.0,56.0,58.0,50.0,46.0,36.0
+Manchester City,9,Erling Haaland,F,NOR,24.0,82.0,51.0,31.0,74.0,63.0
+Manchester City,7,Omar Marmoush,F,EGY,26.0,84.0,73.0,24.0,54.0,66.0
+Manchester City,17,Kevin De Bruyne,M,BEL,33.0,81.0,97.0,35.0,56.0,75.0
+Manchester City,47,Phil Foden,M,ENG,25.0,73.0,75.0,30.0,50.0,69.0
+Manchester City,16,Rodri,M,ESP,29.0,,,,,
+Manchester City,20,Bernardo Silva,M,POR,30.0,63.0,73.0,46.0,57.0,64.0
+Manchester City,19,Ýlkay Gündoðan,M,GER,34.0,63.0,77.0,37.0,57.0,67.0
+Manchester City,11,Jérémy Doku,M,BEL,23.0,75.0,80.0,33.0,44.0,91.0
+Manchester City,26,Savinho,M,BRA,21.0,73.0,79.0,31.0,48.0,71.0
+Manchester City,10,Jack Grealish,M,ENG,29.0,68.0,75.0,39.0,48.0,72.0
+Manchester City,8,Mateo Kovacic,M,CRO,31.0,60.0,65.0,49.0,57.0,66.0
+Manchester City,29,Rayan Cherki,M,FRA,21.0,80.0,92.0,20.0,44.0,84.0
+Manchester City,30,Claudio Echeverri,M,ARG,19.0,61.0,64.0,34.0,38.0,60.0
+Manchester City,21,Rayan Aït-Nouri,M,ALG,24.0,56.0,64.0,46.0,38.0,68.0
+Manchester City,4,Tijjani Reijnders,M,NED,26.0,64.0,69.0,43.0,61.0,63.0
+Manchester City,27,Matheus Nunes,M,POR,26.0,62.0,74.0,53.0,52.0,65.0
+Manchester City,52,Oscar Bobb,M,NOR,21.0,,,,,
+Manchester City,14,Nico González,M,ESP,23.0,57.0,56.0,50.0,55.0,57.0
+Manchester City,87,James McAtee,M,ENG,22.0,65.0,59.0,31.0,42.0,59.0
+Manchester City,75,Nico O'Reilly,M,ENG,20.0,55.0,57.0,50.0,48.0,62.0
+Manchester City,24,Joko Gvardiol,D,CRO,23.0,45.0,52.0,69.0,61.0,58.0
+Manchester City,3,Rúben Dias,D,POR,28.0,37.0,44.0,76.0,69.0,51.0
+Manchester City,45,Abdukodir Khusanov,D,UZB,21.0,38.0,40.0,80.0,66.0,43.0
+Manchester City,5,John Stones,D,ENG,31.0,43.0,49.0,71.0,69.0,54.0
+Manchester City,6,Nathan Aké,D,NED,30.0,39.0,44.0,66.0,52.0,47.0
+Manchester City,25,Manuel Akanji,D,SUI,29.0,39.0,50.0,64.0,63.0,51.0
+Manchester City,82,Rico Lewis,D,ENG,20.0,46.0,55.0,53.0,52.0,46.0
+Manchester City,22,Vitor Reis,D,BRA,19.0,36.0,40.0,70.0,57.0,47.0
+Manchester City,31,Ederson,G,BRA,31.0,70.0,59.0,86.0,60.0,62.0
+Manchester City,18,Stefan Ortega,G,GER,32.0,68.0,54.0,80.0,58.0,60.0
+Manchester City,33,Scott Carson,G,ENG,39.0,,,,,
+Manchester City,13,Marcus Bettinelli,G,ENG,33.0,,,,,
+Manchester Utd,17,Alejandro Garnacho,F,ARG,20.0,66.0,64.0,25.0,43.0,55.0
+Manchester Utd,9,Rasmus Højlund,F,DEN,22.0,66.0,50.0,15.0,37.0,48.0
+Manchester Utd,11,Joshua Zirkzee,F,NED,24.0,70.0,58.0,27.0,51.0,53.0
+Manchester Utd,9,Ethan Wheatley,F,ENG,19.0,,,,,
+Manchester Utd,8,Bruno Fernandes,M,POR,30.0,80.0,92.0,43.0,69.0,77.0
+Manchester Utd,18,Casemiro,M,BRA,33.0,57.0,63.0,64.0,58.0,56.0
+Manchester Utd,37,Kobbie Mainoo,M,ENG,20.0,55.0,56.0,42.0,43.0,55.0
+Manchester Utd,16,Amad Diallo,M,CIV,22.0,74.0,71.0,36.0,47.0,68.0
+Manchester Utd,7,Mason Mount,M,ENG,26.0,54.0,52.0,41.0,48.0,45.0
+Manchester Utd,14,Christian Eriksen,M,DEN,33.0,69.0,78.0,39.0,52.0,67.0
+Manchester Utd,25,Manuel Ugarte,M,URU,24.0,51.0,54.0,58.0,59.0,53.0
+Manchester Utd,13,Patrick Dorgu,M,DEN,20.0,53.0,56.0,46.0,39.0,40.0
+Manchester Utd,43,Toby Collyer,M,ENG,21.0,,,,,
+Manchester Utd,18,Daniel Gore,M,ENG,20.0,,,,,
+Manchester Utd,6,Lisandro Martínez,D,ARG,27.0,44.0,51.0,75.0,68.0,56.0
+Manchester Utd,3,Noussair Mazraoui,D,MAR,27.0,44.0,53.0,72.0,56.0,54.0
+Manchester Utd,4,Matthijs de Ligt,D,NED,25.0,39.0,39.0,72.0,57.0,45.0
+Manchester Utd,5,Harry Maguire,D,ENG,32.0,41.0,48.0,75.0,65.0,50.0
+Manchester Utd,20,Diogo Dalot,D,POR,26.0,52.0,63.0,60.0,51.0,57.0
+Manchester Utd,15,Leny Yoro,D,FRA,19.0,35.0,38.0,71.0,61.0,45.0
+Manchester Utd,23,Luke Shaw,D,ENG,29.0,37.0,49.0,56.0,43.0,47.0
+Manchester Utd,2,Victor Lindelöf,D,SWE,30.0,35.0,41.0,65.0,50.0,45.0
+Manchester Utd,35,Jonny Evans,D,NIR,37.0,35.0,37.0,71.0,54.0,46.0
+Manchester Utd,41,Harry Amass,D,ENG,18.0,,,,,
+Manchester Utd,26,Ayden Heaven,D,ENG,18.0,,,,,
+Manchester Utd,24,André Onana,G,CMR,29.0,69.0,64.0,80.0,62.0,49.0
+Manchester Utd,1,Altay Bayýndýr,G,TUR,27.0,,,,,
+Manchester Utd,22,Tom Heaton,G,ENG,39.0,,,,,
+Newcastle Utd,14,Alexander Isak,F,SWE,25.0,84.0,62.0,23.0,58.0,68.0
+Newcastle Utd,10,Anthony Gordon,F,ENG,24.0,76.0,68.0,28.0,49.0,64.0
+Newcastle Utd,11,Harvey Barnes,F,ENG,27.0,75.0,63.0,29.0,51.0,64.0
+Newcastle Utd,9,Callum Wilson,F,ENG,33.0,67.0,44.0,12.0,47.0,43.0
+Newcastle Utd,23,Jacob Murphy,F,ENG,30.0,75.0,72.0,29.0,43.0,68.0
+Newcastle Utd,18,William Osula,F,DEN,21.0,,,,,
+Newcastle Utd,39,Bruno Guimarães,M,BRA,27.0,62.0,72.0,43.0,52.0,62.0
+Newcastle Utd,8,Sandro Tonali,M,ITA,25.0,59.0,60.0,56.0,62.0,57.0
+Newcastle Utd,7,Joelinton,M,BRA,28.0,57.0,60.0,43.0,50.0,49.0
+Newcastle Utd,28,Joe Willock,M,ENG,25.0,53.0,59.0,38.0,46.0,45.0
+Newcastle Utd,67,Lewis Miley,M,ENG,19.0,55.0,55.0,41.0,35.0,55.0
+Newcastle Utd,36,Sean Longstaff,M,ENG,27.0,52.0,57.0,48.0,54.0,47.0
+Newcastle Utd,45,Isaac Hayden,M,JAM,30.0,45.0,42.0,56.0,49.0,44.0
+Newcastle Utd,27,Joe White,M,ENG,22.0,56.0,52.0,45.0,44.0,56.0
+Newcastle Utd,2,Kieran Trippier,D,ENG,34.0,50.0,69.0,63.0,49.0,58.0
+Newcastle Utd,20,Lewis Hall,D,ENG,20.0,47.0,61.0,71.0,55.0,52.0
+Newcastle Utd,21,Valentino Livramento,D,ENG,22.0,43.0,52.0,60.0,46.0,46.0
+Newcastle Utd,4,Sven Botman,D,NED,25.0,,,,,
+Newcastle Utd,5,Fabian Schär,D,SUI,33.0,43.0,47.0,79.0,78.0,50.0
+Newcastle Utd,33,Dan Burn,D,ENG,33.0,38.0,41.0,77.0,59.0,40.0
+Newcastle Utd,3,Jamal Lewis,D,NIR,27.0,,,,,
+Newcastle Utd,6,Jamaal Lascelles,D,ENG,31.0,,,,,
+Newcastle Utd,13,Matt Targett,D,ENG,29.0,,,,,
+Newcastle Utd,17,Emil Krafth,D,SWE,30.0,35.0,43.0,70.0,51.0,43.0
+Newcastle Utd,37,Alex Murphy,D,IRL,21.0,,,,,
+Newcastle Utd,20,Harrison Ashby,D,SCO,23.0,39.0,42.0,57.0,34.0,39.0
+Newcastle Utd,22,Nick Pope,G,ENG,33.0,85.0,82.0,70.0,76.0,77.0
+Newcastle Utd,19,Odysseas Vlachodimos,G,GRE,31.0,,,,,
+Newcastle Utd,1,Martin Dúbravka,G,SVK,36.0,83.0,76.0,76.0,78.0,63.0
+Newcastle Utd,26,John Ruddy,G,ENG,38.0,,,,,
+Newcastle Utd,29,Mark Gillespie,G,ENG,33.0,,,,,
+Nottingham Forest,11,Chris Wood,F,NZL,33.0,73.0,47.0,24.0,51.0,55.0
+Nottingham Forest,24,Ramón Sosa,F,PAR,25.0,66.0,61.0,35.0,39.0,69.0
+Nottingham Forest,9,Taiwo Awoniyi,F,NGR,27.0,66.0,51.0,22.0,38.0,52.0
+Nottingham Forest,20,Jota Silva,F,POR,25.0,72.0,59.0,31.0,47.0,51.0
+Nottingham Forest,42,Emmanuel Dennis,F,NGR,27.0,,,,,
+Nottingham Forest,6,Ibrahim Sangaré,M,CIV,27.0,54.0,58.0,63.0,58.0,53.0
+Nottingham Forest,14,Callum Hudson-Odoi,M,ENG,24.0,69.0,70.0,33.0,42.0,72.0
+Nottingham Forest,21,Anthony Elanga,M,SWE,23.0,68.0,71.0,28.0,30.0,52.0
+Nottingham Forest,10,Morgan Gibbs-White,M,ENG,25.0,72.0,82.0,34.0,53.0,64.0
+Nottingham Forest,28,Danilo,M,BRA,24.0,,,,,
+Nottingham Forest,16,Nicolás Domínguez,M,ARG,26.0,52.0,56.0,63.0,60.0,47.0
+Nottingham Forest,8,Elliot Anderson,M,ENG,22.0,59.0,65.0,42.0,40.0,58.0
+Nottingham Forest,22,Ryan Yates,M,ENG,27.0,52.0,47.0,58.0,59.0,46.0
+Nottingham Forest,17,Eric da Silva Moreira,M,GER,19.0,,,,,
+Nottingham Forest,8,Lewis O'Brien,M,ENG,26.0,51.0,52.0,53.0,50.0,50.0
+Nottingham Forest,47,Josh Bowler,M,ENG,26.0,52.0,47.0,38.0,36.0,47.0
+Nottingham Forest,5,Murillo,D,BRA,22.0,43.0,48.0,83.0,74.0,54.0
+Nottingham Forest,31,Nikola Milenkovic,D,SRB,27.0,37.0,44.0,83.0,76.0,48.0
+Nottingham Forest,34,Ola Aina,D,NGR,28.0,44.0,49.0,66.0,51.0,53.0
+Nottingham Forest,7,Neco Williams,D,WAL,24.0,45.0,53.0,68.0,55.0,46.0
+Nottingham Forest,4,Morato,D,BRA,23.0,35.0,41.0,66.0,49.0,42.0
+Nottingham Forest,30,Willy Boly,D,CIV,34.0,,,,,
+Nottingham Forest,19,Álex Moreno,D,ESP,32.0,45.0,52.0,50.0,44.0,45.0
+Nottingham Forest,15,Harry Toffolo,D,ENG,29.0,,,,,
+Nottingham Forest,44,Zach Abbott,D,ENG,19.0,,,,,
+Nottingham Forest,24,Tyler Bindon,D,NZL,20.0,34.0,36.0,68.0,51.0,43.0
+Nottingham Forest,33,Carlos Miguel,G,BRA,26.0,,,,,
+Nottingham Forest,26,Matz Sels,G,BEL,33.0,75.0,75.0,71.0,68.0,46.0
+Nottingham Forest,13,Wayne Hennessey,G,WAL,38.0,,,,,
+Sunderland,18,Wilson Isidor,F,FRA,24.0,65.0,42.0,35.0,49.0,52.0
+Sunderland,12,Eliezer Mayenda,F,ESP,20.0,62.0,48.0,30.0,43.0,52.0
+Sunderland,40,Tom Watson,F,ENG,19.0,,,,,
+Sunderland,9,Ahmed Abdullahi,F,NGR,21.0,,,,,
+Sunderland,28,Enzo Le Fée,M,FRA,25.0,55.0,63.0,44.0,43.0,57.0
+Sunderland,20,Salis Abdul Samed,M,GHA,25.0,,,,,
+Sunderland,11,Chris Rigg,M,ENG,18.0,53.0,52.0,43.0,42.0,50.0
+Sunderland,17,Adil Aouchiche,M,FRA,22.0,56.0,59.0,36.0,31.0,50.0
+Sunderland,36,Ian Carlo Poveda,M,COL,25.0,,,,,
+Sunderland,30,Milan Aleksic,M,SRB,19.0,54.0,53.0,40.0,45.0,53.0
+Sunderland,14,Romaine Mundle,M,ENG,22.0,60.0,51.0,40.0,45.0,49.0
+Sunderland,10,Patrick Roberts,M,ENG,28.0,56.0,62.0,38.0,39.0,58.0
+Sunderland,4,Dan Neil,M,ENG,23.0,50.0,52.0,54.0,50.0,54.0
+Sunderland,26,Nectarios Triantis,M,AUS,22.0,51.0,53.0,58.0,54.0,58.0
+Sunderland,8,Alan Browne,M,IRL,30.0,51.0,50.0,49.0,52.0,50.0
+Sunderland,28,Jay Matete,M,ENG,24.0,49.0,47.0,46.0,41.0,55.0
+Sunderland,32,Trai Hume,D,NIR,23.0,42.0,51.0,74.0,54.0,48.0
+Sunderland,13,Luke O'Nien,D,ENG,30.0,37.0,42.0,71.0,59.0,47.0
+Sunderland,3,Dennis Cirkin,D,ENG,23.0,40.0,41.0,68.0,47.0,41.0
+Sunderland,5,Daniel Ballard,D,NIR,25.0,40.0,39.0,66.0,49.0,46.0
+Sunderland,23,Jenson Seelt,D,NED,22.0,,,,,
+Sunderland,33,Leo Fuhr Hjelde,D,NOR,21.0,37.0,40.0,63.0,43.0,45.0
+Sunderland,42,Ajibola-Joshua Alese,D,ENG,24.0,,,,,
+Sunderland,2,Niall Huggins,D,WAL,24.0,,,,,
+Sunderland,45,Joseph Anderson,D,ENG,24.0,,,,,
+Sunderland,13,Nathan Bishop,G,ENG,25.0,46.0,57.0,48.0,50.0,42.0
+Sunderland,1,Anthony Patterson,G,ENG,25.0,57.0,58.0,59.0,52.0,42.0
+Sunderland,16,Blondy Nna Noukeu,G,CMR,23.0,,,,,
+Sunderland,21,Simon Moore,G,ENG,35.0,,,,,
+Tottenham,7,Heung-min Son,F,KOR,32.0,78.0,72.0,25.0,43.0,69.0
+Tottenham,9,Richarlison,F,BRA,28.0,68.0,45.0,26.0,39.0,39.0
+Tottenham,16,Timo Werner,F,GER,29.0,64.0,67.0,21.0,28.0,57.0
+Tottenham,11,Mathys Tel,F,FRA,20.0,69.0,61.0,21.0,43.0,55.0
+Tottenham,19,Dominic Solanke,F,ENG,27.0,76.0,55.0,19.0,50.0,48.0
+Tottenham,22,Brennan Johnson,F,WAL,24.0,67.0,53.0,35.0,45.0,58.0
+Tottenham,28,Wilson Odobert,F,FRA,20.0,63.0,59.0,17.0,31.0,56.0
+Tottenham,47,Mikey Moore,F,ENG,17.0,,,,,
+Tottenham,44,Dane Scarlett,F,ENG,21.0,,,,,
+Tottenham,29,Pape Matar Sarr,M,SEN,22.0,53.0,51.0,52.0,52.0,47.0
+Tottenham,10,James Maddison,M,ENG,28.0,70.0,77.0,36.0,55.0,71.0
+Tottenham,21,Dejan Kulusevski,M,SWE,25.0,70.0,77.0,25.0,40.0,56.0
+Tottenham,8,Yves Bissouma,M,MLI,28.0,51.0,49.0,55.0,50.0,49.0
+Tottenham,30,Rodrigo Bentancur,M,URU,28.0,53.0,52.0,60.0,62.0,54.0
+Tottenham,15,Lucas Bergvall,M,SWE,19.0,56.0,58.0,44.0,50.0,64.0
+Tottenham,14,Manor Solomon,M,ISR,25.0,63.0,68.0,39.0,40.0,69.0
+Tottenham,18,Yang Min-hyeok,M,KOR,19.0,54.0,48.0,36.0,35.0,47.0
+Tottenham,17,Cristian Romero,D,ARG,27.0,40.0,46.0,81.0,68.0,47.0
+Tottenham,6,Radu Draguþin,D,ROU,23.0,36.0,36.0,69.0,52.0,40.0
+Tottenham,23,Pedro Porro,D,ESP,25.0,56.0,73.0,64.0,56.0,61.0
+Tottenham,37,Micky van de Ven,D,NED,24.0,37.0,42.0,71.0,60.0,45.0
+Tottenham,13,Destiny Udogie,D,ITA,22.0,39.0,49.0,66.0,48.0,45.0
+Tottenham,14,Archie Gray,D,ENG,19.0,39.0,42.0,58.0,47.0,48.0
+Tottenham,3,Sergio Reguilón,D,ESP,28.0,,,,,
+Tottenham,24,Djed Spence,D,ENG,24.0,46.0,51.0,57.0,47.0,57.0
+Tottenham,33,Ben Davies,D,WAL,32.0,38.0,42.0,76.0,61.0,47.0
+Tottenham,4,Kevin Danso,D,AUT,26.0,37.0,43.0,74.0,63.0,40.0
+Tottenham,26,Ashley Phillips,D,ENG,20.0,33.0,32.0,73.0,54.0,41.0
+Tottenham,79,Malachi Hardy,D,ENG,17.0,,,,,
+Tottenham,1,Guglielmo Vicario,G,ITA,28.0,74.0,76.0,82.0,71.0,53.0
+Tottenham,31,Antonín Kinsky,G,CZE,22.0,65.0,61.0,69.0,62.0,58.0
+Tottenham,20,Fraser Forster,G,ENG,37.0,,,,,
+Tottenham,40,Brandon Austin,G,ENG,26.0,,,,,
+Tottenham,41,Alfie Whiteman,G,ENG,26.0,,,,,
+West Ham,11,Niclas Füllkrug,F,GER,32.0,73.0,60.0,25.0,48.0,52.0
+West Ham,28,Evan Ferguson,F,IRL,20.0,64.0,42.0,19.0,42.0,51.0
+West Ham,9,Michail Antonio,F,JAM,35.0,66.0,52.0,17.0,46.0,52.0
+West Ham,18,Danny Ings,F,ENG,32.0,,,,,
+West Ham,14,Mohammed Kudus,M,GHA,24.0,67.0,66.0,15.0,31.0,74.0
+West Ham,10,Lucas Paquetá,M,BRA,27.0,64.0,71.0,31.0,42.0,57.0
+West Ham,19,Edson Álvarez,M,MEX,27.0,48.0,49.0,54.0,48.0,49.0
+West Ham,20,Jarrod Bowen,M,ENG,28.0,78.0,71.0,24.0,49.0,59.0
+West Ham,8,James Ward-Prowse,M,ENG,30.0,65.0,76.0,48.0,62.0,66.0
+West Ham,24,Guido Rodríguez,M,ARG,31.0,49.0,48.0,62.0,50.0,52.0
+West Ham,7,Crysencio Summerville,M,NED,23.0,64.0,65.0,36.0,39.0,63.0
+West Ham,17,Luis Guilherme,M,BRA,19.0,,,,,
+West Ham,28,Tomá Soucek,M,CZE,30.0,60.0,54.0,60.0,65.0,54.0
+West Ham,4,Carlos Soler,M,ESP,28.0,54.0,60.0,36.0,37.0,59.0
+West Ham,57,Oliver Scarles,M,ENG,19.0,,,,,
+West Ham,39,Andy Irving,M,SCO,25.0,,,,,
+West Ham,29,Aaron Wan-Bissaka,D,ENG,27.0,49.0,57.0,72.0,59.0,61.0
+West Ham,15,Konstantinos Mavropanos,D,GRE,27.0,37.0,42.0,80.0,72.0,48.0
+West Ham,25,Jean-Clair Todibo,D,FRA,25.0,35.0,37.0,71.0,55.0,44.0
+West Ham,33,Emerson Palmieri,D,ITA,30.0,46.0,52.0,61.0,53.0,50.0
+West Ham,5,Vladimír Coufal,D,CZE,32.0,47.0,58.0,57.0,46.0,45.0
+West Ham,26,Max Kilman,D,ENG,28.0,37.0,46.0,76.0,69.0,50.0
+West Ham,3,Aaron Cresswell,D,ENG,35.0,42.0,55.0,63.0,52.0,50.0
+West Ham,1,Lukasz Fabianski,G,POL,40.0,70.0,66.0,80.0,56.0,39.0
+West Ham,23,Alphonse Aréola,G,FRA,32.0,78.0,59.0,79.0,53.0,44.0
+West Ham,21,Wesley Foderingham,G,ENG,34.0,,,,,
+Wolverhampton,10,Matheus Cunha,F,BRA,26.0,88.0,76.0,21.0,60.0,77.0
+Wolverhampton,11,Hee-Chan Hwang,F,KOR,29.0,64.0,48.0,27.0,42.0,56.0
+Wolverhampton,9,Jørgen Strand Larsen,F,NOR,25.0,73.0,51.0,13.0,39.0,51.0
+Wolverhampton,29,Gonçalo Guedes,F,POR,28.0,65.0,58.0,18.0,36.0,51.0
+Wolverhampton,26,Carlos Forbs,F,POR,21.0,62.0,53.0,30.0,37.0,58.0
+Wolverhampton,30,Enso González,F,PAR,20.0,,,,,
+Wolverhampton,9,Saa Kalajdzic,F,AUT,27.0,,,,,
+Wolverhampton,29,Nathan Fraser,F,IRL,19.0,,,,,
+Wolverhampton,20,Chem Campbell,F,WAL,22.0,56.0,41.0,32.0,41.0,44.0
+Wolverhampton,8,João Gomes,M,BRA,24.0,54.0,55.0,44.0,44.0,53.0
+Wolverhampton,7,André,M,BRA,23.0,48.0,52.0,63.0,66.0,58.0
+Wolverhampton,22,Nélson Semedo,M,POR,31.0,50.0,57.0,49.0,36.0,57.0
+Wolverhampton,21,Pablo Sarabia,M,ESP,33.0,65.0,73.0,25.0,36.0,52.0
+Wolverhampton,19,Rodrigo Gomes,M,POR,21.0,58.0,62.0,39.0,39.0,52.0
+Wolverhampton,5,Marshall Munetsi,M,ZIM,29.0,57.0,53.0,50.0,58.0,45.0
+Wolverhampton,6,Boubacar Traoré,M,MLI,23.0,,,,,
+Wolverhampton,27,Jean-Ricner Bellegarde,M,FRA,26.0,63.0,65.0,33.0,40.0,55.0
+Wolverhampton,20,Tommy Doyle,M,ENG,23.0,56.0,61.0,55.0,69.0,60.0
+Wolverhampton,27,Tawanda Chirewa,M,ZIM,21.0,,,,,
+Wolverhampton,41,Joe Hodge,M,IRL,22.0,47.0,49.0,50.0,43.0,48.0
+Wolverhampton,37,Pedro Lima,D,BRA,18.0,,,,,
+Wolverhampton,34,Nasser Djiga,D,BUR,22.0,37.0,40.0,67.0,60.0,47.0
+Wolverhampton,14,Yerson Mosquera,D,COL,24.0,,,,,
+Wolverhampton,12,Emmanuel Agbadou,D,CIV,28.0,41.0,49.0,81.0,76.0,55.0
+Wolverhampton,2,Matt Doherty,D,IRL,33.0,46.0,54.0,66.0,54.0,55.0
+Wolverhampton,24,Toti Gomes,D,POR,26.0,39.0,41.0,75.0,46.0,52.0
+Wolverhampton,4,Santiago Bueno,D,URU,26.0,33.0,37.0,80.0,72.0,41.0
+Wolverhampton,15,Craig Dawson,D,ENG,35.0,38.0,49.0,75.0,69.0,49.0
+Wolverhampton,33,Bastien Meupiyou,D,FRA,19.0,,,,,
+Wolverhampton,1,José Sá,G,POR,32.0,72.0,70.0,71.0,49.0,59.0
+Wolverhampton,32,Sam Johnstone,G,ENG,32.0,,,,,
+Wolverhampton,25,Daniel Bentley,G,ENG,31.0,,,,,
+Wolverhampton,40,Tom King,G,WAL,30.0,,,,,
+Bayern Munich,9,Harry Kane,F,ENG,31.0,90.0,68.0,40.0,86.0,74.0
+Bayern Munich,25,Thomas Müller,F,GER,35.0,70.0,73.0,30.0,48.0,62.0
+Bayern Munich,41,Jonah Kusi-Asare,F,SWE,17.0,,,,,
+Bayern Munich,35,Maurice Krattenmacher,F,GER,19.0,64.0,53.0,26.0,36.0,61.0
+Bayern Munich,36,Wisdom Mike,F,GER,16.0,,,,,
+Bayern Munich,42,Jamal Musiala,M,GER,22.0,75.0,76.0,37.0,53.0,79.0
+Bayern Munich,6,Joshua Kimmich,M,GER,30.0,67.0,90.0,59.0,75.0,74.0
+Bayern Munich,10,Leroy Sané,M,GER,29.0,66.0,71.0,29.0,44.0,64.0
+Bayern Munich,17,Michael Olise,M,FRA,23.0,84.0,95.0,37.0,59.0,85.0
+Bayern Munich,11,Kingsley Coman,M,FRA,29.0,67.0,72.0,41.0,47.0,75.0
+Bayern Munich,7,Serge Gnabry,M,GER,29.0,67.0,69.0,42.0,50.0,67.0
+Bayern Munich,8,Leon Goretzka,M,GER,30.0,56.0,63.0,60.0,67.0,61.0
+Bayern Munich,16,João Palhinha,M,POR,29.0,51.0,54.0,66.0,69.0,54.0
+Bayern Munich,45,Aleksandar Pavlovic,M,GER,21.0,54.0,58.0,57.0,71.0,64.0
+Bayern Munich,24,Gabriel Vidovic,M,CRO,21.0,,,,,
+Bayern Munich,20,Tom Bischof,M,GER,19.0,70.0,77.0,48.0,61.0,74.0
+Bayern Munich,46,Lennart Karl,M,GER,17.0,,,,,
+Bayern Munich,47,David Daiber,M,POR,18.0,,,,,
+Bayern Munich,19,Alphonso Davies,D,CAN,24.0,48.0,60.0,62.0,54.0,61.0
+Bayern Munich,3,Min-jae Kim,D,KOR,28.0,37.0,44.0,77.0,66.0,48.0
+Bayern Munich,49,Adam Aznou,D,MAR,19.0,44.0,48.0,52.0,42.0,56.0
+Bayern Munich,2,Dayot Upamecano,D,FRA,26.0,39.0,49.0,81.0,75.0,50.0
+Bayern Munich,23,Sacha Boey,D,FRA,24.0,41.0,49.0,60.0,45.0,45.0
+Bayern Munich,44,Josip Staniic,D,CRO,25.0,45.0,58.0,68.0,61.0,58.0
+Bayern Munich,22,Raphaël Guerreiro,D,POR,31.0,54.0,66.0,53.0,52.0,59.0
+Bayern Munich,4,Jonathan Tah,D,GER,29.0,41.0,44.0,73.0,69.0,51.0
+Bayern Munich,27,Konrad Laimer,D,AUT,28.0,49.0,56.0,52.0,44.0,53.0
+Bayern Munich,21,Hiroki Ito,D,JPN,26.0,,,,,
+Bayern Munich,15,Eric Dier,D,ENG,31.0,39.0,44.0,81.0,71.0,49.0
+Bayern Munich,28,Tarek Buchmann,D,GER,20.0,,,,,
+Bayern Munich,1,Manuel Neuer,G,GER,39.0,73.0,66.0,92.0,67.0,63.0
+Bayern Munich,18,Daniel Peretz,G,ISR,24.0,,,,,
+Bayern Munich,40,Jonas Urbig,G,GER,21.0,59.0,55.0,71.0,46.0,49.0
+Bayern Munich,26,Sven Ulreich,G,GER,36.0,,,,,
+Leverkusen,22,Victor Okoh Boniface,F,NGR,24.0,79.0,57.0,21.0,47.0,62.0
+Leverkusen,21,Amine Adli,F,MAR,25.0,66.0,57.0,35.0,50.0,58.0
+Leverkusen,14,Patrik Schick,F,CZE,29.0,82.0,43.0,23.0,58.0,64.0
+Leverkusen,7,Jonas Hofmann,F,GER,32.0,79.0,78.0,31.0,61.0,75.0
+Leverkusen,11,Martin Terrier,F,FRA,28.0,70.0,52.0,31.0,47.0,54.0
+Leverkusen,18,Alejo Sarco,F,ARG,19.0,,,,,
+Leverkusen,30,Jeremie Frimpong,M,NED,24.0,60.0,70.0,35.0,36.0,54.0
+Leverkusen,34,Granit Xhaka,M,SUI,32.0,59.0,72.0,51.0,65.0,66.0
+Leverkusen,25,Exequiel Palacios,M,ARG,26.0,63.0,73.0,57.0,62.0,67.0
+Leverkusen,20,Alejandro Grimaldo,M,ESP,29.0,71.0,86.0,50.0,54.0,70.0
+Leverkusen,10,Emiliano Buendía,M,ARG,28.0,,,,,
+Leverkusen,24,Aleix García,M,ESP,27.0,66.0,80.0,49.0,70.0,74.0
+Leverkusen,8,Robert Andrich,M,GER,30.0,53.0,55.0,66.0,66.0,57.0
+Leverkusen,19,Nathan Tella,M,NGR,25.0,66.0,62.0,33.0,41.0,49.0
+Leverkusen,12,Edmond Tapsoba,D,BUR,26.0,38.0,45.0,70.0,65.0,50.0
+Leverkusen,3,Piero Hincapié,D,ECU,23.0,42.0,50.0,82.0,71.0,46.0
+Leverkusen,23,Nordi Mukiele,D,FRA,27.0,44.0,49.0,76.0,56.0,45.0
+Leverkusen,22,Mario Hermoso,D,ESP,30.0,41.0,51.0,65.0,62.0,54.0
+Leverkusen,13,Arthur,D,BRA,22.0,,,,,
+Leverkusen,44,Jeanuël Belocian,D,FRA,20.0,,,,,
+Leverkusen,1,Luká Hrádecky,G,FIN,35.0,78.0,62.0,79.0,59.0,53.0
+Leverkusen,17,Matej Kovár,G,CZE,25.0,74.0,66.0,78.0,71.0,57.0
+Leverkusen,36,Niklas Lomb,G,GER,31.0,,,,,
+Leverkusen,19,Luca Novodomsky,G,GER,20.0,,,,,
+Eint Frankfurt,11,Hugo Ekitiké,F,FRA,23.0,84.0,68.0,23.0,58.0,68.0
+Eint Frankfurt,44,Michy Batshuayi,F,BEL,31.0,68.0,49.0,29.0,40.0,56.0
+Eint Frankfurt,9,Elye Wahi,F,FRA,22.0,66.0,47.0,17.0,32.0,49.0
+Eint Frankfurt,9,Igor Matanovic,F,CRO,22.0,72.0,46.0,28.0,53.0,51.0
+Eint Frankfurt,76,Krisztián Lisztes,F,HUN,20.0,,,,,
+Eint Frankfurt,19,Jean-Mattéo Bahoya,F,FRA,20.0,65.0,59.0,39.0,40.0,60.0
+Eint Frankfurt,8,Farès Chaïbi,M,ALG,22.0,67.0,74.0,32.0,43.0,60.0
+Eint Frankfurt,15,Ellyes Skhiri,M,TUN,30.0,53.0,57.0,55.0,56.0,55.0
+Eint Frankfurt,20,Can Uzun,M,TUR,19.0,67.0,61.0,29.0,40.0,58.0
+Eint Frankfurt,27,Mario Götze,M,GER,33.0,59.0,63.0,34.0,36.0,52.0
+Eint Frankfurt,16,Hugo Larsson,M,SWE,20.0,53.0,54.0,55.0,55.0,56.0
+Eint Frankfurt,18,Mahmoud Dahoud,M,SYR,29.0,57.0,69.0,44.0,48.0,49.0
+Eint Frankfurt,36,Ansgar Knauff,M,GER,23.0,64.0,60.0,41.0,40.0,53.0
+Eint Frankfurt,26,Junior Dina Ebimbe,M,FRA,24.0,,,,,
+Eint Frankfurt,6,Oscar Højlund,M,DEN,20.0,,,,,
+Eint Frankfurt,22,Timothy Chandler,M,USA,35.0,,,,,
+Eint Frankfurt,19,Metehan Yildirim,M,GER,20.0,,,,,
+Eint Frankfurt,3,Arthur Theate,D,BEL,25.0,41.0,48.0,72.0,66.0,45.0
+Eint Frankfurt,4,Robin Koch,D,GER,28.0,39.0,43.0,74.0,66.0,47.0
+Eint Frankfurt,13,Rasmus Kristensen,D,DEN,27.0,49.0,52.0,62.0,48.0,53.0
+Eint Frankfurt,35,Tuta,D,BRA,25.0,39.0,46.0,75.0,69.0,47.0
+Eint Frankfurt,21,Nathaniel Brown,D,GER,22.0,52.0,61.0,61.0,48.0,53.0
+Eint Frankfurt,34,Nnamdi Collins,D,GER,21.0,37.0,41.0,70.0,58.0,40.0
+Eint Frankfurt,5,Aurèle Amenda,D,SUI,21.0,35.0,45.0,70.0,62.0,49.0
+Eint Frankfurt,29,Niels Nkounkou,D,FRA,24.0,50.0,57.0,59.0,51.0,52.0
+Eint Frankfurt,40,Kauã Santos,G,BRA,22.0,,,,,
+Eint Frankfurt,1,Kevin Trapp,G,GER,34.0,76.0,62.0,78.0,58.0,47.0
+Eint Frankfurt,33,Jens Grahl,G,GER,36.0,,,,,
+Dortmund,9,Serhou Guirassy,F,GUI,29.0,87.0,60.0,20.0,68.0,62.0
+Dortmund,16,Julien Duranville,F,BEL,19.0,,,,,
+Dortmund,14,Maximilian Beier,F,GER,22.0,68.0,56.0,26.0,40.0,57.0
+Dortmund,40,Samuele Inacio,F,ITA,17.0,,,,,
+Dortmund,77,Jobe Bellingham,M,ENG,19.0,50.0,52.0,54.0,52.0,51.0
+Dortmund,27,Karim Adeyemi,M,GER,23.0,74.0,66.0,30.0,47.0,65.0
+Dortmund,20,Marcel Sabitzer,M,AUT,31.0,59.0,61.0,49.0,54.0,51.0
+Dortmund,10,Julian Brandt,M,GER,29.0,72.0,86.0,25.0,37.0,69.0
+Dortmund,17,Carney Chukwuemeka,M,ENG,21.0,,,,,
+Dortmund,43,Jamie Gittens,M,ENG,20.0,70.0,63.0,28.0,39.0,72.0
+Dortmund,7,Giovanni Reyna,M,USA,22.0,58.0,58.0,45.0,46.0,55.0
+Dortmund,13,Pascal Groß,M,GER,34.0,63.0,82.0,47.0,58.0,68.0
+Dortmund,8,Felix Nmecha,M,GER,24.0,56.0,57.0,51.0,64.0,63.0
+Dortmund,6,Salih Özcan,M,TUR,27.0,50.0,53.0,60.0,61.0,54.0
+Dortmund,24,Daniel Svensson,M,SWE,23.0,53.0,62.0,56.0,51.0,57.0
+Dortmund,37,Cole Campbell,M,USA,19.0,,,,,
+Dortmund,38,Kjell Wätjen,M,GER,19.0,53.0,48.0,31.0,24.0,59.0
+Dortmund,46,Ayman Azhil,M,MAR,24.0,50.0,50.0,32.0,28.0,56.0
+Dortmund,5,Ramy Bensebaini,D,ALG,30.0,45.0,54.0,75.0,66.0,50.0
+Dortmund,2,Yan Couto,D,BRA,23.0,53.0,63.0,45.0,37.0,54.0
+Dortmund,4,Nico Schlotterbeck,D,GER,25.0,43.0,61.0,79.0,76.0,58.0
+Dortmund,23,Emre Can,D,GER,31.0,48.0,51.0,69.0,64.0,58.0
+Dortmund,25,Niklas Süle,D,GER,29.0,38.0,47.0,64.0,56.0,53.0
+Dortmund,26,Julian Ryerson,D,NOR,27.0,52.0,64.0,53.0,43.0,63.0
+Dortmund,3,Waldemar Anton,D,GER,28.0,45.0,49.0,74.0,71.0,56.0
+Dortmund,39,Filippo Mané,D,ITA,20.0,,,,,
+Dortmund,47,Elias Benkara,D,GER,18.0,,,,,
+Dortmund,42,Almugera Kabar,D,GER,19.0,38.0,42.0,48.0,38.0,51.0
+Dortmund,44,Soumaila Coulibaly,D,FRA,21.0,33.0,42.0,75.0,73.0,46.0
+Dortmund,1,Gregor Kobel,G,SUI,27.0,77.0,59.0,90.0,65.0,57.0
+Dortmund,35,Marcel Lotka,G,POL,24.0,55.0,53.0,56.0,11.0,13.0
+Dortmund,33,Alexander Meyer,G,GER,34.0,,,,,
+Dortmund,31,Silas Ostrzinski,G,GER,21.0,,,,,
+Freiburg,38,Michael Gregoritsch,F,AUT,31.0,74.0,48.0,29.0,54.0,52.0
+Freiburg,20,Junior Adamu,F,AUT,24.0,59.0,51.0,20.0,46.0,43.0
+Freiburg,9,Lucas Höler,F,GER,30.0,64.0,56.0,36.0,58.0,54.0
+Freiburg,26,Maximilian Philipp,F,GER,31.0,,,,,
+Freiburg,42,Ritsu Doan,M,JPN,27.0,69.0,69.0,39.0,42.0,70.0
+Freiburg,11,Daniel-Kofi Kyereh,M,GHA,29.0,,,,,
+Freiburg,32,Vincenzo Grifo,M,ITA,32.0,77.0,86.0,32.0,44.0,75.0
+Freiburg,18,Eren Dinkçi,M,TUR,23.0,64.0,68.0,31.0,31.0,57.0
+Freiburg,23,Florent Muslija,M,KOS,26.0,66.0,73.0,34.0,46.0,59.0
+Freiburg,34,Merlin Röhl,M,GER,22.0,56.0,60.0,35.0,41.0,40.0
+Freiburg,44,Johan Manzambi,M,SUI,19.0,,,,,
+Freiburg,8,Maximilian Eggestein,M,GER,28.0,53.0,53.0,56.0,55.0,49.0
+Freiburg,27,Nicolas Höfler,M,GER,35.0,49.0,50.0,61.0,57.0,52.0
+Freiburg,6,Patrick Osterhage,M,GER,25.0,49.0,54.0,52.0,56.0,48.0
+Freiburg,37,Jan-Niklas Beste,D,GER,26.0,68.0,78.0,50.0,45.0,64.0
+Freiburg,28,Matthias Ginter,D,GER,31.0,41.0,43.0,72.0,67.0,46.0
+Freiburg,3,Philipp Lienhart,D,AUT,28.0,38.0,46.0,69.0,70.0,47.0
+Freiburg,25,Kiliann Sildillia,D,FRA,23.0,48.0,55.0,70.0,63.0,53.0
+Freiburg,30,Christian Günter,D,GER,32.0,50.0,61.0,53.0,41.0,53.0
+Freiburg,37,Max Rosenfelder,D,GER,22.0,38.0,38.0,64.0,51.0,47.0
+Freiburg,17,Lukas Kübler,D,GER,32.0,41.0,44.0,71.0,64.0,42.0
+Freiburg,33,Jordy Makengo,D,FRA,23.0,39.0,43.0,53.0,41.0,56.0
+Freiburg,43,Bruno Ogbus,D,SUI,19.0,,,,,
+Freiburg,5,Manuel Gulde,D,GER,34.0,,,,,
+Freiburg,1,Noah Atubolu,G,GER,23.0,79.0,72.0,89.0,68.0,55.0
+Freiburg,21,Florian Müller,G,GER,27.0,,,,,
+Freiburg,24,Jannik Huth,G,GER,31.0,,,,,
+Mainz 05,7,Jae-sung Lee,F,KOR,32.0,68.0,63.0,39.0,62.0,55.0
+Mainz 05,29,Jonathan Burkardt,F,GER,24.0,83.0,56.0,16.0,58.0,63.0
+Mainz 05,8,Paul Nebel,F,GER,22.0,72.0,70.0,32.0,48.0,62.0
+Mainz 05,44,Nelson Weiper,F,GER,20.0,,,,,
+Mainz 05,11,Armindo Sieb,F,GER,22.0,67.0,48.0,25.0,34.0,51.0
+Mainz 05,18,Nadiem Amiri,M,GER,28.0,77.0,87.0,41.0,65.0,77.0
+Mainz 05,6,Kaishu Sano,M,JPN,24.0,49.0,50.0,62.0,61.0,55.0
+Mainz 05,14,Hyun-Seok Hong,M,KOR,26.0,62.0,62.0,39.0,43.0,55.0
+Mainz 05,2,Phillipp Mwene,M,AUT,31.0,54.0,62.0,49.0,42.0,49.0
+Mainz 05,30,Silvan Widmer,M,SUI,32.0,47.0,52.0,48.0,31.0,37.0
+Mainz 05,19,Anthony Caci,M,FRA,27.0,60.0,72.0,50.0,44.0,62.0
+Mainz 05,7,Arnaud Nordin,M,FRA,26.0,65.0,58.0,31.0,41.0,60.0
+Mainz 05,15,Lennard Maloney,M,USA,25.0,43.0,43.0,55.0,53.0,41.0
+Mainz 05,41,Eniss Shabani,M,ALB,22.0,,,,,
+Mainz 05,3,Moritz Jenz,D,GER,26.0,36.0,36.0,84.0,77.0,41.0
+Mainz 05,25,Andreas Hanche-Olsen,D,NOR,28.0,38.0,38.0,71.0,52.0,43.0
+Mainz 05,31,Dominik Kohr,D,GER,31.0,43.0,47.0,82.0,80.0,46.0
+Mainz 05,21,Danny da Costa,D,GER,31.0,42.0,46.0,68.0,64.0,40.0
+Mainz 05,22,Nikolas Veratschnig,D,AUT,22.0,45.0,44.0,65.0,49.0,40.0
+Mainz 05,16,Stefan Bell,D,GER,33.0,39.0,42.0,75.0,66.0,39.0
+Mainz 05,47,Maxim Dal,D,GER,19.0,,,,,
+Mainz 05,5,Maxim Leitsch,D,GER,27.0,,,,,
+Mainz 05,27,Robin Zentner,G,GER,30.0,83.0,79.0,82.0,70.0,71.0
+Mainz 05,33,Daniel Batz,G,GER,34.0,,,,,
+Mainz 05,1,Lasse Riess,G,GER,23.0,,,,,
+Rb Leipzig,30,Benjamin eko,F,SLO,22.0,77.0,51.0,22.0,41.0,62.0
+Rb Leipzig,11,Loïs Openda,F,BEL,25.0,80.0,59.0,22.0,46.0,53.0
+Rb Leipzig,9,Yussuf Poulsen,F,DEN,31.0,68.0,55.0,28.0,40.0,55.0
+Rb Leipzig,29,Robert Ramsak,F,GER,18.0,,,,,
+Rb Leipzig,10,Xavi Simons,M,NED,22.0,78.0,86.0,31.0,59.0,71.0
+Rb Leipzig,7,Antonio Nusa,M,NOR,20.0,65.0,67.0,33.0,32.0,70.0
+Rb Leipzig,8,Amadou Haidara,M,MLI,27.0,51.0,55.0,64.0,56.0,54.0
+Rb Leipzig,18,Arthur Vermeeren,M,BEL,20.0,49.0,54.0,46.0,45.0,47.0
+Rb Leipzig,14,Christoph Baumgartner,M,AUT,25.0,62.0,64.0,28.0,35.0,52.0
+Rb Leipzig,20,Assan Ouédraogo,M,GER,19.0,,,,,
+Rb Leipzig,13,Nicolas Seiwald,M,AUT,24.0,50.0,59.0,59.0,57.0,54.0
+Rb Leipzig,24,Xaver Schlager,M,AUT,27.0,,,,,
+Rb Leipzig,17,Ridle Baku,M,GER,27.0,59.0,67.0,42.0,47.0,58.0
+Rb Leipzig,44,Kevin Kampl,M,SLO,34.0,55.0,60.0,49.0,55.0,66.0
+Rb Leipzig,27,Tidiam Gomis,M,FRA,18.0,54.0,48.0,34.0,34.0,50.0
+Rb Leipzig,34,Toni Langsteiner,M,GER,16.0,,,,,
+Rb Leipzig,4,Willi Orbán,D,HUN,32.0,40.0,44.0,77.0,70.0,47.0
+Rb Leipzig,23,Castello Lukeba,D,FRA,22.0,39.0,41.0,75.0,60.0,53.0
+Rb Leipzig,21,Kosta Nedeljkovic,D,SRB,19.0,39.0,43.0,55.0,43.0,49.0
+Rb Leipzig,3,Lutsharel Geertruida,D,NED,24.0,41.0,51.0,59.0,54.0,47.0
+Rb Leipzig,22,David Raum,D,GER,27.0,59.0,79.0,58.0,40.0,66.0
+Rb Leipzig,5,El Chadaille Bitshiabu,D,FRA,20.0,38.0,46.0,76.0,64.0,48.0
+Rb Leipzig,39,Benjamin Henrichs,D,GER,28.0,52.0,63.0,60.0,48.0,61.0
+Rb Leipzig,16,Lukas Klostermann,D,GER,29.0,36.0,41.0,74.0,65.0,48.0
+Rb Leipzig,1,Péter Gulácsi,G,HUN,35.0,76.0,70.0,83.0,70.0,51.0
+Rb Leipzig,26,Maarten Vandevoordt,G,BEL,23.0,59.0,64.0,72.0,62.0,56.0
+Rb Leipzig,25,Leopold Zingerle,G,GER,31.0,,,,,
+Werder Bremen,9,André Silva,F,POR,29.0,62.0,44.0,13.0,28.0,34.0
+Werder Bremen,7,Marvin Ducksch,F,GER,31.0,85.0,80.0,24.0,54.0,74.0
+Werder Bremen,42,Keke Topp,F,GER,21.0,,,,,
+Werder Bremen,17,Marco Grüll,F,AUT,26.0,68.0,60.0,23.0,41.0,57.0
+Werder Bremen,11,Justin Njinmah,F,GER,24.0,63.0,50.0,32.0,43.0,55.0
+Werder Bremen,15,Oliver Burke,F,SCO,28.0,66.0,53.0,28.0,28.0,54.0
+Werder Bremen,8,Mitchell Weiser,M,GER,31.0,65.0,74.0,45.0,42.0,61.0
+Werder Bremen,20,Romano Schmid,M,AUT,25.0,70.0,81.0,24.0,42.0,68.0
+Werder Bremen,6,Jens Stage,M,DEN,28.0,60.0,62.0,55.0,60.0,57.0
+Werder Bremen,28,Skelly Alvero,M,FRA,23.0,,,,,
+Werder Bremen,27,Felix Agu,M,NGR,25.0,53.0,59.0,58.0,52.0,49.0
+Werder Bremen,14,Senne Lynen,M,BEL,26.0,48.0,50.0,71.0,66.0,49.0
+Werder Bremen,10,Leonardo Bittencourt,M,GER,31.0,63.0,67.0,44.0,54.0,61.0
+Werder Bremen,39,Patrice Covic,M,CRO,18.0,,,,,
+Werder Bremen,19,Leon Opitz,M,GER,20.0,,,,,
+Werder Bremen,33,Abdenego Nankishi,M,GER,22.0,,,,,
+Werder Bremen,28,Issa Kaboré,D,BUR,24.0,52.0,59.0,52.0,41.0,51.0
+Werder Bremen,19,Derrick Köhn,D,GER,26.0,46.0,53.0,47.0,35.0,42.0
+Werder Bremen,13,Milo Veljkovic,D,SRB,29.0,38.0,49.0,54.0,58.0,51.0
+Werder Bremen,22,Julián Malatini,D,ARG,24.0,,,,,
+Werder Bremen,32,Marco Friedl,D,AUT,27.0,35.0,45.0,93.0,89.0,48.0
+Werder Bremen,4,Niklas Stark,D,GER,30.0,35.0,39.0,86.0,75.0,45.0
+Werder Bremen,5,Amos Pieper,D,GER,27.0,35.0,45.0,83.0,77.0,46.0
+Werder Bremen,3,Anthony Jung,D,GER,33.0,37.0,41.0,76.0,65.0,51.0
+Werder Bremen,30,Mio Backhaus,G,GER,21.0,,,,,
+Werder Bremen,1,Michael Zetterer,G,GER,29.0,73.0,72.0,91.0,63.0,53.0
+Werder Bremen,21,Markus Kolke,G,GER,34.0,,,,,
+Stuttgart,26,Deniz Undav,F,GER,28.0,80.0,69.0,19.0,49.0,64.0
+Stuttgart,10,El Bilal Touré,F,MLI,23.0,,,,,
+Stuttgart,11,Nick Woltemade,F,GER,23.0,77.0,64.0,22.0,47.0,59.0
+Stuttgart,9,Ermedin Demirovic,F,BIH,27.0,72.0,55.0,22.0,46.0,59.0
+Stuttgart,46,Wahid Faghir,F,DEN,21.0,61.0,35.0,26.0,38.0,55.0
+Stuttgart,26,Justin Diehl,F,GER,20.0,,,,,
+Stuttgart,9,Thomas Kastanaras,F,GER,22.0,60.0,39.0,28.0,42.0,58.0
+Stuttgart,7,Luca Raimund,F,GER,20.0,,,,,
+Stuttgart,6,Angelo Stiller,M,GER,24.0,65.0,83.0,50.0,67.0,74.0
+Stuttgart,8,Enzo Millot,M,FRA,22.0,68.0,71.0,27.0,40.0,64.0
+Stuttgart,27,Chris Führich,M,GER,27.0,65.0,72.0,34.0,41.0,69.0
+Stuttgart,32,Fabian Rieder,M,SUI,23.0,57.0,62.0,35.0,35.0,52.0
+Stuttgart,18,Jamie Leweling,M,GER,24.0,70.0,68.0,25.0,33.0,58.0
+Stuttgart,16,Atakan Karazor,M,TUR,28.0,55.0,59.0,56.0,56.0,57.0
+Stuttgart,25,Jacob Bruun Larsen,M,DEN,26.0,63.0,63.0,23.0,28.0,58.0
+Stuttgart,31,Nikolas Nartey,M,DEN,25.0,,,,,
+Stuttgart,5,Yannik Keitel,M,GER,25.0,,,,,
+Stuttgart,7,Maximilian Mittelstädt,D,GER,28.0,55.0,70.0,78.0,68.0,64.0
+Stuttgart,5,Anrie Chase,D,JPN,21.0,37.0,37.0,68.0,61.0,49.0
+Stuttgart,23,Dan-Axel Zagadou,D,FRA,26.0,,,,,
+Stuttgart,2,Ameen Al-Dakhil,D,BEL,23.0,36.0,38.0,64.0,55.0,43.0
+Stuttgart,29,Finn Jeltsch,D,GER,18.0,36.0,39.0,69.0,55.0,43.0
+Stuttgart,20,Leonidas Stergiou,D,SUI,23.0,44.0,50.0,76.0,59.0,46.0
+Stuttgart,24,Julian Chabot,D,GER,27.0,40.0,43.0,79.0,75.0,47.0
+Stuttgart,4,Josha Vagnoman,D,GER,24.0,47.0,57.0,45.0,37.0,45.0
+Stuttgart,3,Ramon Hendriks,D,NED,23.0,37.0,43.0,71.0,60.0,45.0
+Stuttgart,15,Pascal Stenzel,D,GER,29.0,51.0,65.0,58.0,64.0,60.0
+Stuttgart,14,Luca Jaquez,D,SUI,22.0,36.0,37.0,69.0,58.0,45.0
+Stuttgart,33,Alexander Nübel,G,GER,28.0,66.0,63.0,90.0,57.0,58.0
+Stuttgart,1,Dennis Seimen,G,GER,19.0,54.0,46.0,55.0,11.0,11.0
+Stuttgart,1,Fabian Bredlow,G,GER,30.0,,,,,
+Stuttgart,21,Stefan Drljaca,G,GER,26.0,,,,,
+Gladbach,11,Tim Kleindienst,F,GER,29.0,81.0,58.0,22.0,56.0,54.0
+Gladbach,13,Shio Fukuda,F,JPN,21.0,,,,,
+Gladbach,31,Tomá Cvancara,F,CZE,24.0,60.0,46.0,22.0,43.0,52.0
+Gladbach,34,Charles Herrmann,F,GER,19.0,,,,,
+Gladbach,14,Alassane Pléa,M,FRA,32.0,74.0,74.0,20.0,34.0,66.0
+Gladbach,8,Julian Weigl,M,GER,29.0,52.0,59.0,64.0,66.0,58.0
+Gladbach,10,Florian Neuhaus,M,GER,28.0,65.0,72.0,37.0,49.0,69.0
+Gladbach,7,Kevin Stöger,M,AUT,31.0,75.0,97.0,29.0,52.0,70.0
+Gladbach,27,Rocco Reitz,M,GER,23.0,60.0,65.0,61.0,64.0,59.0
+Gladbach,9,Franck Honorat,M,FRA,28.0,78.0,96.0,30.0,28.0,74.0
+Gladbach,19,Nathan N'Goumou,M,CMR,25.0,64.0,58.0,31.0,34.0,56.0
+Gladbach,25,Robin Hack,M,GER,26.0,71.0,71.0,19.0,29.0,59.0
+Gladbach,38,Yvandro Borges Sanches,M,LUX,21.0,,,,,
+Gladbach,16,Philipp Sander,M,GER,27.0,57.0,58.0,52.0,50.0,62.0
+Gladbach,39,Niklas Swider,M,GER,18.0,,,,,
+Gladbach,3,Ko Itakura,D,JPN,28.0,42.0,40.0,72.0,68.0,50.0
+Gladbach,30,Nico Elvedi,D,SUI,28.0,38.0,40.0,84.0,70.0,47.0
+Gladbach,29,Joseph Scally,D,USA,22.0,38.0,45.0,52.0,37.0,48.0
+Gladbach,20,Luca Netz,D,GER,22.0,49.0,60.0,55.0,33.0,52.0
+Gladbach,2,Fabio Chiarodia,D,ITA,20.0,,,,,
+Gladbach,26,Lukas Ullrich,D,GER,21.0,38.0,43.0,43.0,29.0,40.0
+Gladbach,5,Marvin Friedrich,D,GER,29.0,37.0,38.0,74.0,60.0,42.0
+Gladbach,48,Veit Stange,D,GER,21.0,,,,,
+Gladbach,1,Jonas Omlin,G,SUI,31.0,,,,,
+Gladbach,42,Tiago Pereira Cardoso,G,LUX,19.0,,,,,
+Gladbach,33,Moritz Nicolas,G,GER,27.0,82.0,73.0,95.0,73.0,45.0
+Gladbach,21,Tobias Sippel,G,GER,37.0,,,,,
+Wolfsburg,9,Mohamed El Amine Amoura,F,ALG,25.0,73.0,62.0,25.0,45.0,57.0
+Wolfsburg,23,Jonas Wind,F,DEN,26.0,76.0,65.0,23.0,50.0,55.0
+Wolfsburg,14,Bartosz Bialek,F,POL,23.0,,,,,
+Wolfsburg,11,Tiago Tomás,F,POR,23.0,65.0,57.0,24.0,38.0,48.0
+Wolfsburg,10,Lukas Nmecha,F,GER,26.0,,,,,
+Wolfsburg,17,Kevin Behrens,F,GER,34.0,62.0,54.0,28.0,49.0,44.0
+Wolfsburg,19,Lovro Majer,M,CRO,27.0,67.0,68.0,36.0,44.0,64.0
+Wolfsburg,16,Jakub Kaminski,M,POL,23.0,54.0,67.0,41.0,37.0,55.0
+Wolfsburg,7,Andreas Skov Olsen,M,DEN,25.0,67.0,67.0,35.0,45.0,62.0
+Wolfsburg,6,Aster Vranckx,M,BEL,22.0,48.0,52.0,51.0,52.0,56.0
+Wolfsburg,24,Bence Dárdai,M,HUN,19.0,49.0,48.0,37.0,41.0,43.0
+Wolfsburg,39,Patrick Wimmer,M,AUT,24.0,61.0,62.0,40.0,42.0,59.0
+Wolfsburg,40,Kevin Paredes,M,USA,22.0,,,,,
+Wolfsburg,27,Maximilian Arnold,M,GER,31.0,65.0,79.0,52.0,68.0,65.0
+Wolfsburg,32,Mattias Svanberg,M,SWE,26.0,56.0,58.0,42.0,48.0,50.0
+Wolfsburg,31,Yannick Gerhardt,M,GER,31.0,50.0,50.0,52.0,52.0,43.0
+Wolfsburg,4,Konstantinos Koulierakis,D,GRE,21.0,40.0,46.0,76.0,66.0,49.0
+Wolfsburg,21,Joakim Mæhle,D,DEN,28.0,47.0,56.0,55.0,44.0,48.0
+Wolfsburg,18,Denis Vavro,D,SVK,29.0,41.0,45.0,78.0,77.0,50.0
+Wolfsburg,3,Sebastiaan Bornauw,D,BEL,26.0,42.0,36.0,77.0,77.0,44.0
+Wolfsburg,30,Mads Roerslev,D,DEN,26.0,45.0,56.0,49.0,32.0,44.0
+Wolfsburg,13,Rogério,D,BRA,27.0,,,,,
+Wolfsburg,33,David Odogu,D,GER,19.0,,,,,
+Wolfsburg,22,Mathys Angely,D,FRA,18.0,,,,,
+Wolfsburg,2,Kilian Fischer,D,GER,24.0,37.0,44.0,55.0,42.0,40.0
+Wolfsburg,1,Kamil Grabara,G,POL,26.0,74.0,70.0,81.0,64.0,41.0
+Wolfsburg,29,Marius Müller,G,GER,31.0,,,,,
+Wolfsburg,12,Pavao Pervan,G,AUT,37.0,,,,,
+Wolfsburg,30,Niklas Klinger,G,GER,29.0,,,,,
+Augsburg,9,Samuel Essende,F,COD,27.0,70.0,43.0,20.0,42.0,45.0
+Augsburg,15,Steve Mounié,F,BEN,30.0,61.0,42.0,29.0,52.0,44.0
+Augsburg,20,Alexis Claude-Maurice,F,FRA,27.0,75.0,56.0,31.0,57.0,65.0
+Augsburg,10,Mergim Berisha,F,GER,27.0,,,,,
+Augsburg,21,Phillip Tietz,F,GER,27.0,71.0,51.0,23.0,40.0,57.0
+Augsburg,17,Kristijan Jakic,M,CRO,28.0,49.0,52.0,53.0,54.0,47.0
+Augsburg,15,Frank Onyeka,M,NGR,27.0,49.0,53.0,54.0,56.0,40.0
+Augsburg,13,Dimitrios Giannoulis,M,GRE,29.0,51.0,64.0,65.0,58.0,53.0
+Augsburg,11,Marius Wolf,M,GER,30.0,55.0,67.0,45.0,34.0,56.0
+Augsburg,7,Yusuf Kabadayi,M,GER,21.0,,,,,
+Augsburg,36,Mert Kömür,M,GER,19.0,,,,,
+Augsburg,8,Elvis Rexhbeçaj,M,KOS,27.0,54.0,54.0,38.0,42.0,46.0
+Augsburg,24,Fredrik Jensen,M,FIN,27.0,59.0,63.0,35.0,40.0,50.0
+Augsburg,10,Arne Maier,M,GER,26.0,62.0,69.0,30.0,43.0,59.0
+Augsburg,42,Mahmut Kücüksahin,M,TUR,21.0,,,,,
+Augsburg,2,Robert Gumny,D,POL,27.0,,,,,
+Augsburg,5,Chrislain Matsima,D,FRA,23.0,38.0,38.0,83.0,71.0,42.0
+Augsburg,31,Keven Schlotterbeck,D,GER,28.0,46.0,46.0,71.0,67.0,55.0
+Augsburg,5,Cedric Zesiger,D,SUI,27.0,40.0,46.0,75.0,70.0,47.0
+Augsburg,35,Reece Oxford,D,ENG,26.0,,,,,
+Augsburg,6,Jeffrey Gouweleeuw,D,NED,33.0,43.0,53.0,77.0,80.0,51.0
+Augsburg,40,Noahkai Banks,D,USA,18.0,,,,,
+Augsburg,3,Mads Pedersen,D,DEN,28.0,,,,,
+Augsburg,44,Henri Koudossou,D,GER,25.0,44.0,52.0,57.0,46.0,50.0
+Augsburg,22,Nediljko Labrovic,G,CRO,25.0,61.0,58.0,71.0,56.0,53.0
+Augsburg,1,Finn Dahmen,G,GER,27.0,92.0,72.0,92.0,75.0,56.0
+Augsburg,25,Daniel Klein,G,GER,24.0,,,,,
+Union Berlin,27,Marin Ljubicic,F,CRO,23.0,62.0,44.0,30.0,42.0,53.0
+Union Berlin,10,Kevin Volland,F,GER,32.0,,,,,
+Union Berlin,23,Andrej Ilic,F,SRB,25.0,68.0,40.0,28.0,53.0,50.0
+Union Berlin,16,Benedict Hollerbach,F,GER,24.0,69.0,55.0,11.0,25.0,39.0
+Union Berlin,9,Ivan Prtajin,F,CRO,29.0,,,,,
+Union Berlin,21,Tim Skarke,F,GER,28.0,62.0,57.0,20.0,33.0,51.0
+Union Berlin,45,David Preu,F,GER,20.0,,,,,
+Union Berlin,13,András Schäfer,M,HUN,26.0,52.0,50.0,56.0,49.0,47.0
+Union Berlin,11,Woo-Yeong Jeong,M,KOR,25.0,64.0,58.0,26.0,42.0,57.0
+Union Berlin,15,Tom Rothe,M,GER,20.0,54.0,56.0,42.0,32.0,43.0
+Union Berlin,20,László Bénes,M,SVK,27.0,65.0,70.0,38.0,48.0,58.0
+Union Berlin,24,Robert Skov,M,DEN,29.0,67.0,71.0,36.0,41.0,61.0
+Union Berlin,29,Lucas Tousart,M,FRA,28.0,52.0,51.0,53.0,44.0,47.0
+Union Berlin,8,Rani Khedira,M,GER,31.0,47.0,44.0,71.0,67.0,46.0
+Union Berlin,28,Christopher Trimmel,M,AUT,38.0,59.0,73.0,54.0,54.0,58.0
+Union Berlin,36,Aljoscha Kemlein,M,GER,20.0,52.0,54.0,40.0,36.0,57.0
+Union Berlin,19,Janik Haberer,M,GER,31.0,49.0,49.0,45.0,41.0,48.0
+Union Berlin,18,Josip Juranovic,D,CRO,29.0,55.0,69.0,49.0,42.0,66.0
+Union Berlin,4,Diogo Leite,D,POR,26.0,41.0,47.0,82.0,74.0,45.0
+Union Berlin,14,Leopold Querfeld,D,AUT,21.0,38.0,48.0,69.0,68.0,47.0
+Union Berlin,5,Danilho Doekhi,D,NED,26.0,39.0,41.0,70.0,62.0,43.0
+Union Berlin,2,Kevin Vogt,D,GER,33.0,36.0,47.0,66.0,73.0,53.0
+Union Berlin,26,Jérôme Roussillon,D,GLP,32.0,,,,,
+Union Berlin,41,Oluwaseun Ogbemudia,D,GER,18.0,,,,,
+Union Berlin,1,Frederik Rønnow,G,DEN,32.0,79.0,82.0,83.0,80.0,56.0
+Union Berlin,37,Alexander Schwolow,G,GER,33.0,,,,,
+Union Berlin,25,Carl Klaus,G,GER,31.0,,,,,
+St. Pauli,29,Morgan Guilavogui,F,GUI,27.0,71.0,61.0,33.0,50.0,58.0
+St. Pauli,26,Elias Saad,F,TUN,25.0,68.0,56.0,26.0,42.0,50.0
+St. Pauli,11,Johannes Eggestein,F,GER,27.0,68.0,60.0,17.0,40.0,51.0
+St. Pauli,9,Abdoulie Ceesay,F,GAM,21.0,,,,,
+St. Pauli,10,Danel Sinani,F,LUX,28.0,73.0,69.0,25.0,50.0,64.0
+St. Pauli,17,Oladapo Afolayan,F,ENG,27.0,69.0,53.0,21.0,39.0,55.0
+St. Pauli,13,Noah Weißhaupt,F,GER,23.0,64.0,57.0,29.0,30.0,54.0
+St. Pauli,6,Simon Zoller,F,GER,34.0,,,,,
+St. Pauli,19,Andreas Albers,F,DEN,35.0,,,,,
+St. Pauli,38,Romeo Aigbekaen,F,GER,21.0,,,,,
+St. Pauli,7,Jackson Irvine,M,AUS,32.0,56.0,62.0,58.0,55.0,52.0
+St. Pauli,16,Carlo Boukhalfa,M,GER,26.0,52.0,51.0,42.0,36.0,49.0
+St. Pauli,2,Manolis Saliakas,M,GRE,28.0,55.0,60.0,58.0,54.0,56.0
+St. Pauli,6,James Sands,M,USA,24.0,46.0,45.0,65.0,57.0,51.0
+St. Pauli,24,Connor Metcalfe,M,AUS,25.0,,,,,
+St. Pauli,39,Robert Wagner,M,GER,21.0,,,,,
+St. Pauli,23,Philipp Treu,M,GER,24.0,52.0,58.0,55.0,45.0,48.0
+St. Pauli,20,Erik Ahlstrand,M,SWE,23.0,,,,,
+St. Pauli,18,Scott Banks,M,SCO,24.0,,,,,
+St. Pauli,21,Lars Ritzka,M,GER,27.0,44.0,43.0,65.0,45.0,42.0
+St. Pauli,42,Marwin Schmitz,M,GER,18.0,,,,,
+St. Pauli,3,Karol Mets,D,EST,32.0,35.0,41.0,64.0,56.0,46.0
+St. Pauli,8,Eric Smith,D,SWE,28.0,50.0,61.0,63.0,61.0,55.0
+St. Pauli,25,Adam Dzwigala,D,POL,29.0,,,,,
+St. Pauli,44,Siebe Van Der Heyden,D,BEL,27.0,38.0,40.0,51.0,41.0,35.0
+St. Pauli,4,David Nemeth,D,AUT,24.0,35.0,39.0,71.0,59.0,40.0
+St. Pauli,5,Hauke Wahl,D,GER,31.0,36.0,38.0,68.0,54.0,44.0
+St. Pauli,14,Finley Stevens,D,WAL,22.0,,,,,
+St. Pauli,34,Muhammad Dahaba,D,GER,20.0,,,,,
+St. Pauli,22,Nikola Vasilj,G,BIH,29.0,79.0,69.0,84.0,67.0,49.0
+St. Pauli,32,Eric Oelschlägel,G,GER,29.0,,,,,
+St. Pauli,1,Ben Voll,G,GER,24.0,,,,,
+St. Pauli,19,Sascha Burchert,G,GER,35.0,,,,,
+St. Pauli,28,Sören Ahlers,G,GER,27.0,,,,,
+Hoffenheim,27,Andrej Kramaric,F,CRO,34.0,73.0,74.0,20.0,44.0,66.0
+Hoffenheim,14,Gift Orban,F,NGR,22.0,63.0,41.0,19.0,37.0,53.0
+Hoffenheim,23,Adam Hlozek,F,CZE,22.0,71.0,55.0,24.0,47.0,60.0
+Hoffenheim,26,Haris Tabakovic,F,BIH,31.0,68.0,48.0,26.0,45.0,48.0
+Hoffenheim,33,Max Moerstedt,F,GER,19.0,,,,,
+Hoffenheim,53,Erencan Yardýmcý,F,TUR,23.0,59.0,39.0,23.0,34.0,46.0
+Hoffenheim,9,Ihlas Bebou,F,TOG,31.0,,,,,
+Hoffenheim,21,Marius Bülter,F,GER,32.0,69.0,63.0,22.0,35.0,68.0
+Hoffenheim,52,David Mokwa,F,FRA,21.0,,,,,
+Hoffenheim,18,Diadié Samassékou,M,MLI,29.0,,,,,
+Hoffenheim,29,Bazoumana Touré,M,CIV,19.0,65.0,63.0,34.0,31.0,53.0
+Hoffenheim,22,Alexander Prass,M,AUT,24.0,53.0,59.0,42.0,32.0,60.0
+Hoffenheim,16,Anton Stach,M,GER,26.0,54.0,61.0,67.0,70.0,58.0
+Hoffenheim,17,Umut Tohumcu,M,GER,20.0,58.0,61.0,34.0,39.0,57.0
+Hoffenheim,3,Pavel Kaderábek,M,CZE,33.0,56.0,61.0,44.0,42.0,57.0
+Hoffenheim,6,Grischa Prömel,M,GER,30.0,,,,,
+Hoffenheim,8,Dennis Geiger,M,GER,27.0,,,,,
+Hoffenheim,13,Christopher Lenz,M,GER,30.0,,,,,
+Hoffenheim,20,Finn Ole Becker,M,GER,25.0,,,,,
+Hoffenheim,8,Florian Micheler,M,AUT,20.0,,,,,
+Hoffenheim,15,Ozan Kabak,D,TUR,25.0,,,,,
+Hoffenheim,55,Leo Østigård,D,NOR,25.0,37.0,42.0,73.0,67.0,46.0
+Hoffenheim,19,David Jurásek,D,CZE,24.0,50.0,64.0,41.0,26.0,44.0
+Hoffenheim,34,Stanley N'Soki,D,FRA,26.0,38.0,45.0,61.0,52.0,50.0
+Hoffenheim,15,Valentin Gendrey,D,FRA,25.0,45.0,55.0,59.0,53.0,38.0
+Hoffenheim,35,Arthur Chaves,D,BRA,24.0,37.0,34.0,72.0,58.0,37.0
+Hoffenheim,25,Kevin Akpoguma,D,NGR,30.0,36.0,42.0,74.0,71.0,45.0
+Hoffenheim,2,Robin Hranác,D,CZE,25.0,35.0,38.0,60.0,49.0,42.0
+Hoffenheim,1,Oliver Baumann,G,GER,35.0,78.0,64.0,87.0,61.0,47.0
+Hoffenheim,37,Luca Philipp,G,GER,24.0,,,,,
+Hoffenheim,32,Jakob Busk,G,DEN,31.0,,,,,
+Hoffenheim,36,Lukas Petersson,G,ISL,21.0,,,,,
+Heidenheim,12,Budu Zivzivadze,F,GEO,31.0,71.0,53.0,28.0,51.0,59.0
+Heidenheim,18,Marvin Pieringer,F,GER,25.0,71.0,55.0,26.0,52.0,53.0
+Heidenheim,14,Maximilian Breunig,F,GER,24.0,64.0,41.0,26.0,41.0,53.0
+Heidenheim,31,Sirlord Conteh,F,GER,28.0,55.0,50.0,30.0,36.0,44.0
+Heidenheim,9,Stefan Schimmer,F,GER,31.0,,,,,
+Heidenheim,25,Christopher Negele,F,GER,20.0,,,,,
+Heidenheim,10,Paul Wanner,M,GER,19.0,57.0,56.0,28.0,34.0,55.0
+Heidenheim,8,Leo Scienza,M,BRA,26.0,69.0,64.0,31.0,41.0,80.0
+Heidenheim,39,Niklas Dorsch,M,GER,27.0,51.0,57.0,46.0,50.0,53.0
+Heidenheim,17,Mathias Honsak,M,AUT,28.0,67.0,54.0,26.0,40.0,52.0
+Heidenheim,3,Jan Schöppner,M,GER,26.0,57.0,58.0,49.0,48.0,49.0
+Heidenheim,21,Adrian Beck,M,GER,28.0,59.0,57.0,32.0,36.0,66.0
+Heidenheim,20,Luca Kerber,M,GER,23.0,49.0,47.0,45.0,43.0,47.0
+Heidenheim,16,Julian Niehues,M,GER,24.0,,,,,
+Heidenheim,36,Luka Jane,M,GER,21.0,,,,,
+Heidenheim,27,Thomas Keller,M,GER,25.0,,,,,
+Heidenheim,6,Patrick Mainka,D,GER,30.0,37.0,40.0,85.0,78.0,45.0
+Heidenheim,5,Benedikt Gimber,D,GER,28.0,36.0,36.0,69.0,60.0,42.0
+Heidenheim,23,Haktab Omar Traore,D,GER,27.0,45.0,54.0,52.0,43.0,47.0
+Heidenheim,4,Tim Siersleben,D,GER,25.0,39.0,46.0,71.0,70.0,49.0
+Heidenheim,2,Marnon Busch,D,GER,30.0,43.0,53.0,63.0,53.0,49.0
+Heidenheim,19,Jonas Föhrenbach,D,GER,29.0,41.0,50.0,61.0,56.0,45.0
+Heidenheim,30,Norman Theuerkauf,D,GER,38.0,,,,,
+Heidenheim,1,Kevin Müller,G,GER,34.0,74.0,61.0,90.0,63.0,56.0
+Heidenheim,40,Frank Feller,G,GER,21.0,,,,,
+Heidenheim,34,Paul Tschernuth,G,AUT,23.0,,,,,
+Heidenheim,22,Vitus Eicher,G,GER,34.0,,,,,
+Holstein Kiel,18,Shuto Machino,F,JPN,25.0,73.0,58.0,25.0,47.0,59.0
+Holstein Kiel,20,Jann-Fiete Arp,F,GER,25.0,,,,,
+Holstein Kiel,19,Phil Harres,F,GER,23.0,68.0,45.0,13.0,39.0,44.0
+Holstein Kiel,7,Steven Skrzybski,F,GER,32.0,70.0,60.0,27.0,46.0,59.0
+Holstein Kiel,11,Alexander Bernhardsson,F,SWE,26.0,71.0,58.0,33.0,53.0,60.0
+Holstein Kiel,9,Benedikt Pichler,F,AUT,27.0,67.0,48.0,26.0,38.0,49.0
+Holstein Kiel,16,Andu Yobel Kelati,F,GER,22.0,,,,,
+Holstein Kiel,37,Armin Gigovic,M,BIH,23.0,54.0,51.0,33.0,38.0,51.0
+Holstein Kiel,10,Lewis Holtby,M,GER,34.0,57.0,62.0,38.0,38.0,52.0
+Holstein Kiel,22,Nicolai Remberg,M,GER,25.0,48.0,52.0,49.0,58.0,45.0
+Holstein Kiel,24,Magnus Knudsen,M,NOR,24.0,46.0,46.0,43.0,41.0,47.0
+Holstein Kiel,8,Finn Porath,M,GER,28.0,55.0,58.0,37.0,49.0,54.0
+Holstein Kiel,23,Lasse Rosenboom,M,GER,23.0,51.0,53.0,39.0,37.0,45.0
+Holstein Kiel,15,Marvin Schulz,M,GER,30.0,,,,,
+Holstein Kiel,28,Aurel Wagbe,M,GER,21.0,,,,,
+Holstein Kiel,47,John Tolkin,D,USA,22.0,49.0,59.0,56.0,48.0,57.0
+Holstein Kiel,26,David Zec,D,SLO,25.0,39.0,44.0,57.0,52.0,51.0
+Holstein Kiel,6,Marko Ivezic,D,SRB,23.0,37.0,40.0,52.0,44.0,41.0
+Holstein Kiel,17,Timo Becker,D,GER,28.0,41.0,44.0,56.0,50.0,44.0
+Holstein Kiel,13,Ivan Nekic,D,CRO,24.0,35.0,36.0,75.0,59.0,39.0
+Holstein Kiel,33,Dominik Javorcek,D,SVK,22.0,46.0,50.0,44.0,33.0,52.0
+Holstein Kiel,34,Colin Noah Kleine-Bekel,D,GER,22.0,,,,,
+Holstein Kiel,4,Patrick Erras,D,GER,30.0,,,,,
+Holstein Kiel,5,Carl Johansson,D,SWE,31.0,,,,,
+Holstein Kiel,14,Max Geschwill,D,GER,23.0,42.0,47.0,68.0,59.0,49.0
+Holstein Kiel,3,Marco Komenda,D,GER,28.0,39.0,47.0,63.0,51.0,49.0
+Holstein Kiel,1,Timon Weiner,G,GER,26.0,60.0,63.0,83.0,50.0,34.0
+Holstein Kiel,21,Thomas Dähne,G,GER,31.0,,,,,
+Holstein Kiel,31,Marcel Engelhardt,G,GER,32.0,,,,,
+Bochum,9,Myron Boadu,F,NED,24.0,,,,,
+Bochum,33,Philipp Hofmann,F,GER,32.0,69.0,56.0,16.0,47.0,50.0
+Bochum,21,Gerrit Holtmann,F,PHI,30.0,58.0,57.0,37.0,54.0,48.0
+Bochum,29,Moritz Broschinski,F,GER,24.0,54.0,49.0,11.0,26.0,33.0
+Bochum,11,Giorgos Masouras,M,GRE,31.0,57.0,54.0,40.0,37.0,48.0
+Bochum,6,Ibrahima Sissoko,M,MLI,27.0,55.0,58.0,49.0,58.0,53.0
+Bochum,23,Koji Miyoshi,M,JPN,28.0,54.0,60.0,31.0,28.0,47.0
+Bochum,10,Dani de Wit,M,NED,27.0,55.0,51.0,37.0,39.0,48.0
+Bochum,19,Matú Bero,M,SVK,29.0,60.0,67.0,43.0,56.0,54.0
+Bochum,17,Tom Krauß,M,GER,24.0,51.0,54.0,51.0,44.0,50.0
+Bochum,18,Samuel Bamba,M,GER,21.0,,,,,
+Bochum,8,Anthony Losilla,M,FRA,39.0,50.0,50.0,48.0,45.0,47.0
+Bochum,24,Mats Pannewig,M,GER,20.0,,,,,
+Bochum,28,Lennart Koerdt,M,GER,20.0,,,,,
+Bochum,16,Niklas Jahn,M,GER,20.0,,,,,
+Bochum,13,Jakov Medic,D,CRO,26.0,38.0,42.0,62.0,53.0,47.0
+Bochum,5,Bernardo,D,BRA,30.0,40.0,45.0,77.0,68.0,42.0
+Bochum,2,Cristian Gamboa,D,CRC,35.0,,,,,
+Bochum,15,Felix Passlack,D,GER,27.0,53.0,65.0,45.0,42.0,53.0
+Bochum,4,Erhan Maovic,D,SRB,26.0,42.0,45.0,59.0,56.0,43.0
+Bochum,25,Mohammed Tolba,D,GER,20.0,,,,,
+Bochum,32,Maximilian Wittek,D,GER,29.0,60.0,71.0,52.0,50.0,57.0
+Bochum,14,Tim Oermann,D,GER,21.0,37.0,42.0,65.0,56.0,41.0
+Bochum,20,Ivan Ordets,D,UKR,32.0,37.0,41.0,76.0,68.0,45.0
+Bochum,1,Timo Horn,G,GER,32.0,,,,,
+Bochum,27,Patrick Drewes,G,GER,32.0,58.0,55.0,86.0,44.0,45.0
+Bochum,34,Paul Grave,G,GER,24.0,,,,,
+Sv 07 Elversberg,10,Fisnik Asllani,F,KOS,22.0,70.0,55.0,27.0,49.0,56.0
+Sv 07 Elversberg,24,Luca Schnellbacher,F,GER,31.0,66.0,46.0,34.0,48.0,53.0
+Sv 07 Elversberg,27,Filimon Gerezgiher,F,ERI,24.0,,,,,
+Sv 07 Elversberg,22,Younes Ebnoutalib,F,GER,21.0,,,,,
+Sv 07 Elversberg,30,Muhammed Damar,M,GER,21.0,56.0,56.0,29.0,34.0,48.0
+Sv 07 Elversberg,25,Lukas Petkov,M,BUL,24.0,55.0,52.0,33.0,30.0,52.0
+Sv 07 Elversberg,8,Semih Þahin,M,GER,25.0,53.0,58.0,49.0,54.0,56.0
+Sv 07 Elversberg,6,Robin Fellhauer,M,GER,27.0,52.0,51.0,58.0,52.0,54.0
+Sv 07 Elversberg,21,Paul Stock,M,GER,28.0,59.0,53.0,39.0,42.0,51.0
+Sv 07 Elversberg,29,Tom Zimmerschied,M,GER,26.0,59.0,56.0,40.0,39.0,59.0
+Sv 07 Elversberg,23,Carlo Sickinger,M,GER,27.0,49.0,49.0,57.0,58.0,51.0
+Sv 07 Elversberg,7,Manuel Feil,M,GER,30.0,51.0,50.0,44.0,30.0,48.0
+Sv 07 Elversberg,17,Frederik Schmahl,M,GER,22.0,,,,,
+Sv 07 Elversberg,11,Luca Dürholtz,M,GER,31.0,,,,,
+Sv 07 Elversberg,32,Daniel Pantschenko,M,GER,22.0,,,,,
+Sv 07 Elversberg,6,Patryk Dragon,M,GER,29.0,,,,,
+Sv 07 Elversberg,2,Elias Baum,D,GER,19.0,45.0,53.0,66.0,52.0,48.0
+Sv 07 Elversberg,5,Frederik Jäkel,D,GER,24.0,,,,,
+Sv 07 Elversberg,31,Maximilian Rohr,D,GER,29.0,33.0,40.0,83.0,71.0,47.0
+Sv 07 Elversberg,33,Maurice Neubauer,D,GER,29.0,47.0,55.0,64.0,48.0,52.0
+Sv 07 Elversberg,19,Lukas Finn Pinckert,D,GER,25.0,37.0,45.0,71.0,62.0,47.0
+Sv 07 Elversberg,3,Florian Le Joncour,D,FRA,30.0,36.0,37.0,77.0,60.0,44.0
+Sv 07 Elversberg,26,Arne Sicker,D,GER,28.0,,,,,
+Sv 07 Elversberg,19,Luis Kerner,D,GER,24.0,,,,,
+Sv 07 Elversberg,20,Nicolas Kristof,G,AUT,25.0,61.0,58.0,69.0,56.0,43.0
+Sv 07 Elversberg,28,Tim Boss,G,GER,31.0,,,,,
+Sv 07 Elversberg,1,Frank Lehmann,G,GER,36.0,,,,,
+Milan,79,João Félix,F,POR,25.0,72.0,63.0,38.0,52.0,71.0
+Milan,7,Santiago Giménez,F,MEX,24.0,71.0,53.0,30.0,54.0,51.0
+Milan,9,Luka Jovic,F,SRB,27.0,63.0,47.0,22.0,48.0,55.0
+Milan,90,Tammy Abraham,F,ENG,27.0,70.0,48.0,37.0,59.0,49.0
+Milan,21,Samuel Chukwueze,F,NGR,26.0,67.0,69.0,35.0,45.0,66.0
+Milan,30,Mattia Liberali,F,ITA,18.0,57.0,51.0,32.0,35.0,68.0
+Milan,10,Rafael Leão,M,POR,26.0,73.0,75.0,28.0,46.0,77.0
+Milan,11,Christian Puliic,M,USA,26.0,75.0,74.0,30.0,46.0,67.0
+Milan,8,Ruben Loftus-Cheek,M,ENG,29.0,57.0,59.0,41.0,44.0,61.0
+Milan,29,Youssouf Fofana,M,FRA,26.0,58.0,66.0,49.0,55.0,58.0
+Milan,80,Yunus Musah,M,USA,22.0,51.0,55.0,44.0,43.0,54.0
+Milan,38,Warren Bondo,M,FRA,21.0,48.0,48.0,40.0,34.0,55.0
+Milan,7,Riccardo Sottil,M,ITA,26.0,63.0,58.0,34.0,37.0,57.0
+Milan,2,Kyle Walker,D,ENG,35.0,43.0,53.0,62.0,54.0,53.0
+Milan,19,Theo Hernández,D,FRA,27.0,53.0,68.0,59.0,55.0,58.0
+Milan,31,Strahinja Pavlovic,D,SRB,24.0,42.0,42.0,84.0,66.0,49.0
+Milan,23,Fikayo Tomori,D,ENG,27.0,38.0,44.0,77.0,69.0,47.0
+Milan,22,Emerson Royal,D,BRA,26.0,39.0,49.0,65.0,55.0,43.0
+Milan,28,Malick Thiaw,D,GER,23.0,37.0,46.0,76.0,73.0,48.0
+Milan,20,Álex Jiménez,D,ESP,20.0,48.0,52.0,41.0,35.0,62.0
+Milan,24,Alessandro Florenzi,D,ITA,34.0,,,,,
+Milan,46,Matteo Gabbia,D,ITA,25.0,38.0,41.0,74.0,69.0,48.0
+Milan,42,Filippo Terracciano,D,ITA,22.0,43.0,48.0,53.0,45.0,44.0
+Milan,16,Mike Maignan,G,FRA,29.0,74.0,64.0,91.0,72.0,64.0
+Milan,96,Lorenzo Torriani,G,ITA,20.0,,,,,
+Milan,57,Marco Sportiello,G,ITA,33.0,,,,,
+Fiorentina,20,Moise Kean,F,ITA,25.0,77.0,48.0,21.0,43.0,60.0
+Fiorentina,10,Nicolò Zaniolo,F,ITA,25.0,58.0,56.0,18.0,22.0,39.0
+Fiorentina,10,Albert Gu?mundsson,F,ISL,28.0,76.0,64.0,25.0,50.0,69.0
+Fiorentina,24,Amir Richardson,M,MAR,23.0,54.0,49.0,48.0,45.0,57.0
+Fiorentina,21,Nicolò Fagioli,M,ITA,24.0,57.0,66.0,38.0,45.0,61.0
+Fiorentina,29,Yacine Adli,M,FRA,24.0,63.0,70.0,44.0,54.0,69.0
+Fiorentina,9,Lucas Beltrán,M,ARG,24.0,63.0,56.0,29.0,42.0,50.0
+Fiorentina,73,Cher Ndour,M,ITA,20.0,51.0,53.0,47.0,42.0,55.0
+Fiorentina,4,Edoardo Bove,M,ITA,23.0,53.0,55.0,51.0,49.0,50.0
+Fiorentina,23,Andrea Colpani,M,ITA,26.0,60.0,59.0,29.0,47.0,51.0
+Fiorentina,90,Michael Folorunsho,M,ITA,27.0,54.0,52.0,35.0,38.0,46.0
+Fiorentina,8,Rolando Mandragora,M,ITA,27.0,63.0,65.0,47.0,52.0,65.0
+Fiorentina,32,Danilo Cataldi,M,ITA,30.0,52.0,50.0,56.0,58.0,52.0
+Fiorentina,63,Maat Daniel Caprini,M,ITA,19.0,61.0,46.0,29.0,33.0,72.0
+Fiorentina,21,Robin Gosens,D,GER,30.0,56.0,60.0,64.0,51.0,51.0
+Fiorentina,2,Dodô,D,BRA,26.0,52.0,62.0,53.0,47.0,58.0
+Fiorentina,5,Marin Pongracic,D,CRO,27.0,36.0,46.0,66.0,63.0,51.0
+Fiorentina,22,Pablo Marí,D,ESP,31.0,36.0,44.0,86.0,83.0,51.0
+Fiorentina,15,Pietro Comuzzo,D,ITA,20.0,34.0,41.0,75.0,59.0,40.0
+Fiorentina,6,Luca Ranieri,D,ITA,26.0,40.0,48.0,74.0,71.0,50.0
+Fiorentina,65,Fabiano Parisi,D,ITA,24.0,46.0,51.0,51.0,41.0,50.0
+Fiorentina,22,Matias Moreno,D,ARG,21.0,34.0,39.0,68.0,54.0,43.0
+Fiorentina,43,David De Gea,G,ESP,34.0,77.0,66.0,80.0,67.0,53.0
+Fiorentina,1,Pietro Terracciano,G,ITA,35.0,,,,,
+Fiorentina,30,Tommaso Martinelli,G,ITA,19.0,,,,,
+Roma,21,Paulo Dybala,F,ARG,31.0,81.0,73.0,25.0,64.0,64.0
+Roma,14,Eldor Shomurodov,F,UZB,29.0,71.0,60.0,30.0,54.0,48.0
+Roma,11,Artem Dovbyk,F,UKR,28.0,73.0,53.0,23.0,43.0,54.0
+Roma,18,Matías Soulé,F,ARG,22.0,76.0,78.0,31.0,55.0,70.0
+Roma,92,Stephan El Shaarawy,F,ITA,32.0,63.0,55.0,44.0,58.0,60.0
+Roma,16,Leandro Paredes,M,ARG,30.0,59.0,66.0,58.0,68.0,64.0
+Roma,7,Lorenzo Pellegrini,M,ITA,29.0,64.0,65.0,41.0,51.0,61.0
+Roma,56,Alexis Saelemaekers,M,BEL,25.0,68.0,69.0,48.0,54.0,64.0
+Roma,17,Manu Koné,M,FRA,24.0,53.0,57.0,49.0,53.0,55.0
+Roma,3,Angeliño,M,ESP,28.0,56.0,66.0,64.0,59.0,57.0
+Roma,4,Bryan Cristante,M,ITA,30.0,53.0,58.0,62.0,63.0,56.0
+Roma,35,Tommaso Baldanzi,M,ITA,22.0,61.0,51.0,27.0,37.0,56.0
+Roma,61,Niccolò Pisilli,M,ITA,20.0,56.0,53.0,40.0,45.0,53.0
+Roma,27,Lucas Gourna-Douath,M,FRA,21.0,45.0,50.0,48.0,47.0,48.0
+Roma,5,Evan Ndicka,D,CIV,25.0,37.0,41.0,76.0,70.0,44.0
+Roma,12,Saud Abdulhamid,D,KSA,25.0,48.0,56.0,62.0,49.0,51.0
+Roma,15,Mats Hummels,D,GER,36.0,39.0,49.0,88.0,82.0,52.0
+Roma,25,Victor Nelsson,D,DEN,26.0,34.0,34.0,71.0,51.0,41.0
+Roma,23,Gianluca Mancini,D,ITA,29.0,40.0,46.0,77.0,72.0,46.0
+Roma,19,Zeki Çelik,D,TUR,28.0,45.0,53.0,65.0,52.0,49.0
+Roma,2,Devyne Rensch,D,NED,22.0,41.0,47.0,69.0,59.0,48.0
+Roma,34,Anass Salah-Eddine,D,NED,23.0,42.0,50.0,56.0,39.0,46.0
+Roma,66,Buba Sangare,D,ESP,17.0,,,,,
+Roma,99,Mile Svilar,G,SRB,25.0,82.0,69.0,84.0,77.0,53.0
+Roma,95,Pierluigi Gollini,G,ITA,30.0,,,,,
+Roma,89,Renato Bellucci Marin,G,ITA,18.0,,,,,
+Atalanta,11,Ademola Lookman,F,NGR,27.0,83.0,73.0,27.0,48.0,70.0
+Atalanta,17,Charles De Ketelaere,F,BEL,24.0,76.0,72.0,25.0,49.0,67.0
+Atalanta,32,Mateo Retegui,F,ITA,26.0,77.0,54.0,20.0,53.0,51.0
+Atalanta,9,Gianluca Scamacca,F,ITA,26.0,,,,,
+Atalanta,14,Daniel Maldini,F,ITA,23.0,66.0,53.0,24.0,53.0,64.0
+Atalanta,7,Juan Cuadrado,M,COL,37.0,61.0,70.0,50.0,54.0,63.0
+Atalanta,13,Éderson,M,BRA,25.0,58.0,63.0,57.0,64.0,57.0
+Atalanta,8,Mario Paalic,M,CRO,30.0,60.0,60.0,43.0,54.0,52.0
+Atalanta,24,Lazar Samardzic,M,SRB,23.0,67.0,70.0,38.0,59.0,66.0
+Atalanta,16,Raoul Bellanova,M,ITA,25.0,57.0,68.0,49.0,44.0,62.0
+Atalanta,77,Davide Zappacosta,M,ITA,33.0,62.0,66.0,46.0,39.0,58.0
+Atalanta,15,Marten de Roon,M,NED,34.0,54.0,60.0,64.0,66.0,56.0
+Atalanta,6,Ibrahim Sulemana,M,GHA,22.0,,,,,
+Atalanta,22,Matteo Ruggeri,M,ITA,22.0,55.0,63.0,56.0,45.0,58.0
+Atalanta,44,Marco Brescianini,M,ITA,25.0,58.0,53.0,31.0,39.0,52.0
+Atalanta,25,Federico Cassa,M,ITA,19.0,56.0,49.0,31.0,30.0,72.0
+Atalanta,3,Odilon Kossounou,D,CIV,24.0,37.0,46.0,65.0,57.0,45.0
+Atalanta,23,Sead Kolainac,D,BIH,32.0,41.0,47.0,67.0,52.0,43.0
+Atalanta,42,Giorgio Scalvini,D,ITA,21.0,,,,,
+Atalanta,19,Berat Djimsiti,D,ALB,32.0,36.0,45.0,86.0,72.0,44.0
+Atalanta,4,Isak Hien,D,SWE,26.0,35.0,42.0,76.0,62.0,42.0
+Atalanta,5,Stefan Posch,D,AUT,28.0,44.0,53.0,74.0,57.0,47.0
+Atalanta,2,Rafael Tolói,D,ITA,34.0,38.0,43.0,67.0,58.0,45.0
+Atalanta,27,Marco Palestra,D,ITA,20.0,,,,,
+Atalanta,29,Marco Carnesecchi,G,ITA,24.0,79.0,76.0,81.0,79.0,70.0
+Atalanta,31,Francesco Rossi,G,ITA,34.0,,,,,
+Bologna,9,Santiago Castro,F,ARG,20.0,69.0,57.0,19.0,49.0,48.0
+Bologna,24,Thijs Dallinga,F,NED,24.0,70.0,49.0,30.0,47.0,51.0
+Bologna,39,Estanis Pedrola,F,ESP,21.0,,,,,
+Bologna,28,Nicolò Cambiaghi,F,ITA,24.0,66.0,57.0,38.0,54.0,52.0
+Bologna,17,Oussama El Azzouzi,M,MAR,24.0,,,,,
+Bologna,7,Riccardo Orsolini,M,ITA,28.0,71.0,63.0,33.0,38.0,69.0
+Bologna,30,Benjamín Domínguez,M,ARG,21.0,61.0,56.0,24.0,31.0,56.0
+Bologna,11,Dan Ndoye,M,SUI,24.0,66.0,66.0,31.0,38.0,56.0
+Bologna,6,Nikola Moro,M,CRO,27.0,57.0,67.0,51.0,62.0,62.0
+Bologna,8,Remo Freuler,M,SUI,33.0,52.0,57.0,54.0,59.0,50.0
+Bologna,19,Lewis Ferguson,M,SCO,25.0,58.0,63.0,50.0,60.0,56.0
+Bologna,80,Giovanni Fabbian,M,ITA,22.0,55.0,48.0,33.0,37.0,48.0
+Bologna,18,Tommaso Pobega,M,ITA,25.0,58.0,55.0,64.0,64.0,49.0
+Bologna,21,Jens Odgaard,M,DEN,26.0,61.0,56.0,28.0,29.0,46.0
+Bologna,20,Michel Aebischer,M,SUI,28.0,51.0,59.0,43.0,45.0,51.0
+Bologna,6,Andri Baldursson,M,ISL,23.0,49.0,54.0,63.0,57.0,49.0
+Bologna,26,Jhon Lucumí,D,COL,27.0,37.0,46.0,77.0,71.0,50.0
+Bologna,2,Davide Calabria,D,ITA,28.0,44.0,54.0,64.0,50.0,48.0
+Bologna,5,Martin Erlic,D,CRO,27.0,,,,,
+Bologna,33,Juan Miranda,D,ESP,25.0,51.0,69.0,60.0,56.0,54.0
+Bologna,31,Sam Beukema,D,NED,26.0,38.0,47.0,81.0,74.0,46.0
+Bologna,2,Emil Holm,D,SWE,25.0,52.0,57.0,64.0,58.0,50.0
+Bologna,22,Charalampos Lykogiannis,D,GRE,31.0,53.0,70.0,59.0,36.0,60.0
+Bologna,15,Nicolò Casale,D,ITA,27.0,36.0,46.0,62.0,54.0,49.0
+Bologna,29,Lorenzo De Silvestri,D,ITA,37.0,40.0,41.0,65.0,53.0,40.0
+Bologna,1,Lukasz Skorupski,G,POL,34.0,77.0,68.0,87.0,78.0,64.0
+Bologna,34,Federico Ravaglia,G,ITA,25.0,68.0,84.0,93.0,89.0,73.0
+Bologna,23,Nicola Bagnolini,G,ITA,21.0,,,,,
+Cagliari,77,Zito Luvumbo,F,ANG,23.0,67.0,59.0,18.0,26.0,58.0
+Cagliari,91,Roberto Piccoli,F,ITA,24.0,64.0,44.0,15.0,46.0,34.0
+Cagliari,30,Leonardo Pavoletti,F,ITA,36.0,,,,,
+Cagliari,80,Kingstone Mutandwa,F,ZAM,22.0,,,,,
+Cagliari,9,Florinel Coman,M,ROU,27.0,63.0,56.0,36.0,41.0,54.0
+Cagliari,18,Razvan Marin,M,ROU,29.0,66.0,71.0,35.0,40.0,63.0
+Cagliari,70,Gianluca Gaetano,M,ITA,25.0,62.0,62.0,25.0,36.0,56.0
+Cagliari,19,Nadir Zortea,M,ITA,26.0,63.0,66.0,30.0,28.0,62.0
+Cagliari,16,Matteo Prati,M,ITA,21.0,50.0,52.0,43.0,38.0,48.0
+Cagliari,29,Antoine Makoumbou,M,CGO,26.0,49.0,52.0,38.0,50.0,52.0
+Cagliari,3,Tommaso Augello,M,ITA,30.0,55.0,68.0,51.0,43.0,60.0
+Cagliari,21,Jakub Jankto,M,CZE,29.0,,,,,
+Cagliari,10,Nicolas Viola,M,ITA,35.0,73.0,71.0,24.0,37.0,60.0
+Cagliari,8,Michel Ndary Adopo,M,FRA,24.0,51.0,54.0,48.0,50.0,51.0
+Cagliari,97,Mattia Felici,M,ITA,24.0,57.0,57.0,36.0,28.0,46.0
+Cagliari,14,Alessandro Deiola,M,ITA,29.0,47.0,49.0,48.0,49.0,42.0
+Cagliari,26,Yerry Mina,D,COL,30.0,36.0,39.0,85.0,71.0,39.0
+Cagliari,24,José Luis Palomino,D,ARG,35.0,,,,,
+Cagliari,6,Sebastiano Luperto,D,ITA,28.0,39.0,39.0,76.0,64.0,42.0
+Cagliari,28,Gabriele Zappa,D,ITA,25.0,45.0,56.0,58.0,47.0,50.0
+Cagliari,33,Adam Obert,D,SVK,22.0,40.0,49.0,70.0,59.0,43.0
+Cagliari,25,Elia Caprile,G,ITA,23.0,83.0,75.0,86.0,81.0,56.0
+Cagliari,71,Alen Sherri,G,ALB,27.0,,,,,
+Cagliari,1,Giuseppe Ciocci,G,ITA,23.0,,,,,
+Como,38,Assane Diao,F,SEN,19.0,65.0,55.0,32.0,37.0,49.0
+Como,10,Patrick Cutrone,F,ITA,27.0,70.0,51.0,22.0,43.0,47.0
+Como,11,Anastasios Douvikas,F,GRE,25.0,72.0,54.0,25.0,55.0,48.0
+Como,90,Ivan Azón Monzón,F,ESP,22.0,61.0,45.0,28.0,35.0,41.0
+Como,9,Alessandro Gabrielloni,F,ITA,30.0,64.0,50.0,30.0,44.0,49.0
+Como,79,Nico Paz,M,ARG,20.0,74.0,79.0,33.0,46.0,72.0
+Como,20,Sergi Roberto,M,ESP,33.0,,,,,
+Como,8,Dele Alli,M,ENG,29.0,,,,,
+Como,23,Máximo Perrone,M,ARG,22.0,52.0,62.0,47.0,49.0,50.0
+Como,80,Maxence Caqueret,M,FRA,25.0,57.0,64.0,41.0,43.0,58.0
+Como,7,Gabriel Strefezza,M,BRA,28.0,67.0,72.0,34.0,47.0,63.0
+Como,11,Jonathan Ikoné,M,FRA,27.0,58.0,55.0,35.0,47.0,50.0
+Como,16,Alieu Fadera,M,GAM,23.0,59.0,66.0,42.0,31.0,52.0
+Como,33,Lucas Da Cunha,M,FRA,24.0,63.0,70.0,44.0,49.0,63.0
+Como,44,Naj Razi,M,IRL,18.0,,,,,
+Como,27,Matthias Braunöder,M,AUT,23.0,,,,,
+Como,26,Yannik Engelhardt,M,GER,24.0,50.0,53.0,55.0,55.0,52.0
+Como,58,Giuseppe Mazzaglia,M,ITA,19.0,,,,,
+Como,41,Álex Valle,D,ESP,21.0,41.0,49.0,65.0,44.0,46.0
+Como,18,Alberto Moreno,D,ESP,32.0,45.0,55.0,53.0,44.0,49.0
+Como,31,Mërgim Vojvoda,D,KOS,30.0,46.0,60.0,58.0,53.0,52.0
+Como,28,Ivan Smolcic,D,CRO,24.0,40.0,48.0,74.0,62.0,42.0
+Como,77,Ignace Van der Brempt,D,BEL,23.0,42.0,48.0,69.0,51.0,47.0
+Como,13,Alberto Dossena,D,ITA,26.0,41.0,46.0,71.0,63.0,47.0
+Como,15,Fellipe Jack,D,ITA,19.0,,,,,
+Como,2,Marc-Oliver Kempf,D,GER,30.0,38.0,42.0,73.0,62.0,45.0
+Como,5,Edoardo Goldaniga,D,ITA,31.0,33.0,40.0,66.0,61.0,40.0
+Como,6,Alessio Iovine,D,ITA,34.0,,,,,
+Como,25,Pepe Reina,G,ESP,42.0,,,,,
+Como,30,Jean Butez,G,FRA,30.0,77.0,76.0,85.0,67.0,62.0
+Como,12,Pierre Bolchini,G,ITA,26.0,,,,,
+Como,22,Mauro Vigorito,G,ITA,35.0,,,,,
+Genoa,19,Mario Balotelli,F,ITA,34.0,,,,,
+Genoa,19,Andrea Pinamonti,F,ITA,26.0,72.0,45.0,22.0,44.0,53.0
+Genoa,70,Maxwel Cornet,F,CIV,28.0,,,,,
+Genoa,9,Vitinha,F,POR,25.0,72.0,64.0,25.0,46.0,53.0
+Genoa,10,Junior Messias,F,BRA,34.0,63.0,61.0,46.0,55.0,49.0
+Genoa,18,Caleb Ekuban,F,GHA,31.0,71.0,61.0,27.0,43.0,42.0
+Genoa,21,Jeff Ekhator,F,ITA,18.0,,,,,
+Genoa,17,Ruslan Malinovskyi,M,UKR,32.0,63.0,62.0,42.0,40.0,58.0
+Genoa,23,Fabio Miretti,M,ITA,21.0,59.0,66.0,27.0,32.0,53.0
+Genoa,32,Morten Frendrup,M,DEN,24.0,52.0,51.0,68.0,69.0,47.0
+Genoa,5,Jean Onana,M,CMR,25.0,,,,,
+Genoa,30,Hugo Cuenca,M,PAR,20.0,,,,,
+Genoa,47,Milan Badelj,M,CRO,36.0,53.0,59.0,64.0,67.0,54.0
+Genoa,3,Aarón Martín,M,ESP,28.0,57.0,76.0,62.0,56.0,62.0
+Genoa,2,Morten Thorsby,M,NOR,29.0,51.0,57.0,42.0,34.0,42.0
+Genoa,59,Alessandro Zanoli,M,ITA,24.0,50.0,55.0,46.0,35.0,47.0
+Genoa,76,Lorenzo Venturino,M,ITA,19.0,,,,,
+Genoa,53,Lior Kasa,M,ISR,20.0,48.0,46.0,38.0,35.0,50.0
+Genoa,73,Patrizio Masini,M,ITA,24.0,50.0,47.0,59.0,54.0,46.0
+Genoa,22,Johan Vásquez,D,MEX,26.0,40.0,39.0,83.0,73.0,43.0
+Genoa,4,Koni De Winter,D,BEL,23.0,38.0,40.0,67.0,54.0,42.0
+Genoa,33,Alan Matturro,D,URU,20.0,,,,,
+Genoa,15,Brooke Norton-Cuffy,D,ENG,21.0,,,,,
+Genoa,69,Honest Ahanor,D,ITA,17.0,,,,,
+Genoa,13,Mattia Bani,D,ITA,31.0,33.0,38.0,77.0,63.0,41.0
+Genoa,34,Sebastian Otoa,D,DEN,21.0,36.0,39.0,59.0,43.0,47.0
+Genoa,20,Stefano Sabelli,D,ITA,32.0,45.0,52.0,59.0,46.0,38.0
+Genoa,1,Nicola Leali,G,ITA,32.0,82.0,76.0,82.0,76.0,57.0
+Genoa,31,Benjamin Siegrist,G,SUI,33.0,,,,,
+Genoa,39,Daniele Sommariva,G,ITA,27.0,,,,,
+Hellas Verona,11,Casper Tengstedt,F,DEN,25.0,64.0,51.0,23.0,44.0,54.0
+Hellas Verona,35,Daniel Mosquera,F,COL,25.0,65.0,47.0,24.0,40.0,52.0
+Hellas Verona,9,Amin Sarr,F,SWE,24.0,65.0,51.0,26.0,42.0,56.0
+Hellas Verona,14,Dailon Rocha Livramento,F,CPV,24.0,57.0,41.0,30.0,41.0,39.0
+Hellas Verona,7,Mathis Lambourde,F,FRA,19.0,,,,,
+Hellas Verona,72,Junior Ajayi,F,NGR,20.0,,,,,
+Hellas Verona,31,Tomá Suslov,M,SVK,23.0,64.0,62.0,28.0,46.0,61.0
+Hellas Verona,33,Ondrej Duda,M,SVK,30.0,63.0,71.0,46.0,57.0,66.0
+Hellas Verona,12,Domagoj Bradaric,M,CRO,25.0,52.0,60.0,45.0,39.0,54.0
+Hellas Verona,21,Abdou Harroui,M,MAR,27.0,,,,,
+Hellas Verona,38,Jackson Tchatchoua,M,CMR,23.0,49.0,59.0,50.0,41.0,50.0
+Hellas Verona,8,Darko Lazovic,M,SRB,34.0,57.0,64.0,37.0,35.0,47.0
+Hellas Verona,10,Cheikh Niasse,M,SEN,25.0,48.0,49.0,50.0,50.0,48.0
+Hellas Verona,25,Suat Serdar,M,GER,28.0,57.0,58.0,41.0,45.0,60.0
+Hellas Verona,20,Grigoris Kastanos,M,CYP,27.0,64.0,61.0,30.0,39.0,56.0
+Hellas Verona,80,Alphadjo Cissè,M,ITA,18.0,,,,,
+Hellas Verona,24,Antoine Bernede,M,FRA,26.0,52.0,57.0,42.0,43.0,52.0
+Hellas Verona,27,Pawel Dawidowicz,D,POL,30.0,35.0,36.0,70.0,62.0,42.0
+Hellas Verona,42,Diego Coppola,D,ITA,21.0,36.0,35.0,85.0,74.0,39.0
+Hellas Verona,6,Nicolás Valentini,D,ARG,24.0,,,,,
+Hellas Verona,19,Tobias Slotsager,D,DEN,19.0,33.0,34.0,69.0,53.0,41.0
+Hellas Verona,87,Daniele Ghilardi,D,ITA,22.0,37.0,38.0,76.0,65.0,41.0
+Hellas Verona,4,Flavius Daniliuc,D,AUT,24.0,38.0,43.0,54.0,47.0,42.0
+Hellas Verona,5,Davide Faraoni,D,ITA,33.0,,,,,
+Hellas Verona,30,Luan Patrick,D,BRA,23.0,,,,,
+Hellas Verona,3,Martin Frese,D,DEN,27.0,,,,,
+Hellas Verona,2,Daniel Oyegoke,D,ENG,22.0,37.0,39.0,59.0,43.0,50.0
+Hellas Verona,15,Yllan Okou,D,FRA,22.0,,,,,
+Hellas Verona,2,Adi Kurti,D,ALB,19.0,33.0,41.0,60.0,51.0,44.0
+Hellas Verona,1,Lorenzo Montipò,G,ITA,29.0,72.0,72.0,76.0,62.0,48.0
+Hellas Verona,34,Simone Perilli,G,ITA,30.0,,,,,
+Hellas Verona,98,Federico Magro,G,ITA,20.0,48.0,49.0,49.0,12.0,16.0
+Hellas Verona,22,Alessandro Berardi,G,ITA,34.0,,,,,
+Inter,10,Lautaro Martínez,F,ARG,27.0,81.0,61.0,34.0,64.0,60.0
+Inter,9,Marcus Thuram,F,FRA,27.0,76.0,59.0,34.0,54.0,60.0
+Inter,99,Mehdi Taremi,F,IRI,32.0,74.0,63.0,46.0,65.0,58.0
+Inter,8,Marko Arnautovic,F,AUT,36.0,68.0,47.0,30.0,51.0,60.0
+Inter,70,Sebastiano Esposito,F,ITA,22.0,76.0,60.0,31.0,53.0,53.0
+Inter,94,Francesco Pio Esposito,F,ITA,19.0,67.0,49.0,31.0,56.0,50.0
+Inter,49,Giacomo De Pieri,F,ITA,18.0,66.0,49.0,35.0,52.0,79.0
+Inter,20,Hakan Çalhanoðlu,M,TUR,31.0,72.0,79.0,62.0,70.0,74.0
+Inter,23,Nicolò Barella,M,ITA,28.0,61.0,74.0,40.0,48.0,62.0
+Inter,7,Piotr Zielinski,M,POL,31.0,60.0,70.0,43.0,51.0,68.0
+Inter,59,Nicola Zalewski,M,POL,23.0,57.0,59.0,37.0,39.0,63.0
+Inter,2,Denzel Dumfries,M,NED,29.0,61.0,63.0,59.0,57.0,54.0
+Inter,32,Federico Dimarco,M,ITA,27.0,67.0,79.0,50.0,44.0,65.0
+Inter,22,Henrikh Mkhitaryan,M,ARM,36.0,56.0,67.0,57.0,60.0,59.0
+Inter,45,Valentín Carboni,M,ARG,20.0,,,,,
+Inter,16,Davide Frattesi,M,ITA,25.0,58.0,55.0,49.0,49.0,54.0
+Inter,21,Kristjan Asllani,M,ALB,23.0,62.0,70.0,54.0,68.0,65.0
+Inter,11,Luís Henrique,M,BRA,23.0,66.0,67.0,39.0,41.0,72.0
+Inter,8,Petar Sucic,M,CRO,21.0,56.0,58.0,51.0,50.0,58.0
+Inter,36,Matteo Darmian,M,ITA,35.0,46.0,49.0,62.0,50.0,48.0
+Inter,95,Alessandro Bastoni,D,ITA,26.0,46.0,60.0,72.0,66.0,57.0
+Inter,28,Benjamin Pavard,D,FRA,29.0,38.0,48.0,86.0,77.0,48.0
+Inter,30,Carlos Augusto,D,BRA,26.0,49.0,54.0,70.0,54.0,50.0
+Inter,6,Stefan de Vrij,D,NED,33.0,37.0,42.0,86.0,80.0,48.0
+Inter,15,Francesco Acerbi,D,ITA,37.0,41.0,49.0,79.0,72.0,54.0
+Inter,31,Yann Bisseck,D,GER,24.0,41.0,44.0,73.0,60.0,45.0
+Inter,42,Tomás Palacios,D,ARG,22.0,37.0,38.0,68.0,50.0,57.0
+Inter,58,Matteo Cocchi,D,ITA,18.0,46.0,53.0,51.0,40.0,63.0
+Inter,48,Gabriele Re Cecconi,D,ITA,19.0,34.0,40.0,62.0,52.0,50.0
+Inter,1,Yann Sommer,G,SUI,36.0,87.0,74.0,92.0,86.0,57.0
+Inter,13,Josep Martínez,G,ESP,27.0,,,,,
+Inter,12,Raffaele Di Gennaro,G,ITA,31.0,,,,,
+Juventus,9,Duan Vlahovic,F,SRB,25.0,72.0,53.0,25.0,48.0,49.0
+Juventus,20,Randal Kolo Muani,F,FRA,26.0,72.0,55.0,27.0,57.0,54.0
+Juventus,14,Arkadiusz Milik,F,POL,31.0,,,,,
+Juventus,10,Kenan Yýldýz,M,TUR,20.0,69.0,67.0,43.0,49.0,75.0
+Juventus,7,Francisco Conceição,M,POR,22.0,68.0,69.0,33.0,43.0,73.0
+Juventus,11,Nicolás González,M,ARG,27.0,66.0,59.0,39.0,51.0,53.0
+Juventus,26,Douglas Luiz,M,BRA,27.0,61.0,71.0,47.0,60.0,69.0
+Juventus,19,Khéphren Thuram,M,FRA,24.0,59.0,63.0,55.0,62.0,68.0
+Juventus,18,Filip Kostic,M,SRB,32.0,56.0,69.0,53.0,43.0,53.0
+Juventus,8,Teun Koopmeiners,M,NED,27.0,67.0,71.0,44.0,55.0,59.0
+Juventus,5,Manuel Locatelli,M,ITA,27.0,55.0,65.0,73.0,81.0,60.0
+Juventus,22,Timothy Weah,M,USA,25.0,57.0,57.0,47.0,42.0,57.0
+Juventus,16,Weston McKennie,M,USA,26.0,57.0,67.0,49.0,53.0,57.0
+Juventus,51,Samuel Mbangula,M,BEL,21.0,65.0,64.0,45.0,53.0,61.0
+Juventus,17,Vasilije Adzic,M,MNE,19.0,57.0,53.0,32.0,34.0,64.0
+Juventus,3,Bremer,D,BRA,28.0,,,,,
+Juventus,12,Renato Veiga,D,POR,21.0,45.0,48.0,68.0,63.0,50.0
+Juventus,27,Andrea Cambiaso,D,ITA,25.0,51.0,61.0,54.0,46.0,54.0
+Juventus,15,Pierre Kalulu,D,FRA,25.0,38.0,47.0,77.0,62.0,46.0
+Juventus,4,Federico Gatti,D,ITA,27.0,39.0,41.0,77.0,71.0,47.0
+Juventus,32,Juan Cabal,D,COL,24.0,,,,,
+Juventus,37,Nicolò Savona,D,ITA,22.0,38.0,45.0,60.0,45.0,44.0
+Juventus,2,Alberto Costa,D,POR,21.0,,,,,
+Juventus,40,Jonas Rouhi,D,SWE,21.0,,,,,
+Juventus,24,Daniele Rugani,D,ITA,30.0,36.0,38.0,79.0,65.0,44.0
+Juventus,6,Lloyd Kelly,D,ENG,26.0,36.0,42.0,66.0,50.0,35.0
+Juventus,29,Michele Di Gregorio,G,ITA,27.0,86.0,74.0,84.0,80.0,61.0
+Juventus,1,Mattia Perin,G,ITA,32.0,,,,,
+Juventus,23,Carlo Pinsoglio,G,ITA,35.0,,,,,
+Juventus,64,Giovanni Garofani,G,ITA,22.0,,,,,
+Lazio,19,Boulaye Dia,F,SEN,28.0,66.0,59.0,25.0,47.0,55.0
+Lazio,11,Valentín Castellanos,F,ARG,26.0,77.0,59.0,29.0,55.0,53.0
+Lazio,9,Pedro,F,ESP,37.0,72.0,67.0,30.0,52.0,69.0
+Lazio,27,Arijon Ibrahimovic,F,GER,19.0,,,,,
+Lazio,14,Tijjani Noslin,F,NED,25.0,71.0,59.0,30.0,52.0,57.0
+Lazio,20,Loum Tchaouna,F,FRA,21.0,61.0,57.0,23.0,32.0,48.0
+Lazio,8,Mattéo Guendouzi,M,FRA,26.0,56.0,67.0,47.0,60.0,57.0
+Lazio,6,Reda Belahyane,M,MAR,21.0,54.0,59.0,51.0,54.0,60.0
+Lazio,10,Mattia Zaccagni,M,ITA,30.0,68.0,69.0,35.0,54.0,66.0
+Lazio,18,Gustav Isaksen,M,DEN,24.0,64.0,63.0,24.0,44.0,54.0
+Lazio,6,Nicolò Rovella,M,ITA,23.0,55.0,66.0,58.0,63.0,59.0
+Lazio,7,Fisayo Dele-Bashiru,M,NGR,24.0,58.0,57.0,37.0,40.0,61.0
+Lazio,5,Matías Vecino,M,URU,33.0,56.0,60.0,47.0,49.0,52.0
+Lazio,26,Toma Baic,M,CRO,28.0,,,,,
+Lazio,10,Cristobal Muñoz,M,ESP,20.0,49.0,45.0,37.0,31.0,52.0
+Lazio,28,André Anderson,M,ITA,25.0,,,,,
+Lazio,30,Nuno Tavares,D,POR,25.0,54.0,72.0,47.0,34.0,70.0
+Lazio,13,Alessio Romagnoli,D,ITA,30.0,39.0,42.0,80.0,73.0,48.0
+Lazio,23,Elseid Hysaj,D,ALB,31.0,40.0,53.0,60.0,46.0,45.0
+Lazio,34,Mario Gila Fuentes,D,ESP,24.0,40.0,52.0,72.0,72.0,51.0
+Lazio,3,Luca Pellegrini,D,ITA,26.0,50.0,59.0,65.0,58.0,56.0
+Lazio,77,Adam Maruic,D,MNE,32.0,42.0,47.0,64.0,52.0,47.0
+Lazio,29,Manuel Lazzari,D,ITA,31.0,43.0,51.0,56.0,45.0,48.0
+Lazio,2,Samuel Gigot,D,FRA,31.0,42.0,41.0,81.0,69.0,46.0
+Lazio,4,Patric,D,ESP,32.0,39.0,46.0,65.0,66.0,54.0
+Lazio,78,Alessandro Milani,D,VEN,20.0,46.0,53.0,45.0,34.0,64.0
+Lazio,25,Oliver Provstgaard,D,DEN,22.0,35.0,40.0,62.0,51.0,43.0
+Lazio,5,Filipe Bordon,D,BRA,20.0,36.0,39.0,63.0,54.0,49.0
+Lazio,35,Christos Mandas,G,GRE,23.0,79.0,71.0,80.0,76.0,56.0
+Lazio,94,Ivan Provedel,G,ITA,31.0,73.0,68.0,91.0,67.0,44.0
+Lazio,22,Davide Renzetti,G,ITA,19.0,50.0,49.0,53.0,21.0,25.0
+Lazio,55,Alessio Furlanetto,G,ITA,23.0,,,,,
+Parma,13,Ange-Yoan Bonny,F,FRA,21.0,68.0,55.0,23.0,40.0,56.0
+Parma,61,Anas Haj Mohamed,F,TUN,20.0,,,,,
+Parma,32,Mateo Pellegrino,F,ARG,24.0,66.0,43.0,27.0,53.0,44.0
+Parma,30,Milan Duric,F,BIH,35.0,66.0,44.0,18.0,36.0,54.0
+Parma,22,Matteo Cancellieri,F,ITA,23.0,59.0,51.0,24.0,37.0,56.0
+Parma,62,Mateusz Kowalski,F,POL,19.0,,,,,
+Parma,11,Pontus Almqvist,F,SWE,25.0,61.0,49.0,33.0,49.0,50.0
+Parma,9,Gabriel Charpentier,F,CGO,26.0,,,,,
+Parma,98,Dennis Man,M,ROU,26.0,67.0,71.0,27.0,41.0,59.0
+Parma,28,Valentin Mihaila,M,ROU,25.0,62.0,58.0,39.0,50.0,44.0
+Parma,10,Adrián Bernabé,M,ESP,24.0,60.0,68.0,45.0,58.0,62.0
+Parma,7,Adrian Benedyczak,M,POL,24.0,,,,,
+Parma,16,Mandela Keita,M,BEL,23.0,49.0,50.0,59.0,57.0,54.0
+Parma,11,Jacob Ondrejka,M,SWE,22.0,70.0,65.0,45.0,47.0,67.0
+Parma,19,Simon Sohm,M,SUI,24.0,53.0,56.0,36.0,44.0,52.0
+Parma,27,Hernani,M,BRA,31.0,57.0,58.0,47.0,50.0,53.0
+Parma,8,Nahuel Estévez,M,ARG,29.0,52.0,53.0,55.0,49.0,52.0
+Parma,38,Mathias Fjørtoft Løvik,M,NOR,21.0,49.0,49.0,54.0,44.0,49.0
+Parma,23,Drissa Camara,M,CIV,23.0,,,,,
+Parma,20,Antoine Hainaut,M,FRA,23.0,,,,,
+Parma,4,Botond Balogh,D,HUN,23.0,32.0,40.0,77.0,64.0,41.0
+Parma,3,Yordan Osorio,D,VEN,31.0,,,,,
+Parma,46,Giovanni Leoni,D,ITA,18.0,35.0,31.0,69.0,54.0,43.0
+Parma,15,Enrico Del Prato,D,ITA,25.0,42.0,44.0,77.0,64.0,49.0
+Parma,14,Emanuele Valeri,D,ITA,26.0,51.0,63.0,54.0,52.0,47.0
+Parma,39,Alessandro Circati,D,AUS,21.0,,,,,
+Parma,5,Lautaro Valenti,D,ARG,26.0,36.0,36.0,77.0,69.0,42.0
+Parma,21,Alessandro Vogliacco,D,ITA,26.0,41.0,45.0,72.0,70.0,49.0
+Parma,31,Zion Suzuki,G,JPN,22.0,72.0,77.0,80.0,75.0,58.0
+Parma,40,Edoardo Corvi,G,ITA,24.0,,,,,
+Parma,33,Richard Marcone,G,ITA,32.0,54.0,49.0,53.0,20.0,24.0
+Pisa,19,Henrik Wendel Meister,F,DEN,21.0,62.0,35.0,30.0,49.0,45.0
+Pisa,45,Alexander Lind,F,DEN,23.0,62.0,45.0,33.0,47.0,48.0
+Pisa,11,Matteo Tramoni,F,FRA,25.0,73.0,54.0,32.0,50.0,66.0
+Pisa,10,Emanuel Vignato,F,ITA,24.0,,,,,
+Pisa,30,Alessandro Arena,F,ITA,24.0,65.0,55.0,36.0,51.0,58.0
+Pisa,32,Stefano Moreo,F,ITA,31.0,64.0,50.0,42.0,52.0,54.0
+Pisa,80,Olimpiu Moru?an,M,ROU,26.0,,,,,
+Pisa,27,Mehdi Léris,M,ALG,27.0,,,,,
+Pisa,6,Marius Marin,M,ROU,26.0,48.0,52.0,59.0,54.0,50.0
+Pisa,19,Tomás Esteves,M,POR,23.0,,,,,
+Pisa,21,Markus Solbakken,M,NOR,24.0,50.0,51.0,43.0,43.0,54.0
+Pisa,28,Oliver Abildgaard,M,DEN,29.0,48.0,47.0,62.0,48.0,47.0
+Pisa,15,Idrissa Touré,M,GER,27.0,52.0,49.0,52.0,41.0,47.0
+Pisa,3,Samuele Angori,M,ITA,21.0,53.0,59.0,59.0,47.0,55.0
+Pisa,8,Malthe Højholt,M,DEN,24.0,46.0,45.0,46.0,39.0,51.0
+Pisa,17,Leonardo Sernicola,M,ITA,28.0,50.0,55.0,52.0,41.0,56.0
+Pisa,36,Gabriele Piccinini,M,ITA,24.0,51.0,47.0,50.0,44.0,49.0
+Pisa,13,Christian Sussi,M,ITA,24.0,,,,,
+Pisa,17,Adrian Rus,D,ROU,29.0,39.0,45.0,65.0,53.0,48.0
+Pisa,94,Giovanni Bonfanti,D,ITA,22.0,38.0,42.0,65.0,49.0,45.0
+Pisa,5,Simone Canestrelli,D,ITA,24.0,36.0,37.0,68.0,58.0,42.0
+Pisa,27,Alessio Castellini,D,ITA,22.0,39.0,45.0,57.0,50.0,54.0
+Pisa,33,Arturo Calabresi,D,ITA,29.0,36.0,37.0,62.0,42.0,41.0
+Pisa,4,Antonio Caracciolo,D,ITA,34.0,37.0,36.0,76.0,61.0,43.0
+Pisa,47,Adrian emper,G,CRO,27.0,62.0,66.0,61.0,56.0,46.0
+Pisa,22,Leonardo Loria,G,ITA,26.0,,,,,
+Pisa,1,Nícolas,G,BRA,37.0,,,,,
+Sassuolo,9,Samuele Mulattieri,F,ITA,24.0,67.0,42.0,28.0,50.0,49.0
+Sassuolo,24,Luca Moro,F,ITA,24.0,62.0,39.0,25.0,38.0,48.0
+Sassuolo,10,Nicholas Pierini,F,ITA,26.0,66.0,58.0,35.0,47.0,51.0
+Sassuolo,90,Laurs Skjellerup,F,DEN,22.0,61.0,41.0,34.0,51.0,51.0
+Sassuolo,10,Domenico Berardi,M,ITA,30.0,71.0,72.0,32.0,49.0,60.0
+Sassuolo,45,Armand Laurienté,M,FRA,26.0,69.0,60.0,30.0,44.0,60.0
+Sassuolo,42,Kristian Thorstvedt,M,NOR,26.0,57.0,58.0,41.0,44.0,53.0
+Sassuolo,7,Cristian Volpato,M,ITA,21.0,65.0,65.0,31.0,32.0,61.0
+Sassuolo,90,Simone Verdi,M,ITA,32.0,62.0,55.0,39.0,46.0,57.0
+Sassuolo,11,Daniel Boloca,M,ITA,26.0,51.0,52.0,51.0,54.0,58.0
+Sassuolo,35,Luca Lipani,M,ITA,20.0,48.0,52.0,48.0,48.0,47.0
+Sassuolo,14,Pedro Obiang,M,GEQ,33.0,46.0,48.0,55.0,48.0,51.0
+Sassuolo,36,Luca Mazzitelli,M,ITA,29.0,59.0,54.0,43.0,56.0,55.0
+Sassuolo,40,Edoardo Iannoni,M,ITA,24.0,,,,,
+Sassuolo,8,Andrea Ghion,M,ITA,25.0,48.0,50.0,51.0,41.0,51.0
+Sassuolo,80,Tarik Muharemovic,D,BIH,22.0,38.0,40.0,76.0,67.0,46.0
+Sassuolo,3,Josh Doig,D,SCO,23.0,42.0,48.0,54.0,37.0,49.0
+Sassuolo,20,Matteo Lovato,D,ITA,25.0,33.0,35.0,68.0,50.0,41.0
+Sassuolo,17,Yeferson Paz,D,COL,23.0,,,,,
+Sassuolo,23,Jeremy Toljan,D,GER,30.0,43.0,51.0,58.0,44.0,46.0
+Sassuolo,2,Filippo Missori,D,ITA,21.0,,,,,
+Sassuolo,33,Kevin Bonifazi,D,ITA,29.0,,,,,
+Sassuolo,19,Filippo Romagna,D,ITA,28.0,33.0,36.0,73.0,60.0,44.0
+Sassuolo,26,Cas Odenthal,D,NED,24.0,35.0,37.0,65.0,52.0,45.0
+Sassuolo,4,Tijs Velthuis,D,NED,23.0,,,,,
+Sassuolo,15,Edoardo Pieragnolo,D,ITA,22.0,43.0,48.0,53.0,36.0,45.0
+Sassuolo,47,Andrea Consigli,G,ITA,38.0,,,,,
+Sassuolo,12,Giacomo Satalino,G,ITA,26.0,,,,,
+Sassuolo,1,Alessandro Russo,G,ITA,24.0,,,,,
+Napoli,11,Romelu Lukaku,F,BEL,32.0,75.0,58.0,24.0,50.0,53.0
+Napoli,7,David Neres,F,BRA,28.0,70.0,71.0,36.0,51.0,71.0
+Napoli,81,Giacomo Raspadori,F,ITA,25.0,73.0,64.0,37.0,62.0,65.0
+Napoli,18,Giovanni Simeone,F,ARG,29.0,,,,,
+Napoli,9,Noah Okafor,F,SUI,25.0,60.0,61.0,28.0,50.0,63.0
+Napoli,21,Matteo Politano,F,ITA,31.0,75.0,73.0,31.0,48.0,66.0
+Napoli,26,Cyril Ngonge,F,BEL,25.0,75.0,60.0,20.0,44.0,69.0
+Napoli,8,Scott McTominay,M,SCO,28.0,64.0,58.0,49.0,63.0,55.0
+Napoli,99,Frank Anguissa,M,CMR,29.0,56.0,61.0,50.0,57.0,56.0
+Napoli,6,Billy Gilmour,M,SCO,24.0,54.0,62.0,52.0,58.0,58.0
+Napoli,68,Stanislav Lobotka,M,SVK,30.0,50.0,58.0,62.0,65.0,58.0
+Napoli,15,Philip Billing,M,DEN,29.0,58.0,69.0,52.0,53.0,52.0
+Napoli,30,Pasquale Mazzocchi,M,ITA,29.0,49.0,54.0,40.0,32.0,48.0
+Napoli,40,Luis Hasa,M,ITA,21.0,,,,,
+Napoli,22,Giovanni Di Lorenzo,D,ITA,31.0,45.0,57.0,70.0,61.0,45.0
+Napoli,4,Alessandro Buongiorno,D,ITA,26.0,37.0,41.0,92.0,80.0,37.0
+Napoli,17,Mathías Olivera,D,URU,27.0,43.0,52.0,77.0,59.0,45.0
+Napoli,37,Leonardo Spinazzola,D,ITA,32.0,55.0,67.0,48.0,42.0,67.0
+Napoli,13,Amir Rrahmani,D,KOS,31.0,42.0,51.0,78.0,77.0,54.0
+Napoli,16,Rafa Marín,D,ESP,23.0,,,,,
+Napoli,5,Juan Jesus,D,BRA,34.0,38.0,45.0,74.0,63.0,50.0
+Napoli,1,Alex Meret,G,ITA,28.0,73.0,71.0,89.0,78.0,67.0
+Napoli,96,Simone Scuffet,G,ITA,29.0,59.0,56.0,83.0,49.0,33.0
+Napoli,14,Nikita Contini,G,ITA,29.0,,,,,
+Napoli,1,Claudio Turi,G,ITA,20.0,,,,,
+Torino,91,Duván Zapata,F,COL,34.0,,,,,
+Torino,9,Antonio Sanabria,F,PAR,29.0,66.0,47.0,24.0,51.0,48.0
+Torino,18,Che Adams,F,SCO,28.0,65.0,53.0,28.0,56.0,51.0
+Torino,15,Amine Salama,F,MAR,24.0,57.0,48.0,29.0,31.0,50.0
+Torino,7,Yann Karamoh,F,CIV,26.0,55.0,52.0,17.0,27.0,38.0
+Torino,92,Alieu Njie,F,SWE,20.0,,,,,
+Torino,22,Cesare Casadei,M,ITA,22.0,53.0,51.0,48.0,46.0,52.0
+Torino,10,Nikola Vlaic,M,CRO,27.0,65.0,62.0,36.0,43.0,60.0
+Torino,11,Eljif Elmas,M,MKD,25.0,61.0,53.0,35.0,41.0,61.0
+Torino,77,Karol Linetty,M,POL,30.0,50.0,55.0,57.0,59.0,52.0
+Torino,8,Ivan Ilic,M,SRB,24.0,59.0,66.0,46.0,48.0,59.0
+Torino,28,Samuele Ricci,M,ITA,23.0,50.0,55.0,55.0,62.0,47.0
+Torino,66,Gvidas Gineitis,M,LTU,21.0,60.0,64.0,47.0,51.0,59.0
+Torino,20,Valentino Lazaro,M,AUT,29.0,57.0,71.0,40.0,39.0,57.0
+Torino,26,Emirhan Ýlkhan,M,TUR,21.0,,,,,
+Torino,61,Adrien Tameze,M,CMR,31.0,48.0,56.0,49.0,47.0,53.0
+Torino,7,Zanos Savva,M,CYP,19.0,,,,,
+Torino,21,Ali Dembele,M,FRA,21.0,,,,,
+Torino,83,Sergiu Perciun,M,MDA,19.0,59.0,54.0,29.0,34.0,69.0
+Torino,24,Borna Sosa,D,CRO,27.0,47.0,55.0,62.0,50.0,54.0
+Torino,5,Adam Masina,D,MAR,31.0,38.0,48.0,68.0,65.0,45.0
+Torino,4,Sebastian Walukiewicz,D,POL,25.0,36.0,42.0,72.0,58.0,45.0
+Torino,13,Guillermo Maripán,D,CHI,31.0,38.0,43.0,81.0,70.0,43.0
+Torino,3,Cristiano Biraghi,D,ITA,32.0,52.0,68.0,57.0,57.0,57.0
+Torino,23,Saúl Coco,D,GEQ,26.0,37.0,36.0,80.0,68.0,41.0
+Torino,3,Perr Schuurs,D,NED,25.0,,,,,
+Torino,16,Marcus Pedersen,D,NOR,24.0,40.0,48.0,43.0,33.0,39.0
+Torino,32,Vanja Milinkovic-Savic,G,SRB,28.0,83.0,79.0,90.0,82.0,63.0
+Torino,17,Antonio Donnarumma,G,ITA,34.0,,,,,
+Torino,1,Alberto Paleari,G,ITA,32.0,,,,,
+Udinese,7,Alexis Sánchez,F,CHI,36.0,63.0,62.0,34.0,45.0,55.0
+Udinese,17,Lorenzo Lucca,F,ITA,24.0,71.0,44.0,19.0,43.0,48.0
+Udinese,99,Damián Pizarro,F,CHI,20.0,59.0,44.0,26.0,42.0,45.0
+Udinese,10,Florian Thauvin,F,FRA,32.0,84.0,78.0,19.0,56.0,74.0
+Udinese,21,Iker Bravo,F,ESP,20.0,,,,,
+Udinese,22,Brenner,F,BRA,25.0,,,,,
+Udinese,10,David Pejicic,F,SLO,18.0,60.0,51.0,24.0,33.0,67.0
+Udinese,9,Keinan Davis,F,ENG,27.0,,,,,
+Udinese,20,Simone Pafundi,M,ITA,19.0,61.0,60.0,38.0,47.0,55.0
+Udinese,32,Jürgen Ekkelenkamp,M,NED,25.0,52.0,52.0,43.0,40.0,49.0
+Udinese,11,Hassane Kamara,M,CIV,31.0,52.0,59.0,59.0,54.0,54.0
+Udinese,8,Sandi Lovric,M,SLO,27.0,59.0,65.0,41.0,51.0,52.0
+Udinese,5,Martín Payero,M,ARG,26.0,61.0,57.0,42.0,48.0,56.0
+Udinese,19,Kingsley Ehizibue,M,NGR,30.0,48.0,54.0,51.0,41.0,47.0
+Udinese,25,Jesper Karlström,M,SWE,30.0,49.0,51.0,51.0,53.0,48.0
+Udinese,77,Rui Modesto,M,ANG,25.0,56.0,59.0,49.0,43.0,53.0
+Udinese,14,Arthur Atta,M,FRA,22.0,54.0,60.0,35.0,41.0,51.0
+Udinese,6,Oier Zarraga,M,ESP,26.0,54.0,49.0,41.0,42.0,55.0
+Udinese,29,Jaka Bijol,D,SLO,26.0,36.0,46.0,76.0,76.0,45.0
+Udinese,28,Oumar Solet,D,FRA,25.0,45.0,60.0,73.0,72.0,65.0
+Udinese,95,Souleymane Isaak Touré,D,FRA,22.0,,,,,
+Udinese,33,Jordan Zemura,D,ZIM,25.0,50.0,52.0,44.0,42.0,49.0
+Udinese,30,Lautaro Giannetti,D,ARG,31.0,,,,,
+Udinese,31,Thomas Kristensen,D,DEN,23.0,38.0,39.0,68.0,55.0,47.0
+Udinese,27,Christian Kabasele,D,BEL,34.0,41.0,48.0,62.0,63.0,47.0
+Udinese,77,Nicolò Bertola,D,ITA,22.0,38.0,40.0,79.0,64.0,46.0
+Udinese,16,Matteo Palma,D,GER,17.0,,,,,
+Udinese,40,Maduka Okoye,G,NGR,25.0,75.0,63.0,83.0,56.0,46.0
+Udinese,90,Razvan Sava,G,ROU,23.0,68.0,54.0,61.0,46.0,48.0
+Udinese,93,Daniele Padelli,G,ITA,39.0,,,,,
+Udinese,66,Edoardo Piana,G,ITA,21.0,,,,,
+Cremonese,99,Marco Nasti,F,ITA,21.0,61.0,42.0,26.0,37.0,43.0
+Cremonese,20,Franco Vázquez,F,ARG,36.0,65.0,57.0,34.0,55.0,58.0
+Cremonese,90,Federico Bonazzoli,F,ITA,28.0,66.0,48.0,34.0,58.0,56.0
+Cremonese,9,Manuel De Luca,F,ITA,26.0,62.0,46.0,31.0,48.0,46.0
+Cremonese,11,Dennis Johnsen,F,NOR,27.0,65.0,56.0,31.0,44.0,58.0
+Cremonese,6,Charles Pickel,M,COD,28.0,47.0,46.0,47.0,42.0,44.0
+Cremonese,4,Tommaso Barbieri,M,ITA,22.0,47.0,51.0,58.0,47.0,45.0
+Cremonese,27,Jari Vandeputte,M,BEL,29.0,63.0,70.0,40.0,42.0,64.0
+Cremonese,7,Paulo Azzi,M,BRA,30.0,52.0,57.0,50.0,41.0,55.0
+Cremonese,8,Mattia Valoti,M,ITA,31.0,57.0,51.0,38.0,44.0,55.0
+Cremonese,91,Andrea Bertolacci,M,ITA,34.0,,,,,
+Cremonese,98,Luca Zanimacchia,M,ITA,26.0,54.0,58.0,41.0,39.0,55.0
+Cremonese,21,Dachi Lordkipanidze,M,GEO,20.0,50.0,46.0,33.0,33.0,60.0
+Cremonese,18,Michele Collocolo,M,ITA,25.0,54.0,54.0,54.0,50.0,56.0
+Cremonese,19,Michele Castagnetti,M,ITA,35.0,55.0,60.0,57.0,53.0,60.0
+Cremonese,14,Francesco Gelli,M,ITA,28.0,51.0,55.0,36.0,35.0,46.0
+Cremonese,37,Zan Majer,M,SLO,32.0,47.0,50.0,38.0,38.0,49.0
+Cremonese,26,Valentin Antov,D,BUL,24.0,37.0,39.0,68.0,52.0,46.0
+Cremonese,23,Federico Ceccherini,D,ITA,33.0,35.0,38.0,62.0,45.0,45.0
+Cremonese,15,Maissa Ndiaye,D,SEN,23.0,34.0,40.0,58.0,46.0,48.0
+Cremonese,55,Francesco Folino,D,ITA,23.0,38.0,39.0,72.0,60.0,40.0
+Cremonese,42,Lorenzo Moretti,D,ITA,23.0,,,,,
+Cremonese,15,Matteo Bianchetti,D,ITA,32.0,36.0,40.0,67.0,54.0,42.0
+Cremonese,5,Luca Ravanelli,D,ITA,28.0,35.0,37.0,74.0,53.0,42.0
+Cremonese,30,Jakob Tånnander,G,SWE,24.0,54.0,56.0,61.0,57.0,41.0
+Cremonese,21,Gianluca Saro,G,ITA,25.0,,,,,
+Cremonese,1,Andrea Fulignati,G,ITA,30.0,54.0,61.0,70.0,52.0,41.0
+Cremonese,12,Giacomo Drago,G,ITA,24.0,,,,,
+Lecce,3,Ante Rebic,F,CRO,31.0,63.0,59.0,21.0,26.0,51.0
+Lecce,9,Nikola Krstovic,F,MNE,25.0,75.0,55.0,28.0,50.0,50.0
+Lecce,37,Jesper Karlsson,F,SWE,26.0,61.0,55.0,19.0,17.0,61.0
+Lecce,50,Santiago Pierotti,F,ARG,24.0,60.0,55.0,32.0,40.0,49.0
+Lecce,23,Rare? Burnete,F,ROU,21.0,,,,,
+Lecce,11,Konan N'Dri,F,CIV,24.0,58.0,53.0,35.0,37.0,45.0
+Lecce,11,Nicola Sansone,F,ITA,33.0,,,,,
+Lecce,24,Jeppe Corfitzen,F,DEN,20.0,,,,,
+Lecce,25,Joel Voelkerling Persson,F,SWE,22.0,,,,,
+Lecce,22,Lameck Banda,M,ZAM,24.0,62.0,65.0,28.0,35.0,58.0
+Lecce,8,Hamza Rafia,M,TUN,26.0,54.0,57.0,39.0,38.0,51.0
+Lecce,36,Filip Marchwinski,M,POL,23.0,,,,,
+Lecce,29,Lassana Coulibaly,M,MLI,29.0,47.0,52.0,43.0,44.0,48.0
+Lecce,20,Ylber Ramadani,M,ALB,29.0,50.0,54.0,51.0,52.0,52.0
+Lecce,5,Medon Berisha,M,ALB,21.0,,,,,
+Lecce,7,Tete Morente,M,ESP,28.0,61.0,58.0,38.0,48.0,60.0
+Lecce,77,Mohamed Kaba,M,FRA,23.0,46.0,45.0,49.0,41.0,44.0
+Lecce,14,?órir Jóhann Helgason,M,ISL,24.0,54.0,64.0,34.0,34.0,52.0
+Lecce,16,Joan González,M,ESP,23.0,,,,,
+Lecce,75,Balthazar Pierret,M,FRA,25.0,47.0,47.0,51.0,50.0,54.0
+Lecce,4,Kialonda Gaspar,D,ANG,27.0,40.0,43.0,82.0,70.0,52.0
+Lecce,6,Federico Baschirotto,D,ITA,28.0,36.0,41.0,68.0,68.0,47.0
+Lecce,25,Antonino Gallo,D,ITA,25.0,49.0,66.0,63.0,50.0,55.0
+Lecce,12,Frédéric Guilbert,D,FRA,30.0,45.0,54.0,74.0,63.0,53.0
+Lecce,77,Danilo Veiga,D,POR,22.0,42.0,49.0,48.0,38.0,45.0
+Lecce,3,Marco Sala,D,ITA,26.0,,,,,
+Lecce,44,Tiago Gabriel,D,POR,20.0,,,,,
+Lecce,3,Sebastian Esposito,D,AUS,20.0,34.0,39.0,55.0,50.0,46.0
+Lecce,4,Vernon Addo,D,NED,20.0,39.0,44.0,41.0,28.0,59.0
+Lecce,19,Gaby Jean,D,FRA,25.0,34.0,36.0,60.0,42.0,44.0
+Lecce,2,Elijah Scott,D,GER,19.0,,,,,
+Lecce,30,Wladimiro Falcone,G,ITA,30.0,76.0,76.0,77.0,68.0,45.0
+Lecce,1,Christian Früchtl,G,GER,25.0,,,,,
+Lecce,32,Jasper Samooja,G,FIN,21.0,,,,,
+Paris S-G,10,Ousmane Dembélé,F,FRA,28.0,86.0,84.0,30.0,62.0,83.0
+Paris S-G,7,Khvicha Kvaratskhelia,F,GEO,24.0,83.0,75.0,30.0,69.0,78.0
+Paris S-G,14,Désiré Doué,F,FRA,20.0,75.0,73.0,35.0,53.0,73.0
+Paris S-G,29,Bradley Barcola,F,FRA,22.0,73.0,72.0,38.0,63.0,62.0
+Paris S-G,9,Gonçalo Ramos,F,POR,24.0,74.0,50.0,38.0,65.0,57.0
+Paris S-G,49,Ibrahim Mbaye,F,FRA,17.0,,,,,
+Paris S-G,44,Quentin Ndjantou,F,FRA,17.0,,,,,
+Paris S-G,17,Vitinha,M,POR,25.0,62.0,72.0,51.0,70.0,75.0
+Paris S-G,87,João Neves,M,POR,20.0,56.0,63.0,65.0,66.0,62.0
+Paris S-G,19,Kang-in Lee,M,KOR,24.0,71.0,75.0,35.0,54.0,73.0
+Paris S-G,33,Warren Zaïre-Emery,M,FRA,19.0,50.0,58.0,47.0,48.0,52.0
+Paris S-G,8,Fabián Ruiz,M,ESP,29.0,63.0,74.0,50.0,60.0,68.0
+Paris S-G,24,Senny Mayulu,M,FRA,19.0,59.0,68.0,43.0,54.0,57.0
+Paris S-G,20,Gabriel Moscardo,M,BRA,19.0,47.0,46.0,52.0,43.0,51.0
+Paris S-G,2,Achraf Hakimi,D,MAR,26.0,55.0,71.0,59.0,51.0,59.0
+Paris S-G,5,Marquinhos,D,BRA,31.0,38.0,50.0,79.0,73.0,53.0
+Paris S-G,25,Nuno Mendes,D,POR,23.0,52.0,64.0,64.0,54.0,63.0
+Paris S-G,4,Lucas Beraldo,D,BRA,21.0,38.0,45.0,67.0,54.0,48.0
+Paris S-G,51,Willian Pacho,D,ECU,23.0,35.0,38.0,86.0,69.0,43.0
+Paris S-G,21,Lucas Hernández,D,FRA,29.0,38.0,43.0,66.0,54.0,48.0
+Paris S-G,3,Presnel Kimpembe,D,FRA,29.0,,,,,
+Paris S-G,19,Axel Tape,D,FRA,17.0,,,,,
+Paris S-G,43,Noham Kamara,D,FRA,18.0,,,,,
+Paris S-G,1,Gianluigi Donnarumma,G,ITA,26.0,71.0,61.0,77.0,68.0,51.0
+Paris S-G,39,Matvey Safonov,G,RUS,26.0,71.0,64.0,69.0,63.0,53.0
+Paris S-G,80,Arnau Tenas,G,ESP,24.0,,,,,
+Paris S-G,70,Lucas Lavallée,G,FRA,22.0,,,,,
+Marseille,10,Mason Greenwood,F,ENG,23.0,81.0,71.0,22.0,57.0,75.0
+Marseille,10,Amine Gouiri,F,ALG,25.0,73.0,56.0,22.0,53.0,60.0
+Marseille,14,Faris Pemi Moumbagna,F,CMR,24.0,,,,,
+Marseille,8,Neal Maupay,F,FRA,28.0,71.0,57.0,19.0,50.0,55.0
+Marseille,17,Jonathan Rowe,F,ENG,22.0,62.0,54.0,37.0,41.0,57.0
+Marseille,22,Ismaël Bennacer,M,ALG,27.0,56.0,63.0,45.0,52.0,68.0
+Marseille,11,Amine Harit,M,MAR,28.0,,,,,
+Marseille,25,Adrien Rabiot,M,FRA,30.0,67.0,60.0,51.0,66.0,63.0
+Marseille,23,Pierre-Emile Højbjerg,M,DEN,29.0,58.0,64.0,50.0,58.0,55.0
+Marseille,26,Bilal Nadir,M,MAR,21.0,,,,,
+Marseille,19,Geoffrey Kondogbia,M,CAF,32.0,43.0,48.0,66.0,62.0,54.0
+Marseille,3,Quentin Merlin,M,FRA,23.0,52.0,60.0,43.0,38.0,53.0
+Marseille,21,Valentin Rongier,M,FRA,30.0,55.0,54.0,54.0,48.0,55.0
+Marseille,50,Darryl Bakola,M,FRA,17.0,,,,,
+Marseille,47,Gaël Lafont,M,FRA,19.0,,,,,
+Marseille,19,Chancel Mbemba,D,COD,30.0,,,,,
+Marseille,5,Leonardo Balerdi,D,ARG,26.0,37.0,45.0,80.0,69.0,51.0
+Marseille,62,Amir Murillo,D,PAN,29.0,47.0,54.0,54.0,43.0,52.0
+Marseille,4,Luiz Felipe,D,ITA,28.0,,,,,
+Marseille,13,Derek Cornelius,D,CAN,27.0,35.0,37.0,75.0,60.0,42.0
+Marseille,29,Pol Lirola,D,ESP,27.0,40.0,51.0,52.0,34.0,45.0
+Marseille,6,Ulisses Garcia,D,SUI,29.0,48.0,59.0,44.0,27.0,55.0
+Marseille,1,Gerónimo Rulli,G,ARG,33.0,67.0,63.0,79.0,53.0,60.0
+Marseille,12,Jeffrey de Lange,G,NED,27.0,,,,,
+Marseille,36,Rubén Blanco,G,ESP,29.0,,,,,
+Marseille,40,Jelle Van Neck,G,BEL,21.0,,,,,
+Monaco,14,Mika Biereth,F,DEN,22.0,73.0,54.0,26.0,50.0,54.0
+Monaco,9,Folarin Balogun,F,USA,23.0,73.0,51.0,21.0,42.0,47.0
+Monaco,36,Breel Embolo,F,SUI,28.0,65.0,61.0,23.0,46.0,42.0
+Monaco,21,George Ilenikhena,F,NGR,18.0,63.0,42.0,27.0,39.0,45.0
+Monaco,41,Lucas Michal,F,FRA,20.0,,,,,
+Monaco,7,Eliesse Ben Seghir,M,MAR,20.0,66.0,68.0,31.0,39.0,61.0
+Monaco,15,Lamine Camara,M,SEN,21.0,59.0,71.0,51.0,58.0,58.0
+Monaco,27,Krépin Diatta,M,SEN,26.0,48.0,58.0,58.0,52.0,57.0
+Monaco,18,Takumi Minamino,M,JPN,30.0,65.0,64.0,36.0,45.0,48.0
+Monaco,10,Aleksandr Golovin,M,RUS,29.0,67.0,73.0,43.0,61.0,69.0
+Monaco,11,Maghnes Akliouche,M,FRA,23.0,68.0,75.0,38.0,50.0,60.0
+Monaco,6,Mutassim Al-Musrati,M,LBA,29.0,51.0,56.0,57.0,62.0,54.0
+Monaco,6,Denis Zakaria,M,SUI,28.0,55.0,54.0,59.0,65.0,61.0
+Monaco,88,Soungoutou Magassa,M,FRA,21.0,47.0,51.0,57.0,56.0,53.0
+Monaco,37,Edan Diop,M,FRA,20.0,,,,,
+Monaco,17,Wilfried Singo,D,CIV,24.0,43.0,48.0,81.0,76.0,49.0
+Monaco,2,Vanderson,D,BRA,24.0,48.0,59.0,68.0,57.0,51.0
+Monaco,22,Mohammed Salisu,D,GHA,26.0,40.0,37.0,77.0,58.0,43.0
+Monaco,12,Caio Henrique,D,BRA,27.0,51.0,67.0,62.0,47.0,55.0
+Monaco,5,Thilo Kehrer,D,GER,28.0,41.0,43.0,71.0,69.0,48.0
+Monaco,3,Jordan Teze,D,NED,25.0,47.0,62.0,66.0,57.0,54.0
+Monaco,13,Christian Mawissa,D,FRA,20.0,36.0,35.0,64.0,56.0,51.0
+Monaco,20,Kassoum Ouattara,D,FRA,20.0,45.0,53.0,43.0,30.0,44.0
+Monaco,1,Radoslaw Majecki,G,POL,25.0,80.0,69.0,70.0,59.0,47.0
+Monaco,16,Philipp Köhn,G,SUI,27.0,66.0,66.0,71.0,56.0,51.0
+Monaco,50,Yann Lienard,G,FRA,22.0,,,,,
+Nice,15,Youssoufa Moukoko,F,GER,20.0,62.0,51.0,30.0,43.0,63.0
+Nice,7,Jérémie Boga,F,CIV,28.0,74.0,64.0,29.0,46.0,74.0
+Nice,9,Terem Moffi,F,NGR,26.0,,,,,
+Nice,29,Evann Guessand,F,CIV,23.0,74.0,61.0,31.0,58.0,58.0
+Nice,25,Mohamed-Ali Cho,F,FRA,21.0,73.0,62.0,25.0,44.0,56.0
+Nice,24,Gaëtan Laborde,F,FRA,31.0,76.0,57.0,27.0,46.0,60.0
+Nice,45,Victor Orakpo,F,NGR,19.0,,,,,
+Nice,34,Fares Bousnina,F,TUN,19.0,,,,,
+Nice,6,Hicham Boudaoui,M,ALG,25.0,58.0,61.0,57.0,61.0,61.0
+Nice,19,Badredine Bouanani,M,ALG,20.0,74.0,70.0,26.0,53.0,65.0
+Nice,2,Ali Abdi,M,TUN,31.0,49.0,53.0,63.0,49.0,48.0
+Nice,22,Tanguy Ndombélé,M,FRA,28.0,57.0,65.0,52.0,54.0,69.0
+Nice,92,Jonathan Clauss,M,FRA,32.0,63.0,76.0,58.0,49.0,61.0
+Nice,10,Sofiane Diop,M,MAR,,73.0,76.0,37.0,56.0,65.0
+Nice,11,Morgan Sanson,M,FRA,30.0,,,,,
+Nice,8,Pablo Rosario,M,DOM,28.0,49.0,51.0,60.0,60.0,52.0
+Nice,20,Tom Louchet,M,FRA,22.0,54.0,62.0,56.0,52.0,51.0
+Nice,28,Baptiste Santamaria,M,FRA,30.0,51.0,56.0,55.0,60.0,50.0
+Nice,33,Gabin Bernardeau,M,FRA,19.0,56.0,59.0,38.0,37.0,58.0
+Nice,5,Mohamed Abdelmonem,D,EGY,26.0,34.0,41.0,73.0,60.0,47.0
+Nice,55,Youssouf Ndayishimiye,D,BDI,,42.0,41.0,72.0,64.0,46.0
+Nice,4,Dante,D,BRA,41.0,37.0,44.0,75.0,67.0,45.0
+Nice,33,Antoine Mendy,D,SEN,21.0,37.0,41.0,69.0,54.0,42.0
+Nice,64,Moise Bombito,D,CAN,25.0,35.0,41.0,68.0,56.0,45.0
+Nice,26,Melvin Bard,D,FRA,24.0,49.0,51.0,67.0,54.0,54.0
+Nice,44,Amidou Doumbouya,D,FRA,17.0,,,,,
+Nice,42,Yaël Nandjou,D,FRA,19.0,,,,,
+Nice,48,Laurenzo Monteiro Alvarenga,D,FRA,21.0,,,,,
+Nice,1,Marcin Bulka,G,POL,25.0,73.0,70.0,76.0,57.0,45.0
+Nice,77,Teddy Boulhendi,G,ALG,24.0,,,,,
+Nice,31,Maxime Dupé,G,FRA,32.0,,,,,
+Lille,9,Jonathan David,F,CAN,25.0,73.0,61.0,32.0,61.0,58.0
+Lille,24,Chuba Akpom,F,ENG,29.0,66.0,43.0,32.0,49.0,51.0
+Lille,19,Matias Fernandez,F,ESP,20.0,73.0,62.0,28.0,44.0,64.0
+Lille,11,Younes Lachaab,F,FRA,20.0,,,,,
+Lille,29,Ethan Mbappé,M,FRA,18.0,,,,,
+Lille,6,Nabil Bentaleb,M,ALG,30.0,,,,,
+Lille,11,Osame Sahraoui,M,MAR,24.0,63.0,64.0,25.0,37.0,59.0
+Lille,23,Edon Zhegrova,M,KOS,26.0,70.0,70.0,24.0,33.0,69.0
+Lille,32,Ayyoub Bouaddi,M,FRA,17.0,47.0,55.0,52.0,47.0,50.0
+Lille,17,Ngal'ayel Mukau,M,COD,20.0,49.0,49.0,53.0,47.0,53.0
+Lille,8,Angel Gomes,M,ENG,24.0,59.0,70.0,44.0,49.0,66.0
+Lille,26,André Gomes,M,POR,31.0,54.0,61.0,35.0,46.0,50.0
+Lille,7,Hakon Arnar Haraldsson,M,ISL,22.0,64.0,66.0,34.0,41.0,64.0
+Lille,10,Rémy Cabella,M,FRA,35.0,62.0,68.0,48.0,50.0,62.0
+Lille,21,Benjamin André,M,FRA,34.0,51.0,55.0,61.0,63.0,49.0
+Lille,6,Lilian Baret,M,FRA,19.0,,,,,
+Lille,2,Aïssa Mandi,D,ALG,33.0,36.0,46.0,70.0,66.0,48.0
+Lille,14,Samuel Umtiti,D,FRA,31.0,,,,,
+Lille,12,Thomas Meunier,D,BEL,33.0,44.0,51.0,66.0,52.0,49.0
+Lille,4,Alexsandro Ribeiro,D,BRA,25.0,38.0,46.0,75.0,68.0,45.0
+Lille,22,Tiago Santos,D,POR,22.0,,,,,
+Lille,20,Mitchel Bakker,D,NED,25.0,53.0,59.0,40.0,37.0,54.0
+Lille,18,Bafodé Diakité,D,FRA,24.0,38.0,43.0,69.0,63.0,49.0
+Lille,5,Gabriel Gudmundsson,D,SWE,26.0,43.0,49.0,53.0,39.0,47.0
+Lille,31,Ismaily,D,BRA,35.0,42.0,48.0,67.0,49.0,45.0
+Lille,5,Isaac Cossier,D,FRA,18.0,,,,,
+Lille,30,Lucas Chevalier,G,FRA,23.0,79.0,65.0,77.0,67.0,51.0
+Lille,1,Vito Mannone,G,ITA,37.0,,,,,
+Lille,16,Marc-Aurele Caillard,G,FRA,31.0,,,,,
+Lyon,10,Alexandre Lacazette,F,FRA,34.0,74.0,53.0,26.0,54.0,63.0
+Lyon,69,Georges Mikautadze,F,GEO,24.0,78.0,58.0,19.0,54.0,63.0
+Lyon,37,Ernest Nuamah,F,GHA,21.0,67.0,63.0,29.0,41.0,68.0
+Lyon,11,Malick Fofana,F,BEL,20.0,68.0,61.0,43.0,51.0,57.0
+Lyon,29,Enzo Molebe,F,FRA,17.0,,,,,
+Lyon,23,Thiago Almada,M,ARG,24.0,66.0,71.0,29.0,40.0,66.0
+Lyon,31,Nemanja Matic,M,SRB,36.0,50.0,56.0,49.0,52.0,57.0
+Lyon,8,Corentin Tolisso,M,FRA,30.0,62.0,67.0,45.0,54.0,61.0
+Lyon,7,Jordan Veretout,M,FRA,32.0,56.0,61.0,44.0,51.0,57.0
+Lyon,15,Tanner Tessmann,M,USA,23.0,53.0,54.0,55.0,59.0,56.0
+Lyon,4,Paul Akouokou,M,CIV,27.0,,,,,
+Lyon,3,Nicolás Tagliafico,D,ARG,32.0,42.0,44.0,75.0,65.0,41.0
+Lyon,19,Moussa Niakhaté,D,SEN,29.0,36.0,40.0,72.0,58.0,46.0
+Lyon,55,Duje Caleta-Car,D,CRO,28.0,33.0,38.0,84.0,72.0,43.0
+Lyon,16,Abner Vinícius,D,BRA,25.0,42.0,48.0,62.0,47.0,50.0
+Lyon,98,Ainsley Maitland-Niles,D,ENG,27.0,49.0,63.0,60.0,51.0,56.0
+Lyon,22,Clinton Mata,D,ANG,32.0,40.0,47.0,71.0,59.0,52.0
+Lyon,20,Saël Kumbedi,D,FRA,20.0,40.0,46.0,65.0,45.0,46.0
+Lyon,27,Warmed Omari,D,COM,25.0,,,,,
+Lyon,41,Teo Bariic,D,CRO,20.0,,,,,
+Lyon,23,Lucas Perri,G,BRA,27.0,79.0,72.0,71.0,66.0,48.0
+Lyon,40,Rémy Descamps,G,FRA,29.0,,,,,
+Lyon,50,Lassine Diarra,G,MLI,22.0,,,,,
+Strasbourg,7,Diego Moreira,F,BEL,20.0,56.0,66.0,45.0,46.0,60.0
+Strasbourg,10,Emanuel Emegha,F,NED,22.0,63.0,45.0,29.0,54.0,44.0
+Strasbourg,14,Sékou Mara,F,FRA,22.0,60.0,41.0,25.0,43.0,45.0
+Strasbourg,20,Óscar Perea,F,COL,19.0,,,,,
+Strasbourg,11,Dion Moise Sahi,F,CIV,23.0,,,,,
+Strasbourg,13,Tom Saettel,F,FRA,20.0,,,,,
+Strasbourg,19,Valentín Barco,M,ARG,20.0,54.0,61.0,57.0,50.0,57.0
+Strasbourg,15,Sebastian Nanasi,M,SWE,23.0,68.0,70.0,38.0,51.0,69.0
+Strasbourg,19,Habib Diarra,M,SEN,21.0,60.0,57.0,42.0,50.0,57.0
+Strasbourg,26,Dilane Bakwa,M,FRA,22.0,69.0,76.0,34.0,48.0,66.0
+Strasbourg,27,Samuel Amo-Ameyaw,M,ENG,18.0,,,,,
+Strasbourg,17,Pape Diong,M,SEN,19.0,,,,,
+Strasbourg,6,Félix Lemaréchal,M,FRA,21.0,65.0,66.0,47.0,55.0,62.0
+Strasbourg,35,Tidiane Diallo,M,FRA,19.0,,,,,
+Strasbourg,42,Abdoul Ouattara,M,CIV,19.0,,,,,
+Strasbourg,38,Nolan Ferro,M,FRA,19.0,,,,,
+Strasbourg,3,Thomas Delaine,M,FRA,33.0,,,,,
+Strasbourg,22,Guéla Doué,D,CIV,22.0,44.0,49.0,69.0,55.0,54.0
+Strasbourg,5,Abakar Sylla,D,CIV,22.0,36.0,35.0,66.0,52.0,44.0
+Strasbourg,29,Ismael Doukouré,D,FRA,21.0,41.0,43.0,57.0,49.0,51.0
+Strasbourg,2,Andrew Omobamidele,D,IRL,23.0,,,,,
+Strasbourg,77,Eduard Sobol,D,UKR,30.0,,,,,
+Strasbourg,25,Yoni Gomis,D,FRA,19.0,,,,,
+Strasbourg,1,Dorde Petrovic,G,SRB,25.0,87.0,65.0,83.0,69.0,56.0
+Strasbourg,16,Alaa Bellaarouch,G,MAR,23.0,,,,,
+Strasbourg,30,Karl-Johan Johnsson,G,SWE,35.0,,,,,
+Lens,21,Anass Zaroury,F,MAR,24.0,67.0,68.0,35.0,40.0,60.0
+Lens,9,Martín Satriano,F,URU,24.0,,,,,
+Lens,8,M'Bala Nzola,F,ANG,28.0,62.0,53.0,14.0,33.0,41.0
+Lens,19,Goduine Koyalipou,F,CAF,25.0,68.0,43.0,25.0,48.0,59.0
+Lens,7,Florian Sotoca,F,FRA,34.0,67.0,63.0,39.0,57.0,58.0
+Lens,22,Wesley Saïd,F,FRA,30.0,65.0,45.0,31.0,50.0,50.0
+Lens,25,Jeremy Agbonifo,F,SWE,19.0,61.0,43.0,33.0,43.0,43.0
+Lens,36,Remy Labeau Lascary,F,GLP,22.0,60.0,47.0,39.0,45.0,54.0
+Lens,26,Nampalys Mendy,M,SEN,33.0,,,,,
+Lens,23,Neil El Aynaoui,M,MAR,23.0,61.0,61.0,56.0,63.0,56.0
+Lens,3,Deiver Machado,M,COL,31.0,47.0,53.0,55.0,45.0,49.0
+Lens,13,Jhoanner Chávez,M,ECU,23.0,49.0,54.0,47.0,29.0,47.0
+Lens,18,Andy Diouf,M,FRA,22.0,54.0,60.0,32.0,35.0,57.0
+Lens,28,Adrien Thomasson,M,FRA,31.0,60.0,68.0,44.0,43.0,60.0
+Lens,11,Angelo Fulgini,M,FRA,28.0,64.0,71.0,30.0,48.0,53.0
+Lens,2,Ruben Aguilar,M,FRA,32.0,50.0,62.0,68.0,59.0,49.0
+Lens,15,Hamzat Ojediran,M,NGR,21.0,49.0,47.0,61.0,54.0,52.0
+Lens,34,Tom Pouilly,M,FRA,22.0,,,,,
+Lens,14,Facundo Medina,D,ARG,26.0,41.0,52.0,66.0,62.0,45.0
+Lens,35,Abdulay Juma Bah,D,SLE,19.0,,,,,
+Lens,20,Malang Sarr,D,FRA,26.0,,,,,
+Lens,4,Nidal Celik,D,BIH,18.0,33.0,37.0,51.0,39.0,43.0
+Lens,24,Jonathan Gradit,D,FRA,32.0,37.0,44.0,72.0,64.0,46.0
+Lens,32,Kyllian Antonio,D,FRA,17.0,,,,,
+Lens,16,Hervé Koffi,G,BUR,28.0,,,,,
+Lens,98,Mathew Ryan,G,AUS,33.0,69.0,71.0,69.0,69.0,63.0
+Lens,1,Denis Petric,G,SRB,37.0,,,,,
+Brest,17,Abdallah Sima,F,SEN,24.0,65.0,44.0,29.0,43.0,42.0
+Brest,34,Ibrahim Salah,F,MAR,23.0,,,,,
+Brest,19,Ludovic Ajorque,F,FRA,31.0,72.0,55.0,29.0,61.0,60.0
+Brest,14,Mama Baldé,F,GBS,29.0,59.0,51.0,27.0,35.0,46.0
+Brest,9,Kamory Doumbia,M,MLI,22.0,60.0,66.0,44.0,50.0,55.0
+Brest,33,Hamidou Makalou,M,MLI,18.0,,,,,
+Brest,21,Romain Faivre,M,FRA,26.0,66.0,57.0,30.0,43.0,69.0
+Brest,10,Romain Del Castillo,M,FRA,29.0,75.0,75.0,30.0,49.0,74.0
+Brest,45,Mahdi Camara,M,FRA,26.0,58.0,58.0,49.0,55.0,58.0
+Brest,20,Pierre Lees Melou,M,FRA,32.0,61.0,68.0,52.0,63.0,70.0
+Brest,6,Edimilson Fernandes,M,SUI,29.0,48.0,58.0,49.0,57.0,48.0
+Brest,26,Mathias Pereira Lage,M,POR,28.0,63.0,64.0,41.0,51.0,49.0
+Brest,8,Hugo Magnetti,M,FRA,27.0,50.0,49.0,43.0,46.0,49.0
+Brest,28,Jonas Martin,M,FRA,35.0,50.0,51.0,40.0,39.0,52.0
+Brest,3,Abdoulaye Ndiaye,D,SEN,23.0,35.0,40.0,74.0,62.0,43.0
+Brest,2,Bradley Locko,D,FRA,23.0,,,,,
+Brest,22,Massadio Haïdara,D,MLI,32.0,40.0,46.0,61.0,52.0,50.0
+Brest,7,Kenny Lala,D,MAD,33.0,49.0,66.0,67.0,65.0,60.0
+Brest,12,Luc Zogbé,D,CIV,20.0,,,,,
+Brest,23,Jordan Amavi,D,FRA,31.0,,,,,
+Brest,5,Brendan Chardonnet,D,FRA,30.0,39.0,45.0,78.0,75.0,46.0
+Brest,25,Julien Le Cardinal,D,FRA,27.0,39.0,46.0,83.0,80.0,49.0
+Brest,18,Justin Bourgault,D,FRA,19.0,,,,,
+Brest,40,Marco Bizot,G,NED,34.0,75.0,64.0,81.0,63.0,67.0
+Brest,30,Grégoire Coudert,G,FRA,26.0,,,,,
+Brest,50,Noah Jauny,G,IRL,20.0,,,,,
+Toulouse,7,Zakaria Aboukhlal,F,MAR,25.0,64.0,45.0,22.0,46.0,33.0
+Toulouse,13,Joshua King,F,NOR,33.0,68.0,53.0,30.0,49.0,61.0
+Toulouse,9,Frank Magri,F,CMR,25.0,64.0,43.0,25.0,50.0,42.0
+Toulouse,10,Yann Gboho,F,FRA,24.0,69.0,58.0,24.0,43.0,55.0
+Toulouse,80,Shavy Warren Babicka,F,GAB,25.0,63.0,49.0,30.0,41.0,57.0
+Toulouse,31,Noah Edjouma,F,FRA,19.0,,,,,
+Toulouse,23,Cristian Cásseres Jr.,M,VEN,25.0,53.0,58.0,56.0,57.0,55.0
+Toulouse,21,Miha Zajc,M,SLO,30.0,51.0,54.0,44.0,44.0,48.0
+Toulouse,22,Rafik Messali,M,ALG,22.0,,,,,
+Toulouse,15,Aron Dønnum,M,NOR,27.0,60.0,67.0,40.0,48.0,64.0
+Toulouse,8,Vincent Sierro,M,SUI,29.0,62.0,61.0,44.0,51.0,56.0
+Toulouse,12,Warren Kamanzi,M,NOR,24.0,47.0,51.0,57.0,38.0,53.0
+Toulouse,20,Niklas Schmidt,M,GER,27.0,,,,,
+Toulouse,39,Mathis Saka,M,FRA,18.0,,,,,
+Toulouse,17,Gabriel Suazo,D,CHI,27.0,53.0,67.0,57.0,51.0,63.0
+Toulouse,4,Charlie Cresswell,D,ENG,22.0,39.0,38.0,74.0,65.0,41.0
+Toulouse,3,Mark McKenzie,D,USA,26.0,35.0,41.0,74.0,63.0,44.0
+Toulouse,19,Djibril Sidibé,D,FRA,32.0,43.0,52.0,65.0,53.0,50.0
+Toulouse,6,Ümit Akdað,D,ROU,21.0,,,,,
+Toulouse,2,Rasmus Nicolaisen,D,DEN,28.0,,,,,
+Toulouse,26,Ylies Aradj,D,FRA,20.0,,,,,
+Toulouse,29,Jaydee Canvot,D,FRA,18.0,,,,,
+Toulouse,50,Guillaume Restes,G,FRA,20.0,63.0,52.0,68.0,47.0,46.0
+Toulouse,16,Kjetil Haug,G,NOR,27.0,60.0,53.0,59.0,51.0,39.0
+Toulouse,40,Justin Lacombe,G,FRA,22.0,,,,,
+Auxerre,17,Lassine Sinayoko,F,MLI,25.0,64.0,58.0,32.0,47.0,57.0
+Auxerre,45,Ado Onaiwu,F,JPN,29.0,56.0,47.0,31.0,37.0,49.0
+Auxerre,9,Thelonius Bair,F,CAN,25.0,63.0,46.0,29.0,45.0,50.0
+Auxerre,19,Florian Ayé,F,FRA,28.0,58.0,39.0,38.0,49.0,43.0
+Auxerre,77,Aristide Zossou,F,CIV,20.0,,,,,
+Auxerre,11,Eros Maddy,F,NED,24.0,,,,,
+Auxerre,25,Hamed Junior Traorè,M,CIV,25.0,70.0,62.0,22.0,38.0,54.0
+Auxerre,42,Elisha Owusu,M,GHA,27.0,46.0,49.0,58.0,55.0,44.0
+Auxerre,10,Gaëtan Perrin,M,FRA,29.0,72.0,75.0,30.0,44.0,74.0
+Auxerre,80,Han-Noah Massengo,M,FRA,23.0,,,,,
+Auxerre,21,Lasso Coulibaly,M,CIV,22.0,,,,,
+Auxerre,18,Assane Dioussé,M,SEN,27.0,45.0,48.0,55.0,54.0,47.0
+Auxerre,27,Kévin Danois,M,FRA,20.0,,,,,
+Auxerre,19,Nathan Buayi-Kiala,M,FRA,21.0,,,,,
+Auxerre,29,Ben Viadere,M,FRA,19.0,,,,,
+Auxerre,14,Gideon Mensah,D,GHA,26.0,44.0,54.0,63.0,55.0,55.0
+Auxerre,23,Ki-Jana Hoever,D,NED,23.0,44.0,53.0,59.0,41.0,46.0
+Auxerre,20,Sinaly Diomandé,D,CIV,24.0,39.0,41.0,69.0,60.0,49.0
+Auxerre,92,Clement Akpa,D,CIV,23.0,36.0,46.0,74.0,60.0,46.0
+Auxerre,3,Gabriel Osho,D,NGR,26.0,36.0,37.0,78.0,71.0,45.0
+Auxerre,4,Jubal,D,BRA,31.0,41.0,41.0,78.0,70.0,48.0
+Auxerre,35,Fredrik Oppegård,D,NOR,22.0,39.0,46.0,48.0,30.0,46.0
+Auxerre,26,Paul Joly,D,FRA,25.0,43.0,56.0,53.0,39.0,45.0
+Auxerre,24,Ange-Loïc N'gatta,D,CIV,21.0,,,,,
+Auxerre,16,Donovan Léon,G,FGU,32.0,73.0,57.0,65.0,55.0,55.0
+Auxerre,40,Théo De Percin,G,FRA,24.0,,,,,
+Auxerre,30,Tom Negrel,G,FRA,22.0,,,,,
+Auxerre,16,Raphael Adiceam,G,FRA,34.0,,,,,
+Rennes,7,Kyogo Furuhashi,F,JPN,30.0,65.0,42.0,34.0,53.0,54.0
+Rennes,9,Mousa Al-Taamari,F,JOR,28.0,64.0,57.0,25.0,42.0,51.0
+Rennes,9,Arnaud Kalimuendo,F,FRA,23.0,74.0,48.0,23.0,50.0,53.0
+Rennes,11,Ludovic Blas,F,FRA,27.0,73.0,70.0,29.0,60.0,60.0
+Rennes,19,Kazeem Olaigbe,F,BEL,22.0,71.0,60.0,34.0,43.0,73.0
+Rennes,62,Mohamed Kader Meite,F,FRA,17.0,,,,,
+Rennes,20,Wilson Samaké,F,MLI,21.0,,,,,
+Rennes,96,Nordan Mukiele,F,FRA,19.0,,,,,
+Rennes,8,Seko Fofana,M,CIV,30.0,51.0,51.0,40.0,40.0,55.0
+Rennes,51,Ismael Koné,M,CAN,23.0,52.0,51.0,45.0,42.0,58.0
+Rennes,20,Andrés Gómez,M,COL,22.0,61.0,62.0,33.0,38.0,57.0
+Rennes,3,Adrien Truffert,M,FRA,23.0,51.0,58.0,53.0,41.0,50.0
+Rennes,38,Djaoui Cissé,M,FRA,21.0,,,,,
+Rennes,17,Jordan James,M,WAL,21.0,53.0,57.0,49.0,49.0,56.0
+Rennes,17,Ayanda Sishuba,M,BEL,20.0,,,,,
+Rennes,22,Lorenz Assignon,M,FRA,25.0,54.0,62.0,46.0,42.0,49.0
+Rennes,6,Azor Matusiwa,M,NED,27.0,50.0,59.0,62.0,63.0,57.0
+Rennes,32,Naouirou Ahamada,M,FRA,23.0,,,,,
+Rennes,15,Mikayil Faye,D,SEN,20.0,,,,,
+Rennes,4,Christopher Wooh,D,CMR,23.0,37.0,38.0,72.0,60.0,44.0
+Rennes,36,Alidu Seidu,D,GHA,25.0,39.0,44.0,72.0,61.0,49.0
+Rennes,20,Lilian Brassier,D,FRA,25.0,37.0,44.0,74.0,67.0,46.0
+Rennes,97,Jérémy Jacquet,D,FRA,19.0,38.0,44.0,69.0,54.0,47.0
+Rennes,29,Anthony Rouault,D,FRA,24.0,40.0,48.0,73.0,69.0,46.0
+Rennes,33,Hans Hateboer,D,NED,31.0,43.0,51.0,59.0,53.0,53.0
+Rennes,18,Mahamadou Nagida,D,CMR,19.0,,,,,
+Rennes,14,Arsène Do Marcolino,D,FRA,19.0,,,,,
+Rennes,30,Brice Samba,G,FRA,31.0,76.0,63.0,79.0,58.0,57.0
+Rennes,30,Steve Mandanda,G,FRA,40.0,71.0,60.0,73.0,51.0,52.0
+Rennes,38,Doðan Alemdar,G,TUR,22.0,,,,,
+Rennes,23,Gauthier Gallon,G,FRA,32.0,,,,,
+Rennes,98,Geoffrey Lembet,G,CAF,36.0,,,,,
+Nantes,31,Mostafa Mohamed,F,EGY,27.0,66.0,44.0,30.0,53.0,46.0
+Nantes,17,Meschack Elia,F,COD,27.0,59.0,51.0,33.0,44.0,50.0
+Nantes,27,Moses Simon,F,NGR,29.0,72.0,72.0,23.0,37.0,61.0
+Nantes,39,Matthis Abline,F,FRA,22.0,71.0,54.0,18.0,40.0,51.0
+Nantes,62,Bahereba Guirassy,F,FRA,18.0,,,,,
+Nantes,54,Adel Mahamoud,F,COM,22.0,,,,,
+Nantes,10,Tino Kadewere,M,ZIM,29.0,,,,,
+Nantes,8,Johann Lepenant,M,FRA,22.0,51.0,53.0,45.0,48.0,50.0
+Nantes,6,Douglas Augusto,M,BRA,28.0,52.0,56.0,62.0,68.0,54.0
+Nantes,13,Francis Coquelin,M,FRA,34.0,,,,,
+Nantes,22,Sorba Thomas,M,WAL,26.0,60.0,70.0,33.0,38.0,56.0
+Nantes,5,Pedro Chirivella,M,ESP,28.0,52.0,59.0,46.0,57.0,57.0
+Nantes,59,Dehmaine Assoumani,M,FRA,20.0,,,,,
+Nantes,25,Florent Mollet,M,FRA,33.0,,,,,
+Nantes,66,Louis Leroux,M,FRA,19.0,,,,,
+Nantes,4,Saïdou Sow,D,GUI,22.0,36.0,38.0,63.0,51.0,48.0
+Nantes,21,Jean-Charles Castelletto,D,CMR,30.0,37.0,38.0,67.0,58.0,42.0
+Nantes,44,Nathan Zeze,D,FRA,20.0,36.0,36.0,79.0,68.0,45.0
+Nantes,4,Nicolas Pallois,D,FRA,37.0,36.0,43.0,76.0,67.0,44.0
+Nantes,3,Nicolas Cozza,D,FRA,26.0,40.0,44.0,70.0,55.0,37.0
+Nantes,98,Kelvin Amian,D,FRA,27.0,40.0,45.0,66.0,52.0,48.0
+Nantes,11,Marcus Coco,D,GLP,29.0,45.0,49.0,52.0,50.0,47.0
+Nantes,18,Fabien Centonze,D,FRA,29.0,,,,,
+Nantes,72,Sékou Doucoure,D,FRA,20.0,,,,,
+Nantes,16,Anthony Lopes,G,POR,34.0,70.0,65.0,74.0,63.0,41.0
+Nantes,1,Alban Lafont,G,FRA,26.0,,,,,
+Nantes,30,Patrik Carlgren,G,SWE,33.0,,,,,
+Nantes,50,Hugo Barbet,G,FRA,23.0,,,,,
+Angers,99,Ahmadou Bamba Dieng,F,SEN,25.0,,,,,
+Angers,7,Ibrahima Niane,F,SEN,26.0,52.0,40.0,23.0,38.0,35.0
+Angers,19,Esteban Lepaul,F,FRA,25.0,70.0,42.0,34.0,45.0,55.0
+Angers,11,Sidiki Cherif,F,FRA,18.0,,,,,
+Angers,10,Himad Abdelli,M,ALG,25.0,60.0,64.0,34.0,51.0,65.0
+Angers,93,Haris Belkebla,M,ALG,31.0,46.0,48.0,66.0,61.0,45.0
+Angers,20,Zinedine Ferhat,M,ALG,32.0,58.0,65.0,32.0,33.0,59.0
+Angers,28,Farid El Melali,M,ALG,28.0,61.0,57.0,26.0,30.0,59.0
+Angers,18,Jim Allevinah,M,GAB,30.0,54.0,53.0,30.0,30.0,45.0
+Angers,6,Jean-Eudes Aholou,M,CIV,31.0,48.0,47.0,58.0,57.0,47.0
+Angers,14,Yassin Belkhdim,M,MAR,23.0,47.0,47.0,52.0,46.0,34.0
+Angers,12,Zinédine Ould Khaled,M,FRA,25.0,,,,,
+Angers,23,Adrien Hunou,M,FRA,31.0,,,,,
+Angers,17,Justin-Noel Kalumba,M,FRA,20.0,,,,,
+Angers,15,Pierrick Capelle,M,FRA,38.0,50.0,50.0,49.0,45.0,50.0
+Angers,2,Carlens Arcus,D,HAI,28.0,41.0,53.0,60.0,51.0,49.0
+Angers,22,Cédric Hountondji,D,BEN,31.0,,,,,
+Angers,3,Jacques Ekomie,D,GAB,21.0,33.0,35.0,60.0,46.0,40.0
+Angers,25,Abdoulaye Bamba,D,CIV,35.0,33.0,39.0,66.0,57.0,44.0
+Angers,24,Emmanuel Biumla,D,FRA,20.0,36.0,35.0,66.0,49.0,46.0
+Angers,29,Ousmane Camara,D,FRA,22.0,,,,,
+Angers,4,Halid abanovic,D,BIH,25.0,,,,,
+Angers,27,Lilian Raolisoa,D,FRA,25.0,45.0,53.0,52.0,37.0,48.0
+Angers,5,Marius Courcoul,D,FRA,18.0,,,,,
+Angers,26,Florent Hanin,D,FRA,35.0,43.0,52.0,68.0,56.0,51.0
+Angers,21,Jordan Lefort,D,FRA,31.0,36.0,42.0,75.0,57.0,46.0
+Angers,30,Yahia Fofana,G,CIV,24.0,75.0,61.0,64.0,64.0,44.0
+Angers,16,Melvin Zinga,G,CGO,23.0,,,,,
+Angers,40,Oumar Pona,G,FRA,19.0,,,,,
+Le Havre,28,André Ayew,F,GHA,35.0,60.0,40.0,27.0,50.0,45.0
+Le Havre,99,Ahmed Hassan,F,EGY,32.0,64.0,45.0,21.0,46.0,52.0
+Le Havre,46,Ilyes Housni,F,MAR,20.0,,,,,
+Le Havre,45,Issa Soumaré,F,SEN,24.0,63.0,60.0,22.0,33.0,42.0
+Le Havre,21,Antoine Joujou,F,FRA,22.0,61.0,61.0,33.0,32.0,65.0
+Le Havre,9,Yann Kitala,F,FRA,27.0,,,,,
+Le Havre,20,Andy Logbo,F,FRA,21.0,,,,,
+Le Havre,19,Ruben Londja,F,SUI,19.0,,,,,
+Le Havre,94,Abdoulaye Touré,M,GUI,31.0,58.0,52.0,46.0,53.0,60.0
+Le Havre,8,Yassine Kechta,M,MAR,23.0,53.0,54.0,36.0,39.0,50.0
+Le Havre,14,Daler Kuzyaev,M,RUS,32.0,53.0,52.0,47.0,42.0,54.0
+Le Havre,44,Ismail Bouneb,M,FRA,19.0,,,,,
+Le Havre,19,Rassoul Ndiaye,M,SEN,23.0,50.0,47.0,48.0,42.0,50.0
+Le Havre,34,Mahamadou Diawara,M,FRA,20.0,,,,,
+Le Havre,23,Junior Mwanga,M,FRA,22.0,54.0,60.0,37.0,47.0,55.0
+Le Havre,10,Josué Casimir,M,GLP,23.0,62.0,61.0,31.0,38.0,48.0
+Le Havre,25,Alois Confais,M,FRA,28.0,,,,,
+Le Havre,97,Fodé Ballo-Touré,D,SEN,28.0,,,,,
+Le Havre,7,Loic Négo,D,HUN,34.0,43.0,49.0,51.0,42.0,47.0
+Le Havre,93,Arouna Sangante,D,SEN,23.0,41.0,41.0,68.0,60.0,49.0
+Le Havre,32,Timothee Pembele,D,FRA,22.0,,,,,
+Le Havre,17,Oualid El Hajjam,D,MAR,34.0,,,,,
+Le Havre,6,Étienne Youte Kinkoue,D,FRA,23.0,32.0,35.0,66.0,60.0,42.0
+Le Havre,18,Yanis Zouaoui,D,FRA,27.0,,,,,
+Le Havre,4,Gautier Lloris,D,FRA,29.0,37.0,38.0,74.0,64.0,44.0
+Le Havre,1,Mathieu Gorgelin,G,FRA,34.0,61.0,59.0,75.0,57.0,37.0
+Le Havre,30,Arthur Desmas,G,FRA,31.0,66.0,56.0,69.0,45.0,32.0
+Reims,22,Oumar Diakité,F,CIV,21.0,61.0,46.0,22.0,39.0,45.0
+Reims,7,Junya Ito,F,JPN,32.0,70.0,78.0,31.0,40.0,67.0
+Reims,9,Mohamed Daramy,F,DEN,23.0,,,,,
+Reims,12,Jordan Siebatcheu,F,USA,29.0,62.0,54.0,21.0,49.0,43.0
+Reims,67,Mamadou Diakhon,F,FRA,19.0,,,,,
+Reims,17,Keito Nakamura,M,JPN,24.0,67.0,58.0,28.0,39.0,53.0
+Reims,10,Teddy Teuma,M,MLT,31.0,62.0,68.0,40.0,50.0,64.0
+Reims,6,Valentin Atangana Edoa,M,FRA,19.0,47.0,47.0,61.0,58.0,43.0
+Reims,72,Amadou Koné,M,CIV,20.0,48.0,49.0,60.0,53.0,47.0
+Reims,8,Yaya Fofana,M,CIV,21.0,,,,,
+Reims,87,Ange Tia,M,MLI,18.0,,,,,
+Reims,24,Mory Gbane,M,CIV,24.0,44.0,45.0,66.0,57.0,49.0
+Reims,30,John Patrick,M,IRL,21.0,,,,,
+Reims,14,Reda Khadra,M,GER,23.0,,,,,
+Reims,2,Joseph Okumu,D,KEN,28.0,38.0,41.0,79.0,70.0,50.0
+Reims,3,Hiroki Sekine,D,JPN,22.0,39.0,47.0,64.0,47.0,45.0
+Reims,21,Cédric Kipré,D,CIV,28.0,38.0,41.0,80.0,67.0,46.0
+Reims,23,Aurélio Buta,D,POR,28.0,40.0,45.0,57.0,42.0,41.0
+Reims,18,Sergio Akieme,D,ESP,27.0,46.0,52.0,54.0,44.0,51.0
+Reims,55,Nhoa Sangui,D,FRA,19.0,42.0,48.0,53.0,34.0,50.0
+Reims,31,Malcolm Jeng,D,SWE,20.0,32.0,34.0,64.0,49.0,42.0
+Reims,92,Abdoul Kone,D,FRA,20.0,,,,,
+Reims,94,Yehvann Diouf,G,SEN,25.0,72.0,63.0,75.0,59.0,52.0
+Reims,20,Alexandre Olliero,G,FRA,29.0,,,,,
+Reims,16,Ludovic Butelle,G,FRA,42.0,,,,,
+Saint-Étienne,22,Zuriko Davitashvili,F,GEO,24.0,67.0,60.0,19.0,39.0,58.0
+Saint-Étienne,32,Lucas Stassin,F,BEL,20.0,76.0,56.0,21.0,51.0,63.0
+Saint-Étienne,9,Ibrahim Sissoko,F,MLI,29.0,63.0,42.0,31.0,51.0,46.0
+Saint-Étienne,25,Ibrahima Wadji,F,SEN,30.0,,,,,
+Saint-Étienne,20,Augustine Boakye,F,GHA,24.0,65.0,53.0,24.0,39.0,56.0
+Saint-Étienne,7,Irvin Cardona,F,FRA,27.0,68.0,62.0,26.0,38.0,54.0
+Saint-Étienne,63,Djylian N'Guessan,F,FRA,16.0,,,,,
+Saint-Étienne,6,Benjamin Bouchouari,M,MAR,23.0,52.0,52.0,29.0,25.0,57.0
+Saint-Étienne,29,Aimen Moueffek,M,MAR,24.0,49.0,52.0,39.0,35.0,46.0
+Saint-Étienne,4,Pierre Ekwah,M,FRA,23.0,51.0,51.0,51.0,56.0,57.0
+Saint-Étienne,28,Igor Miladinovic,M,SRB,22.0,,,,,
+Saint-Étienne,11,Benjamin Old,M,NZL,22.0,56.0,55.0,35.0,33.0,52.0
+Saint-Étienne,10,Florian Tardieu,M,FRA,33.0,53.0,57.0,50.0,59.0,51.0
+Saint-Étienne,14,Louis Mouton,M,FRA,23.0,50.0,55.0,42.0,42.0,58.0
+Saint-Étienne,26,Lamine Fomba,M,FRA,27.0,,,,,
+Saint-Étienne,37,Jules Mouton,M,FRA,20.0,,,,,
+Saint-Étienne,21,Dylan Batubinsika,D,COD,29.0,35.0,38.0,63.0,55.0,46.0
+Saint-Étienne,5,Yunis Abdelhamid,D,MAR,37.0,36.0,37.0,73.0,65.0,42.0
+Saint-Étienne,13,Maxime Bernauer,D,FRA,26.0,36.0,43.0,69.0,62.0,48.0
+Saint-Étienne,8,Dennis Appiah,D,FRA,33.0,39.0,44.0,62.0,46.0,43.0
+Saint-Étienne,27,Yvann Maçon,D,GLP,26.0,,,,,
+Saint-Étienne,3,Mickael Nade,D,FRA,26.0,39.0,40.0,67.0,54.0,43.0
+Saint-Étienne,17,Pierre Cornud,D,FRA,28.0,,,,,
+Saint-Étienne,19,Léo Pétrot,D,FRA,28.0,38.0,44.0,70.0,52.0,42.0
+Saint-Étienne,23,Anthony Briançon,D,FRA,30.0,,,,,
+Saint-Étienne,18,Maedine Makhloufi,D,FRA,20.0,,,,,
+Saint-Étienne,30,Gautier Larsonneur,G,FRA,28.0,70.0,60.0,65.0,60.0,50.0
+Saint-Étienne,16,Boubacar Fall,G,SEN,24.0,,,,,
+Saint-Étienne,1,Brice Maubleu,G,FRA,35.0,,,,,
+Montpellier,9,Andy Delort,F,ALG,33.0,,,,,
+Montpellier,10,Wahbi Khazri,F,TUN,34.0,60.0,56.0,20.0,33.0,39.0
+Montpellier,14,Othmane Maamma,F,MAR,19.0,,,,,
+Montpellier,28,Glenn Ngosso,F,CMR,21.0,,,,,
+Montpellier,41,Junior Ndiaye,F,UAE,20.0,,,,,
+Montpellier,18,Nicolas Pays,F,FRA,21.0,,,,,
+Montpellier,11,Teji Savanier,M,FRA,33.0,72.0,88.0,23.0,54.0,76.0
+Montpellier,22,Khalil Fayad,M,FRA,21.0,55.0,54.0,37.0,50.0,57.0
+Montpellier,13,Joris Chotard,M,FRA,23.0,51.0,57.0,49.0,56.0,50.0
+Montpellier,70,Tanguy Coulibaly,M,FRA,24.0,55.0,54.0,19.0,34.0,54.0
+Montpellier,19,Rabby Nzingoula,M,FRA,19.0,51.0,51.0,47.0,49.0,52.0
+Montpellier,12,Jordan Ferri,M,FRA,33.0,50.0,60.0,27.0,37.0,49.0
+Montpellier,3,Issiaga Sylla,D,GUI,31.0,45.0,55.0,56.0,47.0,48.0
+Montpellier,77,Falaye Sacko,D,MLI,30.0,37.0,46.0,47.0,41.0,41.0
+Montpellier,4,Boubakar Kouyaté,D,MLI,28.0,,,,,
+Montpellier,5,Modibo Sagnan,D,MLI,26.0,38.0,42.0,63.0,56.0,52.0
+Montpellier,27,Becir Omeragic,D,SUI,23.0,38.0,39.0,68.0,65.0,50.0
+Montpellier,18,Bamo Meïté,D,CIV,24.0,,,,,
+Montpellier,29,Enzo Tchato Mbiayi,D,CMR,22.0,41.0,50.0,62.0,51.0,46.0
+Montpellier,52,Nikola Maksimovic,D,SRB,33.0,,,,,
+Montpellier,6,Christopher Jullien,D,GLP,32.0,,,,,
+Montpellier,21,Lucas Mincarelli Davin,D,FRA,21.0,,,,,
+Montpellier,47,Yael Mouanga,D,FRA,19.0,,,,,
+Montpellier,17,Theo Sainte Luce,D,FRA,26.0,,,,,
+Montpellier,16,Dimitry Bertaud,G,COD,27.0,,,,,
+Montpellier,40,Benjamin Lecomte,G,FRA,34.0,66.0,46.0,75.0,46.0,34.0
+Montpellier,1,Belmin Dizdarevic,G,BIH,23.0,,,,,
+Metz,14,Cheick Tidiane Sabaly,F,SEN,26.0,60.0,48.0,35.0,42.0,56.0
+Metz,18,Idrissa Gueye,F,SEN,18.0,,,,,
+Metz,30,Benjamin Tetteh,F,GHA,27.0,71.0,48.0,29.0,45.0,68.0
+Metz,9,Ibou Sane,F,SEN,20.0,,,,,
+Metz,99,Joel Asoro,F,SWE,26.0,55.0,47.0,35.0,37.0,51.0
+Metz,19,Morgan Bokele Mputu,F,CMR,21.0,,,,,
+Metz,36,Ablie Jallow,M,GAM,26.0,52.0,51.0,37.0,42.0,52.0
+Metz,10,Pape Diallo,M,SEN,21.0,55.0,53.0,44.0,40.0,53.0
+Metz,7,Gauthier Hein,M,FRA,28.0,65.0,66.0,38.0,54.0,64.0
+Metz,12,Alpha Touré,M,SEN,19.0,,,,,
+Metz,21,Benjamin Stambouli,M,FRA,34.0,48.0,51.0,53.0,50.0,52.0
+Metz,20,Jessy Deminguet,M,FRA,27.0,47.0,48.0,53.0,48.0,49.0
+Metz,6,Joseph N'Duquidi,M,FRA,20.0,,,,,
+Metz,22,Kevin Van Den Kerkhof,D,ALG,29.0,50.0,56.0,42.0,29.0,43.0
+Metz,38,Sadibou Sané,D,SEN,21.0,33.0,39.0,75.0,60.0,44.0
+Metz,15,Aboubacar Lô,D,SEN,25.0,,,,,
+Metz,39,Koffi Kouao,D,CIV,27.0,40.0,47.0,67.0,51.0,46.0
+Metz,4,Urie-Michel Mboula,D,GAB,22.0,36.0,40.0,66.0,53.0,48.0
+Metz,8,Ismaël Traoré,D,CIV,38.0,36.0,39.0,62.0,55.0,45.0
+Metz,3,Matthieu Udol,D,FRA,29.0,46.0,52.0,68.0,57.0,52.0
+Metz,2,Maxime Colin,D,FRA,33.0,35.0,38.0,67.0,52.0,41.0
+Metz,16,Alexandre Oukidja,G,ALG,36.0,68.0,67.0,56.0,60.0,48.0
+Metz,29,Arnaud Bodart,G,BEL,27.0,62.0,59.0,61.0,50.0,47.0
+Metz,61,Pape Sy,G,SEN,28.0,,,,,
